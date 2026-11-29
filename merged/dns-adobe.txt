@@ -618,7 +618,9 @@ adobenow.corp.adobe.com
 adobe-owa.experiencecloud.adobe.com
 adobeprimetimeinternaldocumentsstage.marketing.adobe.com
 adobe-prism.cloud-automation.corp.adobe.com
+adobe-prism.corp.adobe.com
 adobe-prism-dev.corp.adobe.com
+adobe-prism-stage.corp.adobe.com
 adobeqa-servicenow.corp.adobe.com
 adobeqa-sn.corp.adobe.com
 adoberesearchblog.corp.adobe.com
@@ -645,6 +647,9 @@ adobetestqa-sn.corp.adobe.com
 adobe.tt.omtrdc.net
 adobeusergroupgeneva.groups.adobe.com
 adoblake.myportfolio.com
+adpappstore.adobe.com
+adpappstore.azr4896.adobeitc.com
+adpappstore.corp.adobe.com
 adriandona.myportfolio.com
 adrianopimentaarq.myportfolio.com
 ad-sjc.wipc.adobe.com
@@ -705,13 +710,20 @@ adx-stg.corp.adobe.com
 adx-ta-dev.corp.adobe.com
 adx-uat-test.corp.adobe.com
 adx-uat-test-stg.corp.adobe.com
+aec-8080-test.sites.corp.adobe.com
 aec.adobe.com
 aec.appsvc.an.adobe.com
 aec.appsvc-stage.an.adobe.com
 aec-architecture.sites.corp.adobe.com
+aec-arch-random2.sites.corp.adobe.com
+aec-arch-random3.sites.corp.adobe.com
+aec-arch-random4.sites.corp.adobe.com
+aec-arch-random.sites.corp.adobe.com
 aec.axle.an.adobe.com
+aec-cert-test.sites.corp.adobe.com
 aec.intsvcs.an.adobe.com
 aec.intsvcs-stage.an.adobe.com
+aec-port-test.sites.corp.adobe.com
 aecpricelist.corp.adobe.com
 aecpricelist-dev.corp.adobe.com
 aecpricelist-stg.corp.adobe.com
@@ -1752,6 +1764,8 @@ auth-light-sample.identity.adobe.com
 auth-light-sample.identity-preprod.adobe.com
 auth-light-sample.identity-prestage.adobe.com
 auth-light-sample.identity-stage.adobe.com
+auth-light-tessera.identity-preprod.adobe.com
+auth-light-tessera.identity-prestage.adobe.com
 auth-light-tessera.identity-stage.adobe.com
 auth-or2-internal-control.services.adobe.com
 auth-or2-internal-experiment.services.adobe.com
@@ -2721,6 +2735,7 @@ careers.frame.io
 care-qe.adobe.com
 care.spectrumtherapeutics.com.cname.campaign.adobe.com
 care-stage.adobe.com
+carkmigration.corp.adobe.com
 carlisle.na1.documents.adobe.com
 carmine.adobe.com
 carnaubasaude.myportfolio.com
@@ -3086,6 +3101,7 @@ cdn.batch-ulta.test.ajo.adobe.com
 cdn.batch-wunderman.test.ajo.adobe.com
 cdn.behance.net
 cdn.bloomingdales.test.ajo.adobe.com
+cdn.bnppoc.test.ajo.adobe.com
 cdn.brandc.test.ajo.adobe.com
 cdn.bugathon.prod.test.ajo.adobe.com
 cdn.bugbash.test.ajo.adobe.com
@@ -3108,6 +3124,7 @@ cdn.cp.adobe.io
 cdn-creativesdk.adobe.io
 cdn-cuali-na3.vi.documentsawspreview.adobe.com
 cdn.customer-success-apac.adobe.com
+cdn.demo.falco.test.ajo.adobe.com
 cdn.dg.test.ajo.adobe.com
 cdn.digital.adobe.com
 cdn.digitalmedia.adobe.com
@@ -3148,6 +3165,8 @@ cdn.experienceleague.adobe.com
 cdn.falcoint4.test.ajo.adobe.com
 cdn.falcoint.test.ajo.adobe.com
 cdn.falcolpmigration.test.ajo.adobe.com
+cdn.falcomigration100.test.ajo.adobe.com
+cdn.falcomigration3.test.ajo.adobe.com
 cdn.fedex.dev.ajo.adobe.com
 cdn-ffc.oobesaas.adobe.com
 cdn.gc.qantas.com.au.cname.cjm.adobe.com
@@ -3640,6 +3659,7 @@ codeinsight.corp.adobe.com
 codeinsight.dev.corp.adobe.com
 codeinsight.stg.corp.adobe.com
 code-review-dev.corp.adobe.com
+coder.hz.adobe.com
 code-semantic.corp.adobe.com
 code-semantic-stg.corp.adobe.com
 codesigning.corp.adobe.com
@@ -4000,6 +4020,7 @@ cpeai-stage.corp.adobe.com
 cpe.corp.adobe.com
 cpe-inventory-api.corp.adobe.com
 cpe-inventory.corp.adobe.com
+cpe-inventory-dev.corp.adobe.com
 cpe-inventory-test.corp.adobe.com
 cpe-mailer.corp.adobe.com
 cpe-monitoring.corp.adobe.com
@@ -4168,6 +4189,7 @@ csme-workspace-light.corp.adobe.com
 csme-workspace-light.staging.corp.adobe.com
 csme-workspace.staging.corp.adobe.com
 csmithdesign.myportfolio.com
+csm-web-app.sites.corp.adobe.com
 cso-correlation-coe.corp.adobe.com
 csopm-ticket-analyser.corp.adobe.com
 cspire-mid-prod1-lb.campaign.adobe.com
@@ -4397,6 +4419,7 @@ data.batch-uhg.test.ajo.adobe.com
 data.batch-ulta.test.ajo.adobe.com
 data.batch-wunderman.test.ajo.adobe.com
 data.bloomingdales.test.ajo.adobe.com
+data.bnppoc.test.ajo.adobe.com
 data.candidatesexp.adobe.com
 datacare.corp.adobe.com
 datacare-dev.corp.adobe.com
@@ -5335,6 +5358,7 @@ ecservice.corp.adobe.com
 ecu.fan-one.com.cname.campaign.adobe.com
 ecx.adobe.com
 eda-automation-dev.corp.adobe.com
+eda-backend.sites.corp.adobe.com
 eda-dev-15.corp.adobe.com
 eda-dev-21.corp.adobe.com
 eda-dev-22.corp.adobe.com
@@ -6291,6 +6315,7 @@ flashmobileportal.stage.adobe.com
 flashrtloc.corp.adobe.com
 flash-stg.corp.adobe.com
 flatironbid.na1.documents.adobe.com
+fleetsentinel.corp.adobe.com
 flex-brasil.groups.adobe.com
 flex-global-admin-console-stage.adobe.com
 flexorg.wip3.adobe.com
@@ -6762,6 +6787,7 @@ graph-flex.identity-stage.adobe.com
 graphicdesignnaia.myportfolio.com
 graph.identity.adobe.com
 graph.identity-stage.adobe.com
+graph-portal.corp.adobe.com
 graph-qa.adobe.io
 graph-stage.adobe.io
 gravity1.corp.adobe.com
@@ -6871,6 +6897,7 @@ h88jp1.is1.documentsawspreview.adobe.com
 h88-na1.documents.adobe.com
 h88na1.documents.adobe.com
 h9hz.adobeaemcloud.net
+h9scwzdgmwsxvotkvhitcyfm418i9dp.recast.adobe.com
 haaaninha93.documents.adobe.com
 hacklab.adobe.com
 hacklab-traffic.adobe.com
@@ -7463,8 +7490,11 @@ ims-automation-testing.services.adobe.com
 ims.cloudmanager.adobe.com
 imscm-prod-sgp5-internal.adobelogin.com
 ims-core.identity-stage.adobe.com
+ims-core-or2.identity-stage.adobe.com
 ims-core-or2-test.identity-stage.adobe.com
+ims-core-va6c2.identity-stage.adobe.com
 ims-core-va6c2-test.identity-stage.adobe.com
+ims-core-va6.identity-stage.adobe.com
 ims-core-va6-test.identity-stage.adobe.com
 ims-csc-flex.identity.adobe.com
 ims-csc.identity.adobe.com
@@ -10460,6 +10490,7 @@ no1010042067155.corp.adobe.com
 no1010042067161.corp.adobe.com
 no1010042067222.corp.adobe.com
 no1010042068102.corp.adobe.com
+no1010042069011.corp.adobe.com
 no1010042069213.corp.adobe.com
 no1010042070240.corp.adobe.com
 no1010042071114.corp.adobe.com
@@ -10541,6 +10572,7 @@ no1010042236059.corp.adobe.com
 no1010042236070.corp.adobe.com
 no1010042236071.corp.adobe.com
 no1010042236078.corp.adobe.com
+no10100427srpug.corp.adobe.com
 no1dra102.corp.adobe.com
 no1dra103.corp.adobe.com
 no1redfishapi.corp.adobe.com
@@ -12415,6 +12447,7 @@ par5-pool.tt.omtrdc.net
 paramify.corp.adobe.com
 paramountplus.com.data.adobedc.net
 parcel-guilty.adobeaemcloud.com
+parfait.corp.adobe.com
 parfumsdior-mkt-prod4-cus.campaign.adobe.com
 partner.addons.adobe.com
 partner.addons-dev.adobe.com
@@ -12602,6 +12635,7 @@ pipeline-dev.corp.adobe.com
 pipeline-int.corp.adobe.com
 pipeline-od.corp.adobe.com
 pipeline-stage.corp.adobe.com
+piper.corp.adobe.com
 pixel.corp.adobe.com
 pizzahutuk-mkt-prod1-lb.campaign.adobe.com
 pjt56.myportfolio.com
@@ -13125,6 +13159,7 @@ promotls.marketing.adobe.com
 prompt-explorer-dev.ff.adobe.io
 property.experiencecloud.adobe.com
 proposals.adobe.com
+proserpina.corp.adobe.com
 prosite.com
 protect.mcafee.com.cname.campaign.adobe.com
 protobasidiomycetes.adobeaemcloud.net
@@ -13489,6 +13524,7 @@ readiness-stage.wip4.adobe.com
 readiness.wip4.adobe.com
 realtor-to-sell-my-house.myportfolio.com
 rebeccarossncsu.myportfolio.com
+recast.adobe.com
 recreationalequipmen.tt.omtrdc.net
 recruitlifestyle.campaign.adobe.com
 recruitlifestyle-mkt-prod1-cus.campaign.adobe.com
@@ -14062,6 +14098,7 @@ rimadas.myportfolio.com
 ripple-stage.adobe.com
 rise.corp.adobe.com
 rise-dev.corp.adobe.com
+rise-non-prod.adobe.com
 rise-stage.corp.adobe.com
 rishimdesign.myportfolio.com
 ritaquattrocchi.myportfolio.com
@@ -14660,6 +14697,7 @@ scms.cloud.adobe.io
 scms-stage.cloud.adobe.io
 scm.www2.experiencecloud.adobe.com
 sc.omtrdc.net
+scout-admin.corp.adobe.com
 scout-admin.dev.corp.adobe.com
 scout-admin.dev.missionctrl.cloud.adobe.io
 scout-admin-v1.stage.dev.missionctrl.cloud.adobe.io
@@ -14796,6 +14834,8 @@ sekhmet.stage.corp.adobe.com
 sekhmet-stage-or1-vip.corp.adobe.com
 sekhmet-stg-hb-135.corp.adobe.com
 sekhmet-stg-hb-136.corp.adobe.com
+selenium-monitor.corp.adobe.com
+selenium-router.corp.adobe.com
 self-ignite.adobeaemcloud.com
 selfnewnormal.myportfolio.com
 s.email-fordpassrewards.com.cname.campaign.adobe.com
@@ -16183,6 +16223,8 @@ storybook-postoffice.documents.adobe.com
 storybook.w3.documents.adobe.com
 storyclassic.adobe.com
 story-prod.adobe.com
+strata-diagram.sites.corp.adobe.com
+strata.sites.corp.adobe.com
 strazdine.myportfolio.com
 stream-download.frame.io
 streaming.adobe.com
@@ -16915,6 +16957,7 @@ thegoodyeartirerubbercompany-mid-prod1-1.campaign.adobe.com
 thegoodyeartirerubbercompany-mid-stage1-1.campaign.adobe.com
 themathworksinc.tt.omtrdc.net
 theogodmann.myportfolio.com
+theplato.corp.adobe.com
 theravada.na4.documents.adobe.com
 t.hersheys.com.cname.campaign.adobe.com
 theteachingcompany.d1.sc.omtrdc.net
@@ -17173,6 +17216,7 @@ t.pet.boehringer-ingelheim.us.cname.campaign.adobe.com
 t.ps.onstar.com.cname.campaign.adobe.com
 tpt-accounts-dev.corp.adobe.com
 t-qa.mail.adobe.com
+tracer.corp.adobe.com
 traces.signals-gw.adobe.com
 track-dev2-ue1-track.dev.postoffice.adobe.com
 tracker.adobe.com
@@ -17690,6 +17734,7 @@ va6.experiencecloud.adobe.com
 va6.stage.canary.adobe.com
 va6-videos.documents.adobe.com
 va7010240192167.corp.adobe.com
+va7010241102004.corp.adobe.com
 va7010242034164.corp.adobe.com
 va7-njs.experience.adobe.com
 va7.ns1.marketing.adobe.com
@@ -17736,6 +17781,7 @@ vantage-dev.corp.adobe.com
 vantage-prod.corp.adobe.com
 vapor.frame.io
 vapor-storybook.frame.io
+vaportal-dev.corp.adobe.com
 vappstore-dev-xd7-noida.corp.adobe.com
 variabels.myportfolio.com
 variation-declinaison-equilibre.myportfolio.com
@@ -17745,6 +17791,11 @@ vault-220.experiencecloud.adobe.com
 vaultgws.marketing.adobe.com
 vault-hofer.documents.adobe.com
 vault.marketing.adobe.com
+vault-msr.adobe.com
+vault-msr-ams.adobe.com
+vault-msr-dev.adobe.com
+vault-msr-prod.adobe.com
+vault-msr-transit.adobe.com
 vault.ppp.documents.adobe.com
 vault.setec.adobe.com
 vault-test2.dev.or2.adobe.net
@@ -18259,6 +18310,7 @@ worldbank.58e28784636d730c75c17062.c00.adobe.com
 worldbank-mkt-prod1-lb.campaign.adobe.com
 worldbank-mkt-stage1-res.campaign.adobe.com
 wpsadmin.corp.adobe.com
+wpsamiagent.corp.adobe.com
 wpsmysql.corp.adobe.com
 wpsrundeck.corp.adobe.com
 wpssre.corp.adobe.com
@@ -18502,6 +18554,7 @@ xd.adobe.com
 xd.adobelanding.com
 xdce.adobe.com
 xdjiraintegration.adobe.com
+xe-dev.corp.adobe.com
 xehz.adobeaemcloud.com
 xena.adobe.com
 xenialau.myportfolio.com
