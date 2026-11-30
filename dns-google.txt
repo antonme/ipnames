@@ -2359,6 +2359,7 @@ cloudbuild.europe-west9.p.rep.googleapis.com
 cloudbuild.europe-west9.rep.mtls.googleapis.com
 cloudbuild.me-central1.p.rep.googleapis.com
 cloudbuild.me-central2.rep.googleapis.com
+cloudbuild.me-central2.rep.mtls.googleapis.com
 cloudbuild.me-west1.p.rep.googleapis.com
 cloudbuild.me-west1.rep.googleapis.com
 cloudbuild.me-west1.rep.mtls.googleapis.com
@@ -5862,6 +5863,7 @@ content-dataplex.us-west2.rep.mtls.googleapis.com
 content-dataplex.us-west3.rep.mtls.googleapis.com
 content-dataplex.us-west4.p.rep.googleapis.com
 content-dataplex.us-west4.rep.mtls.googleapis.com
+content-dataplex.us-west8.p.rep.googleapis.com
 content-dataplex.us-west8.rep.googleapis.com
 content-dataplex.us-west8.rep.mtls.googleapis.com
 content-dataproc.asia-south1.p.rep.googleapis.com
@@ -6566,6 +6568,7 @@ content-file.africa-south1.rep.mtls.googleapis.com
 content-file.asia-east1.p.rep.googleapis.com
 content-file.asia-east2.p.rep.googleapis.com
 content-file.asia-east2.rep.googleapis.com
+content-file.asia-east2.rep.mtls.googleapis.com
 content-file.asia-northeast1.p.rep.googleapis.com
 content-file.asia-northeast1.rep.googleapis.com
 content-file.asia-northeast1.rep.mtls.googleapis.com
@@ -8440,6 +8443,7 @@ content-ratelimiting.me-central1.rep.mtls.googleapis.com
 content-ratelimiting.me-central2.rep.googleapis.com
 content-ratelimiting.me-west1.rep.googleapis.com
 content-ratelimiting.southamerica-east1.rep.googleapis.com
+content-ratelimiting.us-central2.rep.googleapis.com
 content-ratelimiting.us-central2.rep.mtls.googleapis.com
 content-ratelimiting.us-east1.p.rep.googleapis.com
 content-ratelimiting.us-east1.rep.mtls.googleapis.com
@@ -9671,6 +9675,7 @@ content-test-cloudscheduler.us-east4.p.rep.sandbox.googleapis.com
 content-test-cloudscheduler.us-east4.rep.mtls.sandbox.googleapis.com
 content-test-cloudscheduler.us-east4.rep.sandbox.googleapis.com
 content-test-datastore.eu.rep.sandbox.googleapis.com
+content-test-datastore.us-east4.p.rep.sandbox.googleapis.com
 content-test-datastore.us-east4.rep.mtls.sandbox.googleapis.com
 content-test-datastore.us.rep.sandbox.googleapis.com
 content-test-firestore.europe-west15.rep.mtls.sandbox.googleapis.com
@@ -12014,6 +12019,7 @@ file.europe-north1.rep.googleapis.com
 file.europe-north1.rep.mtls.googleapis.com
 file.europe-west10.rep.googleapis.com
 file.europe-west12.rep.mtls.googleapis.com
+file.europe-west15.p.rep.googleapis.com
 file.europe-west15.rep.googleapis.com
 file.europe-west2.rep.googleapis.com
 file.europe-west3.p.rep.googleapis.com
@@ -12613,6 +12619,7 @@ gkehub.us-east5.rep.mtls.googleapis.com
 gkehub.us-east7.p.rep.googleapis.com
 gkehub.us-east7.rep.googleapis.com
 gkehub.us-east7.rep.mtls.googleapis.com
+gkehub.us-west3.rep.googleapis.com
 gleeok-pacserver.corp.google.com
 glkk.googleapis.com
 globods1-79.googleapis.com
@@ -14890,6 +14897,7 @@ ratelimiting.europe-west15.p.rep.googleapis.com
 ratelimiting.europe-west15.rep.googleapis.com
 ratelimiting.europe-west1.rep.googleapis.com
 ratelimiting.europe-west1.rep.mtls.googleapis.com
+ratelimiting.europe-west2.rep.googleapis.com
 ratelimiting.europe-west3.p.rep.googleapis.com
 ratelimiting.europe-west3.rep.googleapis.com
 ratelimiting.europe-west3.rep.mtls.googleapis.com
@@ -14910,6 +14918,7 @@ ratelimiting.us-east7.p.rep.googleapis.com
 ratelimiting.us-east7.rep.googleapis.com
 ratelimiting.us-east7.rep.mtls.googleapis.com
 ratelimiting.us-south1.rep.googleapis.com
+ratelimiting.us-west2.p.rep.googleapis.com
 ratelimiting.us-west2.rep.googleapis.com
 ratelimiting.us-west2.rep.mtls.googleapis.com
 ratelimiting.us-west3.rep.googleapis.com
