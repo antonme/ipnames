@@ -1817,6 +1817,7 @@ bigtable.me-central2.rep.mtls.googleapis.com
 bigtable.northamerica-northeast1.p.rep.googleapis.com
 bigtable.northamerica-northeast1.rep.googleapis.com
 bigtable.northamerica-northeast1.rep.mtls.googleapis.com
+bigtable.northamerica-northeast2.p.rep.googleapis.com
 bigtable.northamerica-northeast2.rep.mtls.googleapis.com
 bigtable.us-central1.p.rep.googleapis.com
 bigtable.us-central1.rep.googleapis.com
@@ -1905,6 +1906,7 @@ boqcodelabjaimin-pa.europe-north1.rep.mtls.googleapis.com
 boqcodelabjaimin-pa.europe-north2.p.rep.googleapis.com
 boqcodelabjaimin-pa.europe-north2.rep.googleapis.com
 boqcodelabjaimin-pa.europe-north2.rep.mtls.googleapis.com
+boqcodelabjaimin-pa.europe-southwest1.p.rep.googleapis.com
 boqcodelabjaimin-pa.europe-southwest1.rep.googleapis.com
 boqcodelabjaimin-pa.europe-southwest1.rep.mtls.googleapis.com
 boqcodelabjaimin-pa.europe-west10.p.rep.googleapis.com
@@ -3473,6 +3475,7 @@ content-apphub.asia-southeast2.rep.mtls.googleapis.com
 content-apphub.asia-southeast3.p.rep.googleapis.com
 content-apphub.asia-southeast3.rep.googleapis.com
 content-apphub.asia-southeast3.rep.mtls.googleapis.com
+content-apphub.australia-southeast1.p.rep.googleapis.com
 content-apphub.australia-southeast1.rep.googleapis.com
 content-apphub.australia-southeast1.rep.mtls.googleapis.com
 content-apphub.australia-southeast2.p.rep.googleapis.com
@@ -4213,6 +4216,7 @@ content-batch-firestore.southamerica-east1.p.rep.googleapis.com
 content-batch-firestore.southamerica-east1.rep.googleapis.com
 content-batch-firestore.southamerica-west1.p.rep.googleapis.com
 content-batch-firestore.southamerica-west1.rep.googleapis.com
+content-batch-firestore.southamerica-west1.rep.mtls.googleapis.com
 content-batch-firestore.us-central1.p.rep.googleapis.com
 content-batch-firestore.us-central1.rep.googleapis.com
 content-batch-firestore.us-east1.p.rep.googleapis.com
@@ -4554,6 +4558,7 @@ content-bigtable.europe-west9.rep.mtls.googleapis.com
 content-bigtable.me-central2.rep.mtls.googleapis.com
 content-bigtable.northamerica-northeast1.p.rep.googleapis.com
 content-bigtable.northamerica-northeast1.rep.googleapis.com
+content-bigtable.northamerica-northeast1.rep.mtls.googleapis.com
 content-bigtable.northamerica-northeast2.p.rep.googleapis.com
 content-bigtable.northamerica-northeast2.rep.mtls.googleapis.com
 content-bigtable.us-central1.rep.googleapis.com
@@ -4835,6 +4840,7 @@ content-cloudbuild.europe-west12.rep.mtls.googleapis.com
 content-cloudbuild.europe-west15.p.rep.googleapis.com
 content-cloudbuild.europe-west15.rep.googleapis.com
 content-cloudbuild.europe-west15.rep.mtls.googleapis.com
+content-cloudbuild.europe-west1.p.rep.googleapis.com
 content-cloudbuild.europe-west2.rep.googleapis.com
 content-cloudbuild.europe-west4.rep.mtls.googleapis.com
 content-cloudbuild.europe-west6.rep.googleapis.com
@@ -5661,6 +5667,7 @@ content-dataflow.me-central2.rep.mtls.googleapis.com
 content-dataflow.me-west1.p.rep.googleapis.com
 content-dataflow.me-west1.rep.googleapis.com
 content-dataflow.me-west1.rep.mtls.googleapis.com
+content-dataflow.northamerica-northeast1.rep.googleapis.com
 content-dataflow.northamerica-northeast1.rep.mtls.googleapis.com
 content-dataflow.northamerica-northeast2.p.rep.googleapis.com
 content-dataflow.northamerica-northeast2.rep.googleapis.com
@@ -6995,6 +7002,7 @@ content-file.europe-west15.rep.mtls.googleapis.com
 content-file.europe-west1.rep.googleapis.com
 content-file.europe-west1.rep.mtls.googleapis.com
 content-file.europe-west2.p.rep.googleapis.com
+content-file.europe-west2.rep.mtls.googleapis.com
 content-file.europe-west3.p.rep.googleapis.com
 content-file.europe-west3.rep.googleapis.com
 content-file.europe-west3.rep.mtls.googleapis.com
@@ -11896,6 +11904,7 @@ datastudio.us-south1.cloud.google.com
 datastudio.us-south1.rep.mtls.pa.googleapis.com
 datastudio.us-south1.rep.pa.googleapis.com
 datastudio.us-west1.cloud.google.com
+datastudio.us-west1.rep.mtls.pa.googleapis.com
 datastudio.us-west1.rep.pa.googleapis.com
 datastudio.us-west2.cloud.google.com
 datastudio.us-west3.cloud.google.com
@@ -12491,6 +12500,7 @@ eventarcpublishing.asia-southeast1.rep.googleapis.com
 eventarcpublishing.asia-southeast1.rep.mtls.googleapis.com
 eventarcpublishing.asia-southeast2.rep.mtls.googleapis.com
 eventarcpublishing.asia-southeast3.rep.googleapis.com
+eventarcpublishing.asia-southeast3.rep.mtls.googleapis.com
 eventarcpublishing.australia-southeast1.p.rep.googleapis.com
 eventarcpublishing.australia-southeast1.rep.googleapis.com
 eventarcpublishing.australia-southeast1.rep.mtls.googleapis.com
@@ -12748,6 +12758,7 @@ file.europe-north2.rep.googleapis.com
 file.europe-southwest1.p.rep.googleapis.com
 file.europe-west10.p.rep.googleapis.com
 file.europe-west10.rep.googleapis.com
+file.europe-west10.rep.mtls.googleapis.com
 file.europe-west12.p.rep.googleapis.com
 file.europe-west12.rep.googleapis.com
 file.europe-west12.rep.mtls.googleapis.com
@@ -17004,6 +17015,7 @@ storage.asia-east2.rep.mtls.googleapis.com
 storage.asia-northeast1.p.rep.googleapis.com
 storage.asia-northeast1.rep.googleapis.com
 storage.asia-northeast1.rep.mtls.googleapis.com
+storage.asia-northeast2.p.rep.googleapis.com
 storage.asia-northeast3.p.rep.googleapis.com
 storage.asia-northeast3.rep.googleapis.com
 storage.asia-northeast3.rep.mtls.googleapis.com
