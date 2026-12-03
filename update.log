@@ -139275,3 +139275,105 @@ s
 
 == Save names archive
   twimg.com: ok
+[master 964414f5] auto-update names
+ 14 files changed, 1367 insertions(+), 104 deletions(-)
+
+== Resolving external names to ipv6
+Thu Dec  3 07:49:59 AM MSK 2026                ext-dns-adobe.txt  >ipv6-ext-resolve-adobe.txt
+  pscp.tv: fetch failed, retry 1/4 in 10s
+  pscp.tv: ok
+  ozon.ru: ok
+  ozonusercontent.com: ok
+  github.com: ok
+  githubusercontent.com: ok
+  githubassets.com: ok
+  githubcopilot.com: fetch failed, retry 1/4 in 10s
+  githubcopilot.com: fetch failed, retry 2/4 in 20s
+Thu Dec  3 07:52:28 AM MSK 2026                ext-dns-anthropic.txt  >ipv6-ext-resolve-anthropic.txt
+Thu Dec  3 07:52:28 AM MSK 2026                ext-dns-apple.txt  >ipv6-ext-resolve-apple.txt
+  githubcopilot.com: ok
+  github.io: ok
+  ghcr.io: ok
+  apple.com: ok
+  icloud.com: ok
+  icloud-content.com: fetch failed, retry 1/4 in 10s
+  icloud-content.com: ok
+  mzstatic.com: fetch failed, retry 1/4 in 10s
+  mzstatic.com: ok
+  cdn-apple.com: ok
+  aaplimg.com: fetch failed, retry 1/4 in 10s
+  aaplimg.com: fetch failed, retry 2/4 in 20s
+  aaplimg.com: fetch failed, retry 3/4 in 30s
+  aaplimg.com: ok
+  apple-dns.net: fetch failed, retry 1/4 in 10s
+  apple-dns.net: ok
+  apple.news: fetch failed, retry 1/4 in 10s
+  apple.news: ok
+  adobe.com: fetch failed, retry 1/4 in 10s
+  adobe.com: ok
+  adobe.io: ok
+  adobelogin.com: ok
+  adobedc.net: ok
+  behance.net: ok
+  photoshop.com: ok
+  typekit.net: fetch failed, retry 1/4 in 10s
+  typekit.net: fetch failed, retry 2/4 in 20s
+Thu Dec  3 08:01:58 AM MSK 2026                ext-dns-backblaze.txt  >ipv6-ext-resolve-backblaze.txt
+  typekit.net: fetch failed, retry 3/4 in 30s
+  typekit.net: ok
+  frame.io: fetch failed, retry 1/4 in 10s
+  frame.io: ok
+  demdex.net: ok
+  omtrdc.net: fetch failed, retry 1/4 in 10s
+Thu Dec  3 08:05:40 AM MSK 2026                ext-dns-bing.txt  >ipv6-ext-resolve-bing.txt
+Thu Dec  3 08:05:48 AM MSK 2026                ext-dns-facebook.txt  >ipv6-ext-resolve-facebook.txt
+  omtrdc.net: ok
+  pornhub.com: fetch failed, retry 1/4 in 10s
+  pornhub.com: ok
+  phncdn.com: fetch failed, retry 1/4 in 10s
+  phncdn.com: fetch failed, retry 2/4 in 20s
+  phncdn.com: fetch failed, retry 3/4 in 30s
+  phncdn.com: fetch failed, retry 4/4 in 40s
+  phncdn.com: fetch failed
+  backblaze.com: fetch failed, retry 1/4 in 10s
+  backblaze.com: ok
+  backblazeb2.com: ok
+  huggingface.co: fetch failed, retry 1/4 in 10s
+  huggingface.co: fetch failed, retry 2/4 in 20s
+  huggingface.co: fetch failed, retry 3/4 in 30s
+  huggingface.co: ok
+  hf.co: ok
+  hf.space: ok
+  anthropic.com: fetch failed, retry 1/4 in 10s
+  anthropic.com: ok
+  claude.ai: ok
+  claude.com: ok
+  claudeusercontent.com: fetch failed, retry 1/4 in 10s
+  claudeusercontent.com: ok
+  clau.de: ok
+  x.ai: ok
+  grok.com: ok
+  total CT names: 28862
+
+==Probing YouTube cache servers: skipped, list is less than a week old
+
+==Extracting names
+===google
+===youtube
+===facebook
+===tiktok
+===openai
+===bing
+===microsoft
+===twitter
+===ozon
+===github
+===apple
+===adobe
+===pornhub
+===backblaze
+===huggingface
+===anthropic
+===xai
+
+== Save names archive

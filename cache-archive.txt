@@ -14482,6 +14482,7 @@ acivr-mlq3-secondary-pbz.corp.apple.com
 acivr-mlq4-primary-pbz.corp.apple.com
 acivr-odin-datasync1-primary-pbz.corp.apple.com
 acivr-odin-datasync1-secondary-pbz.corp.apple.com
+acivr-odin-datasync3-pbz.corp.apple.com
 acivr-odin-datasync3-secondary-pbz.corp.apple.com
 acivr-parrot1-primary-pbz.corp.apple.com
 acivr-parrot1-secondary-pbz.corp.apple.com
@@ -17053,6 +17054,7 @@ api.twitterstat.us
 api.typekit.com
 api.ueba.azure.com
 api.va.adobedc.net
+api.videoapps.creatorstudio.apple.com
 api.videos.apple.com
 api.weather.msn.com
 api.whatsapp.net
@@ -17211,6 +17213,7 @@ apne1-acivr-cds1-primary-pbz-prod.apple.com
 apne1-acivr-cds1-primary-pbz-prod.spbz.apple.com
 apne1-acivr-cds3-primary-pbz-stage.apple.com
 apne1-acivr-cds3-primary-pbz-stage.spbz.apple.com
+apne1-acivr-datasync3-pbz-stage.spbz.apple.com
 apne1-acivr-enterprise1-primary-pbz-prod.apple.com
 apne1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 apne1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -17845,6 +17848,7 @@ apse1-acivr-cds1-primary-pbz-prod.apple.com
 apse1-acivr-cds1-primary-pbz-prod.spbz.apple.com
 apse1-acivr-cds3-primary-pbz-stage.apple.com
 apse1-acivr-cds3-primary-pbz-stage.spbz.apple.com
+apse1-acivr-datasync3-pbz-stage.spbz.apple.com
 apse1-acivr-enterprise1-primary-pbz-prod.apple.com
 apse1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 apse1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -20559,6 +20563,8 @@ baijialezhuangjiachoushui.adobeaemcloud.net
 bakkot.github.io
 ballon.ozon.ru
 bam290317.ba.ttu.edu
+bandit.awusw2.spbz.apple.com
+bandit.opsdna.apple.com
 bandwidth.voice.google.com
 bangalore-1-ext.vpn.adobe.com
 bangalore-1.vpn.adobe.com
@@ -25467,6 +25473,7 @@ click.openai.com
 click.send.x.com
 click.send.x.com.cdn.cloudflare.net
 clickhouse.3di.corp.adobe.com
+client-analytics-ingress-sbox.apay.apple.com
 client-analytics-ingress.apay.apple.com
 client-api-cdn-itunes-apple-com.v.aaplimg.com
 client-api-cdn.itunes-apple.com.akadns.net
@@ -25589,6 +25596,8 @@ clmvegaservices-apihub.mdn.spbz.apple.com
 clmvegaservices-apihub.msc.spbz.apple.com
 clmvegaservices-apihub.v.aaplimg.com
 clmvegaservices-dev.gse.ist.apple.com
+clmvegaservices-preprod.gse.ist.apple.com
+clmvegaservices-uat.gse.ist.apple.com
 clmvegaservices.apple.com
 clmx.adobeaemcloud.com
 clortho-api.apple.com
@@ -38223,6 +38232,8 @@ deleteme3sep.cm-verify.adobe.com
 deliatest1.cm-verify.adobe.com
 deliatest2.cm-verify.adobe.com
 deliverabilitycloudtools.corp.adobe.com
+delivery-asp.prz.sbz.apple.com
+delivery-sig.prz.sbz.apple.com
 delivery-sig.rno.sbz.apple.com
 deliverynavigator.cloud.google.com
 dell-francou.withgoogle.com
@@ -44400,6 +44411,7 @@ euc1-acivr-cds1-primary-pbz-prod.apple.com
 euc1-acivr-cds1-primary-pbz-prod.spbz.apple.com
 euc1-acivr-cds3-primary-pbz-stage.apple.com
 euc1-acivr-cds3-primary-pbz-stage.spbz.apple.com
+euc1-acivr-datasync3-pbz-stage.spbz.apple.com
 euc1-acivr-enterprise1-primary-pbz-prod.apple.com
 euc1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 euc1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -44617,6 +44629,7 @@ euw1-acivr-cds1-primary-pbz-prod.apple.com
 euw1-acivr-cds1-primary-pbz-prod.spbz.apple.com
 euw1-acivr-cds3-primary-pbz-stage.apple.com
 euw1-acivr-cds3-primary-pbz-stage.spbz.apple.com
+euw1-acivr-datasync3-pbz-stage.spbz.apple.com
 euw1-acivr-enterprise1-primary-pbz-prod.apple.com
 euw1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 euw1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -56202,6 +56215,7 @@ fmcz20-1.fna.fbcdn.net
 fmcz20-1.fna.whatsapp.net
 fmcz21-1.fna.fbcdn.net
 fmcz21-1.fna.whatsapp.net
+fmcz22-1.fna.fbcdn.net
 fmcz22-1.fna.whatsapp.net
 fmcz3-1.fna.fbcdn.net
 fmcz3-1.fna.whatsapp.net
@@ -64604,6 +64618,7 @@ gs-loc-offlinetile-carry.ls.apple.com
 gs-loc-offlinetile-stg.ls.apple.com
 gs-loc-qa.ls.apple.com
 gs-loc-secure-staging.g.apple.com
+gs-loc-secure.g.apple.com
 gs-loc-test.ls.apple.com
 gs-loc-tile-cnstage.ls.apple.com
 gs-loc.apple.com
@@ -65714,6 +65729,7 @@ he.anthropic.com
 he5ek4z54w.data.adobedc.net
 headless.apps.fbsbx.com
 healit.corp.adobe.com
+health-sharing-server.awuse2.sbz.apple.com
 health.apple.com
 healthcare.cloud.google.com
 healthinvestigation.corp.apple.com
@@ -66754,7 +66770,15 @@ ihub-api-gateway-it.apple.com
 ihub-api-gateway-stage.mdn.sbz.apple.com
 ihub-api-gateway-stage.rno.sbz.apple.com
 ihub-api-gateway.ist.apple.com
+ihub-api-gateway.mdn.sbz.apple.com
 ihub-api-gateway.rno.sbz.apple.com
+ihub-radon-it-stage.mdn.sbz.apple.com
+ihub-radon-it.ist.apple.com
+ihub-radon-ut-stage.mdn.sbz.apple.com
+ihub-radon-ut.ist.apple.com
+ihub-radon.ist.apple.com
+ihub-radon.mdn.sbz.apple.com
+ihub-radon.rno.sbz.apple.com
 ihub.corp.adobe.com
 ihubcarbon-it.apple.com
 ihubcarbon-ut.apple.com
@@ -68270,6 +68294,7 @@ joinsights-glass-prod2.corp.adobe.com
 joinsights-glass-stage.corp.adobe.com
 joinsights-glass.corp.adobe.com
 joinus.adobeevents.com
+jona.g.apple.com
 josephofarimathaea.github.io
 jotspot-qa08.corp.google.com
 journal-events.infoapps.apple.com
@@ -71583,6 +71608,7 @@ maps-maintenance-gateway.ls.apple.com
 maps-obfuscator-ext-nonprod.geo.apple.com
 maps-photo-store-ext-nonprod.geo.apple.com
 maps-rio-api.ls.apple.com
+maps-wms-prod.awusw2.sbz.apple.com
 maps.apple.com
 maps.bing.com.au
 maps.developer.apple.com
@@ -73974,8 +74000,10 @@ mobile-api.money.x.com
 mobile-api.payments-dev.x.com
 mobile-api.payments-prod.x.com
 mobile-api.payments-staging.x.com
+mobile-bz-mdn.apple.com
 mobile-gtalk.l.google.com
 mobile-scorecard-builder.an.adobe.com
+mobile.apple.com
 mobile.events.data.microsoft.com
 mobile.events.data.trafficmanager.net
 mobile.facebook.com
@@ -74173,6 +74201,7 @@ mosi.microsoftonline.com
 motav84sbbpu42.geuzjn4jfrjp.iblq045srzlcf.exuvbfj.odwc8dgets6vmfed6nlmeo5e.ttf6w.yeixokfgrstiipj0wesnbjjd2b.f9lajfjcbv.ujyxvggvr6v.v24u7lkcj8ujjhzlv.shofha.online
 motion.apple.com
 motionartwork.apple.com
+motionvfx-apple.awuse2.sbz.apple.com
 moud.apps.fbsbx.com
 movietrailers.apple.com
 movietrailers.apple.com.edgesuite.net
@@ -75085,6 +75114,7 @@ ndr-prd-us3.securitycenter.windows.com
 ndr-prd-weu.securitycenter.windows.com
 ndr-prd-weu3.securitycenter.windows.com
 ne.lazerpenguin.com
+nea-hub.apple.com
 nearbysharing-pa.googleapis.com
 nebula-rca.corp.apple.com
 negocio.corp.google.com
@@ -76150,6 +76180,7 @@ oberon.aec.axle-stage.an.adobe.com
 oberon.dev.axle-stage.an.adobe.com
 oberon.qe5.axle-stage.an.adobe.com
 objects.githubusercontent.com
+obol.g.apple.com
 obola.tt.im
 oborum-proxima.awusw2.spbz.apple.com
 oborum-proxima.opsdna.apple.com
@@ -95473,6 +95504,10 @@ pv-www-apple-cn-shield-stage.apple.com.cn
 pv-www-apple-cn-shield.apple.com.cn
 pv-www-apple-shield-stage.apple.com
 pv-www-apple-shield.apple.com
+pv01p00it-vmsigniant01.rock.apple.com
+pv01p00it-vmsigniant02.rock.apple.com
+pv01p00it-vmsigniant03.rock.apple.com
+pv01p00it-vmsigniant04.rock.apple.com
 pv218qmzox6.prod.cloud.adobe.io
 pv24v41zibm.prod.cloud.adobe.io
 pv2fcqvzl1r.prod.cloud.adobe.io
@@ -105202,6 +105237,9 @@ secure.ucp6-storeint.apple.com
 secure.ucp7-epp.apple.com
 secure.ucp7-store.apple.com
 secure.ucp7-storeint.apple.com
+secure.ucp8-epp.apple.com
+secure.ucp8-store.apple.com
+secure.ucp8-storeint.apple.com
 secure.vi.adobesignpreview.com
 secure.www.apple.com
 secure.www.apple.com.cn
@@ -105211,6 +105249,9 @@ secure10.store.apple.com
 secure10.storeint.apple.com
 secure10.storeint.apple.com.cn
 secure10.www.apple.com.cn
+secure11.epp.apple.com
+secure11.store.apple.com
+secure11.storeint.apple.com
 secure6.epp.apple.com
 secure6.epp.apple.com.cn
 secure6.store.apple.com
@@ -105285,6 +105326,7 @@ securescore-prd-us3.securitycenter.windows.com
 securescore-prd-weu.securitycenter.windows.com
 securescore-prd-weu3.securitycenter.windows.com
 securescore-prd.securitycenter.windows.com
+secureshare.health.apple.com
 securesourcemanager.asia-east1.p.rep.googleapis.com
 securesourcemanager.asia-east1.rep.googleapis.com
 securesourcemanager.asia-east1.rep.mtls.googleapis.com
@@ -106046,6 +106088,7 @@ sharepoint.microsoftonline.com
 sharesettings-gwy.apple.com
 sharesettings-gwy.mdn.spbz.apple.com
 sharesettings-gwy.prz.spbz.apple.com
+sharing.health.apple.com
 shasta.adobe.com
 shasta.stage.adobe.com
 shazam-events.cdn-apple.com
@@ -106086,6 +106129,7 @@ shertjkujako0xus3xibipyxstpc02.tt8lovkj.7.gavrjgyxyniwe.gisudtsosmbtbngf.liu32we
 sheyang.googleapis.com
 shfe53xeve.data.adobedc.net
 shg-incline-prod.apple.com
+shg-sq-device-stage.sbz.apple.com
 shield-apay-cash-wdp-device-prod.pci.prod.apay.apple.com.v.aaplimg.com
 shield-api-trustinsights.nonpci.prod.apay.apple.com.v.aaplimg.com
 shield-client-analytics-ingress-prod.nonpci.prod.apay.apple.com.v.aaplimg.com
@@ -108224,6 +108268,9 @@ sq-carrier.tnjcn.sbz.apple.com
 sq-clara-stage.apple.com
 sq-clara-stage.mdn.sbz.apple.com
 sq-clara-uat.apple.com
+sq-clara.apple.com
+sq-clara.mdn.sbz.apple.com
+sq-clara.rno.sbz.apple.com
 sq-device-cn-stage.mdn.sbz.apple.com
 sq-device-cn.apple.com
 sq-device-proxy-stage.apple.com
@@ -111813,6 +111860,7 @@ tr9prwwxbbosdslfmgumgxbnfx.e5uiomb1c6akrrjr4sfxlvdlylyhulnzqi.ipomkqbijjg9ddegw4
 traansalte.xn--google.com
 traanslae.xn--google.com
 traansslate.xn--google.com
+trace-beta.apple.com
 trace.apple.com
 tracedepot-pa.clients6.google.com
 tracer.corp.adobe.com
@@ -112361,6 +112409,11 @@ ucp7-as-images.apple.com
 ucp7-epp.apple.com
 ucp7-store.apple.com
 ucp7-storeint.apple.com
+ucp8-as-assets.apple.com
+ucp8-as-images.apple.com
+ucp8-epp.apple.com
+ucp8-store.apple.com
+ucp8-storeint.apple.com
 ud1mcqccz8joomz70.olg8lihejf.e41hegx.bnwnwh.dn9ccotdwurwxvfg3nrw8m8pdtss8x.ttgrfpjo4y7oji1.rmls8ccxar07srfi50f40qjhbi50a.ujyxvggvr6v.v24u7lkcj8ujjhzlv.shofha.online
 udlbook.github.io
 udp.adobe.io
@@ -112977,6 +113030,7 @@ use1-acivr-cds1-primary-pbz-prod.apple.com
 use1-acivr-cds1-primary-pbz-prod.spbz.apple.com
 use1-acivr-cds3-primary-pbz-stage.apple.com
 use1-acivr-cds3-primary-pbz-stage.spbz.apple.com
+use1-acivr-datasync3-pbz-stage.spbz.apple.com
 use1-acivr-enterprise1-primary-pbz-prod.apple.com
 use1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 use1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -113454,6 +113508,7 @@ usw2-acivr-cds1-primary-pbz-prod.apple.com
 usw2-acivr-cds1-primary-pbz-prod.spbz.apple.com
 usw2-acivr-cds3-primary-pbz-stage.apple.com
 usw2-acivr-cds3-primary-pbz-stage.spbz.apple.com
+usw2-acivr-datasync3-pbz-stage.spbz.apple.com
 usw2-acivr-enterprise1-primary-pbz-prod.apple.com
 usw2-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 usw2-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -114847,6 +114902,7 @@ web-sandbox.oaiusercontent.com
 web-sg.tiktok.com
 web-sg.tiktok.com.edgekey.net
 web-stage.corp.adobe.com
+web-static.cdn-apple.com
 web-tc.push.apple.com
 web-ttp2.us.tiktok.com
 web-ttp2.us.tiktok.com.edgesuite.net
