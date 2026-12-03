@@ -1813,7 +1813,6 @@ api-apac-stg.mec.infra.teams.microsoft.com
 api.appservice.northwest.azs-longhaul-05.selfhost.corp.microsoft.com
 api.appservice.sh.mtccn.microsoft.com
 api.aps.skype.com
-api-aps-skype.trafficmanager.net
 api.asm.skype.com
 api-au.securitycenter.windows.com
 api-au.security.microsoft.com
@@ -7229,29 +7228,28 @@ cortexonemsedu.blob.core.windows.net
 cosinefuzztest.microsoft.com
 cosmic.1drv.com
 cosmic-app-deployment-certificate.cosmic.office.net
-cosmic-centralus-ns-6f5b041cc6ac.trafficmanager.net
 cosmic-eastus2-ns-82005873347c.trafficmanager.net
+cosmic-eastus-ns-784b4b170fdc.trafficmanager.net
 cosmicfeedback.microsoft.com
 cosmic-francecentral-ns-51b146d42ca4.trafficmanager.net
-cosmic-francecentral-ns-94477829785e.trafficmanager.net
+cosmic-francecentral-ns-9895ca0993ad.trafficmanager.net
 cosmic.geneva.msit.api.personalization.ideas.microsoft.com
 cosmic.geneva.prod.api.personalization.ideas.microsoft.com
 cosmic.geneva.sdf.api.personalization.ideas.microsoft.com
+cosmic-germanywestcentral-ns-6b40c0259f53.trafficmanager.net
+cosmic-germanywestcentral-ns-6c9f81580733.trafficmanager.net
 cosmic-infra.office.net
 cosmiclog.msnbc.msn.com
-cosmic-northeurope-ns-21a646e7c3b5.trafficmanager.net
-cosmic-northeurope-ns-6cb422b747a6.trafficmanager.net
 cosmic-northeurope-ns-a0ad1e4e6dd7.trafficmanager.net
 cosmic-northeurope-ns-b53ab001a44a.trafficmanager.net
-cosmic-northeurope-ns-cd0dfb7076c1.trafficmanager.net
-cosmic-northeurope-ns-d488690744e8.trafficmanager.net
-cosmic-northeurope-ns-db618e838d6b.trafficmanager.net
+cosmic-northeurope-ns-fb376af5c3d0.trafficmanager.net
 cosmic.office.net
 cosmicplatformtest-sdf.cosmic-ppe.office.net
+cosmic-polandcentral-ns-9ecac325c15d.trafficmanager.net
 cosmic-prod.office.net
-cosmic-swedencentral-ns-f3c1a813a933.trafficmanager.net
 cosmic.tnm.teams.microsoft.com
-cosmic-westeurope-ns-ce84d62329c8.trafficmanager.net
+cosmic-westeurope-ns-018d0b8c6998.trafficmanager.net
+cosmic-westeurope-ns-88144bbe956e.trafficmanager.net
 cosmos.azure.com
 cosmos-compassv2int-1.corp.microsoft.com
 cosmos-compassv2int-2.corp.microsoft.com
@@ -10745,6 +10743,7 @@ epx-enterpriseproxy.d03-081.ic3-calling-enterpriseproxy.01-westus-prod.cosmic.of
 epx-enterpriseproxy.d03-087.ic3-calling-enterpriseproxy.01-centralus-prod.cosmic.office.net
 epx-enterpriseproxy.d03-094.ic3-calling-enterpriseproxy.01-eastus2-prod.cosmic.office.net
 epx-enterpriseproxy.d03-095.ic3-calling-enterpriseproxy.01-eastus2-prod.cosmic.office.net
+epx-enterpriseproxy.d03-096.ic3-calling-enterpriseproxy.01-eastus2-prod.cosmic.office.net
 epx.euno-01.ic3-calling-enterpriseproxy.northeurope-prod.cosmic.office.net
 epx.euno-02.ic3-calling-enterpriseproxy.northeurope-prod.cosmic.office.net
 epx.euno-03.ic3-calling-enterpriseproxy.northeurope-prod.cosmic.office.net
@@ -12052,6 +12051,7 @@ fe2cr.update.microsoft.com
 fe2.update.microsoft.com
 fe37c60c646a4b09b315c68865ebdea6.fp.measure.office.com
 fe3cr.delivery.mp.microsoft.com
+fe3.delivery.mp.microsoft.com
 fe497bb9351f4fdbaa8e5237e2800447.fp.measure.office.com
 fe4d1c20b26848f5bd7dbccf2b39d724.fp.measure.office.com
 fe574801b7b8487dafdb278b01e41e9a.fp.measure.office.com
@@ -12734,6 +12734,7 @@ gig-ai-g-prod-westeurope-4-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-5-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-6-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-7-app-v4-tag.westeurope.cloudapp.azure.com
+gig-ai-prod-northeurope-global.trafficmanager.net
 gig-ai-prod-westeurope-global.trafficmanager.net
 giseralt-my.sharepoint.com
 gisgp.corp.microsoft.com
@@ -19928,6 +19929,7 @@ onedscolprdfrc54.francecentral.cloudapp.azure.com
 onedscolprdfrc55.francecentral.cloudapp.azure.com
 onedscolprdfrc56.francecentral.cloudapp.azure.com
 onedscolprdfrc57.francecentral.cloudapp.azure.com
+onedscolprdfrc58.francecentral.cloudapp.azure.com
 onedscolprdfrc59.francecentral.cloudapp.azure.com
 onedscolprdfrc60.francecentral.cloudapp.azure.com
 onedscolprdfrc61.francecentral.cloudapp.azure.com
@@ -20392,6 +20394,7 @@ partition-cname-ic3-messaging-mfe-2.d02-013.ic3-messaging-mfe.01-westeurope-prod
 partition-cname-ic3-messaging-mfe-2.d02-038.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-106.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-202.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
+partition-cname-ic3-messaging-mfe-2.d02-203.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-206.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-207.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-235.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
@@ -20487,6 +20490,7 @@ partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-002.ic3-edf-troute
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-003.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-003.ic3-edf-trouter.01-polandcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-005.ic3-edf-trouter.01-northeurope-prod.cosmic.office.net
+partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-007.ic3-edf-trouter.01-polandcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-008.ic3-edf-trouter.01-northeurope-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-010.ic3-edf-trouter.01-francecentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-010.ic3-edf-trouter.01-polandcentral-prod.cosmic.office.net
@@ -20507,6 +20511,7 @@ partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-073.ic3-edf-troute
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-083.ic3-edf-trouter.01-northeurope-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-084.ic3-edf-trouter.01-northeurope-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-1.d02-086.ic3-edf-trouter.01-northeurope-prod.cosmic.office.net
+partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-002.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-003.ic3-edf-trouter.01-polandcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-005.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-006.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
@@ -20559,6 +20564,7 @@ partition-cname-trouter.pub-ent-frce-12.ic3-edf-trouter.francecentral-prod.cosmi
 partition-cname-trouter.pub-ent-frce-13.ic3-edf-trouter.francecentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-plce-04.ic3-edf-trouter.polandcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-plce-07.ic3-edf-trouter.polandcentral-prod.cosmic.office.net
+partition-cname-trouter.pub-ent-plce-08.ic3-edf-trouter.polandcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-plce-11.ic3-edf-trouter.polandcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-plce-14.ic3-edf-trouter.polandcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-sece-03.ic3-edf-trouter.swedencentral-prod.cosmic.office.net
@@ -21503,6 +21509,7 @@ presence-presence-1.d03-006.ic3-unified-presence.01-westeurope-prod.cosmic.offic
 presence-presence-1.d03-011.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-015.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-016.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
+presence-presence-1.d03-018.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-019.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-020.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-1.d03-024.ic3-unified-presence.01-swedencentral-prod.cosmic.office.net
@@ -21554,6 +21561,7 @@ presence-presence-3.d03-096.ic3-unified-presence.01-northeurope-prod.cosmic.offi
 presence-presence-3.d03-098.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-3.d03-099.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-4.d03-001.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
+presence-presence-4.d03-002.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-003.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-004.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-005.ic3-unified-presence.01-swedencentral-prod.cosmic.office.net
@@ -21574,6 +21582,7 @@ presence-presence-4.d03-074.ic3-unified-presence.01-francecentral-prod.cosmic.of
 presence-presence-4.d03-075.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-076.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-092.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
+presence-presence-4.d03-104.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence.sece-e-prod.ic3-unified-presence.swedencentral-prod.cosmic.office.net
 presence.services.sfb.trafficmanager.net
 presence.skype.com
@@ -27570,6 +27579,7 @@ windowsupdate.microsoft.com
 winfb-es.microsoft.com
 winfb.geneva.keyvault.ppe.microsoft.com
 winfx.msdn.microsoft.com
+win-global-asimov-leafs-events-data.trafficmanager.net
 winkomun-my.sharepoint.com
 winliveid.spaces.live.com
 winperemoteexecutionservice.office.net
@@ -27683,7 +27693,6 @@ wsx.b.dl.delivery.mp.microsoft.com
 wtafiles.blob.core.windows.net
 wtwonline.sharepoint.com
 wu1.philly.selfhost.corp.microsoft.com
-wu-b-net.trafficmanager.net
 wuk.consumer.suite.office.com
 wuk.learningapp.microsoft.com
 wuk.offlineconsumer.suite.office.com

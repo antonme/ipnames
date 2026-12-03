@@ -4851,6 +4851,7 @@ api-use2b.smoot.apple.com
 api-use2c.smoot.apple.com
 api-usw2b.smoot.apple.com
 api-usw2c.smoot.apple.com
+api.videoapps.creatorstudio.apple.com
 api-video-ci.smoot.apple.com
 api.videos.apple.com
 api-video.smoot.apple.com
@@ -4875,6 +4876,7 @@ apne1-acivr-d01-secondary-pbz-prod.spbz.apple.com
 apne1-acivr-d032-primary-pbz-stage.spbz.apple.com
 apne1-acivr-d032-secondary-pbz-stage.apple.com
 apne1-acivr-d04-secondary-pbz-stage.spbz.apple.com
+apne1-acivr-datasync3-pbz-stage.spbz.apple.com
 apne1-acivr-enterprise1-primary-pbz-prod.apple.com
 apne1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 apne1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -6126,6 +6128,8 @@ bag.itunes.apple.com.edgesuite.net
 bag.itunes.g.aaplimg.com
 bag.itunes.trbo.apple.com
 bag-smoot.v.aaplimg.com
+bandit.awusw2.spbz.apple.com
+bandit.opsdna.apple.com
 banners.itunes.apple.com
 banners.store.apple.com
 banyan.apple.com
@@ -7156,6 +7160,7 @@ clearmater-dark.apple.com
 click.apple.com
 clickwrap.apple.com
 client-analytics-ingress.apay.apple.com
+client-analytics-ingress-sbox.apay.apple.com
 client-api-cdn.itunes-apple.com.akadns.net
 client-api-cdn-itunes-apple-com.v.aaplimg.com
 client-api.itunes.apple.com
@@ -7170,6 +7175,8 @@ clmvegaservices-apihub.msc.spbz.apple.com
 clmvegaservices-apihub.v.aaplimg.com
 clmvegaservices.apple.com
 clmvegaservices-dev.gse.ist.apple.com
+clmvegaservices-preprod.gse.ist.apple.com
+clmvegaservices-uat.gse.ist.apple.com
 clockwork-apple.com
 clortho-api.apple.com
 clortho.apple.com
@@ -8358,6 +8365,8 @@ deimos3.apple.com
 deimos.apple.com
 dejavu.apple.com
 dejavu-dcassets.apple.com
+delivery-asp.prz.sbz.apple.com
+delivery-sig.prz.sbz.apple.com
 delivery-sig.rno.sbz.apple.com
 delta.hwte.apple.com
 delta.msi.ops.apple.com
@@ -16966,6 +16975,7 @@ euc1-acivr-d032-primary-pbz-stage.spbz.apple.com
 euc1-acivr-d032-secondary-pbz-stage.spbz.apple.com
 euc1-acivr-d04-primary-pbz-stage.spbz.apple.com
 euc1-acivr-d04-secondary-pbz-stage.apple.com
+euc1-acivr-datasync3-pbz-stage.spbz.apple.com
 euc1-acivr-enterprise1-primary-pbz-prod.apple.com
 euc1-acivr-enterprise1-primary-pbz-prod.spbz.apple.com
 euc1-acivr-enterprise1-secondary-pbz-prod.apple.com
@@ -18812,6 +18822,7 @@ gr-carry-api-music-aapse2b.smoot.apple.com
 gr-carry-api-music-aeun1a.smoot.apple.com
 gr-carry-api-music-aeus1b.smoot.apple.com
 gr-carry-api-music-aeuw1a.smoot.apple.com
+gr-carry-api-music-aeuw1b.smoot.apple.com
 gr-carry-api-music-asae1a.smoot.apple.com
 gr-carry-api-music-asae1b.smoot.apple.com
 gr-carry-api-music-ause1b.smoot.apple.com
@@ -18819,6 +18830,7 @@ gr-carry-api-music-ause1c.smoot.apple.com
 gr-carry-api-music-ause2a.smoot.apple.com
 gr-carry-api-music-ause2b.smoot.apple.com
 gr-carry-api-music-ausw2a.smoot.apple.com
+gr-carry-api-music-ausw2b.smoot.apple.com
 gr-carry-api-music-ci-ausw2a.smoot.apple.com
 gr-carry-api-music-ci.smoot.apple.com
 gr-carry-api-music-r-aape1a.smoot.apple.com
@@ -18836,6 +18848,7 @@ gr-carry-api-music-r-aeun1b.smoot.apple.com
 gr-carry-api-music-r-aeus1b.smoot.apple.com
 gr-carry-api-music-r-aeus1c.smoot.apple.com
 gr-carry-api-music-r-aeuw1a.smoot.apple.com
+gr-carry-api-music-r-aeuw1b.smoot.apple.com
 gr-carry-api-music-r-asae1b.smoot.apple.com
 gr-carry-api-music-r-ause1b.smoot.apple.com
 gr-carry-api-music-r-ause1c.smoot.apple.com
@@ -18975,6 +18988,7 @@ gs-loc-new.ls-apple.com.akadns.net
 gs-loc-offlinetile-carry.ls.apple.com
 gs-loc-offlinetile-stg.ls.apple.com
 gs-loc-qa.ls.apple.com
+gs-loc-secure.g.apple.com
 gs-loc-secure-staging.g.apple.com
 gs-loc-st14-itms8-daiquiri-ext05-r01.ls.apple.com
 gs-loc-st1.apple.com
@@ -20676,6 +20690,7 @@ guzzoni-aaps1a.smoot.apple.com
 guzzoni-aaps1b.smoot.apple.com
 guzzoni-aapse1a.smoot.apple.com
 guzzoni-aapse1b.smoot.apple.com
+guzzoni-aapse2a.smoot.apple.com
 guzzoni-aapse2b.smoot.apple.com
 guzzoni-aeun1a.smoot.apple.com
 guzzoni-aeun1b.smoot.apple.com
@@ -20693,6 +20708,7 @@ guzzoni-ause1b.smoot.apple.com
 guzzoni-ause1c.smoot.apple.com
 guzzoni-ause2a.smoot.apple.com
 guzzoni-ause2b.smoot.apple.com
+guzzoni-ausw2a.smoot.apple.com
 guzzoni-ausw2b.smoot.apple.com
 guzzoni-ci-ausw2a.smoot.apple.com
 guzzoni-ci.smoot.apple.com
@@ -20745,6 +20761,7 @@ hd-webmail-pbz-prod.spbz.apple.com
 health.apple.com
 health-assets.cdn-apple.com
 healthinvestigation.corp.apple.com
+health-sharing-server.awuse2.sbz.apple.com
 hedgehog.apple.com
 hefa.apple.com
 hekou.apple.com
@@ -21480,6 +21497,7 @@ igb.apple.com.g.apple.com
 ig-old.apple.com
 ihub-api-gateway.ist.apple.com
 ihub-api-gateway-it.apple.com
+ihub-api-gateway.mdn.sbz.apple.com
 ihub-api-gateway.rno.sbz.apple.com
 ihub-api-gateway-stage.mdn.sbz.apple.com
 ihub-api-gateway-stage.rno.sbz.apple.com
@@ -21499,6 +21517,13 @@ ihubnitrogen-ut.ops.apple.com
 ihuboxygen.apple.com
 ihuboxygen-it.apple.com
 ihuboxygen-ut.apple.com
+ihub-radon.ist.apple.com
+ihub-radon-it.ist.apple.com
+ihub-radon-it-stage.mdn.sbz.apple.com
+ihub-radon.mdn.sbz.apple.com
+ihub-radon.rno.sbz.apple.com
+ihub-radon-ut.ist.apple.com
+ihub-radon-ut-stage.mdn.sbz.apple.com
 iknowsearch-ats1-it.apple.com
 il1-edge-sx-001.aaplimg.com
 il1-edge-sx-002.aaplimg.com
@@ -22193,6 +22218,7 @@ jobs-usw2.apple.com
 jobs.v.aaplimg.com
 jointventure.apple.com
 jointventure.cdn-apple.com
+jona.g.apple.com
 joshwangtw.explr.poc.cp.sap.apple.com
 journal-events.infoapps.apple.com
 journey.pcms.apple.com
@@ -23548,6 +23574,7 @@ maps-rio-api-staging.ls.apple.com
 mapsweb-mr36d-kryptonite-k8straefik.ls.apple.com
 mapsweb-pv50-kryptonite-k8straefik.ls.apple.com
 mapsweb-sl61-bistunium-k8straefik.ls.apple.com
+maps-wms-prod.awusw2.sbz.apple.com
 mapsws.apple-mapkit.com
 map-uschi5.apple-dns.net
 map-usden5.apple-dns.net
@@ -25898,6 +25925,7 @@ mobilebackup-ic2.icloud.com
 mobilebackup-ic4.icloud.com
 mobilebackup.icloud.com
 mobilebackup-internal.icloud.com
+mobile-bz-mdn.apple.com
 mobilecmd.apple.com
 mobilecmd.prod.v.aaplimg.com
 mobile-ist.apple.com
@@ -25932,6 +25960,7 @@ mosaic-external-ingestion-gateway-telemetry.rno.sbz.apple.com
 mosaic-external-ingestion-gateway-telemetry.v.aaplimg.com
 motion.apple.com
 motionartwork.apple.com
+motionvfx-apple.awuse2.sbz.apple.com
 movies03.info.apple.com
 movies04.info.apple.com
 movies.apple.com
@@ -26769,6 +26798,7 @@ nct-uncover14p00ls-gsp32-ssl-2003.ls.apple.com
 nc-unbrick2.apple.com
 nc-xml-origin.apple.com
 ne-access.apple.com
+nea-hub.apple.com
 nebula-rca.corp.apple.com
 nedcom2.apple.com
 neinv.explr.poc.cp.sap.apple.com
@@ -27651,6 +27681,7 @@ oauth.apple.com
 oauth.link.apple.com
 oauth.v.aaplimg.com
 obelixui-testintg-vpc0-792308315.explr.poc.cp.sap.apple.com
+obol.g.apple.com
 oborum-proxima.awusw2.spbz.apple.com
 oborum-proxima.opsdna.apple.com
 obuk-fds.apple.com
@@ -47677,6 +47708,10 @@ pushws.fe.apple-dns.net
 pushws-ic1.icloud.com
 pushws-ic2.icloud.com
 pushws.icloud.com
+pv01p00it-vmsigniant01.rock.apple.com
+pv01p00it-vmsigniant02.rock.apple.com
+pv01p00it-vmsigniant03.rock.apple.com
+pv01p00it-vmsigniant04.rock.apple.com
 pv01sa-c01.siri.apple.com
 pv01sa-c04.siri.apple.com
 pv01sa-c80.siri.apple.com
@@ -49403,6 +49438,9 @@ secure10.store.apple.com
 secure10.storeint.apple.com
 secure10.storeint.apple.com.cn
 secure10.www.apple.com.cn
+secure11.epp.apple.com
+secure11.store.apple.com
+secure11.storeint.apple.com
 secure1.downloads.apple.com
 secure1.downloads-old.apple.com
 secure1.downloads.v.aaplimg.com
@@ -49508,6 +49546,7 @@ secure.nc-epp.apple.com
 secure.nc-store.apple.com
 secure.nwk-downloads.v.aaplimg.com
 secure.nwk-epp.v.aaplimg.com
+secureshare.health.apple.com
 secure.store.apple.com
 secure.store.gcsis-apple.com.akadns.net
 secure.storeint.apple.com
@@ -49534,6 +49573,9 @@ secure.ucp6-storeint.apple.com
 secure.ucp7-epp.apple.com
 secure.ucp7-store.apple.com
 secure.ucp7-storeint.apple.com
+secure.ucp8-epp.apple.com
+secure.ucp8-store.apple.com
+secure.ucp8-storeint.apple.com
 secure.www.apple.com
 secure.www.apple.com.cn
 security.apple.com
@@ -50064,6 +50106,7 @@ sharesettings-gwy.apple.com
 sharesettings-gwy.mdn.spbz.apple.com
 sharesettings-gwy.prz.spbz.apple.com
 share.we.apple-dns.net
+sharing.health.apple.com
 sha-sq-carrier.sbz.apple.com
 sha-sq-carrier-stage.sbz.apple.com
 shazam.apple.com
@@ -50078,6 +50121,7 @@ sh-buyiphone8.apple.com
 sh-buyiphone9.apple.com
 shelbywm.apple.com
 shg-incline-prod.apple.com
+shg-sq-device-stage.sbz.apple.com
 shield-013-ci.blobshield.apple.com
 shield-aos-stage.apple.com
 shield-apay-cash-wdp-device-prod.pci.prod.apay.apple.com.v.aaplimg.com
@@ -50656,6 +50700,9 @@ sq-carrier-stage.apple.com
 sq-carrier-stage.apple.com.cn
 sq-carrier.tnjcn.sbz.apple.com
 sq-carrier-uat-stage.mdn.sbz.apple.com
+sq-clara.apple.com
+sq-clara.mdn.sbz.apple.com
+sq-clara.rno.sbz.apple.com
 sq-clara-stage.apple.com
 sq-clara-stage.mdn.sbz.apple.com
 sq-clara-uat.apple.com
@@ -52057,6 +52104,7 @@ tpms-ssw.btp.apple.com
 tpms-ssw-prod-ext.awuse1.sbz.apple.com
 tpms-ssw-prod-ext.awusw2.sbz.apple.com
 trace.apple.com
+trace-beta.apple.com
 tracker.apple.com
 trackingshipment.apple.com
 trade-in-diagnostic-prod-ext.mdn.sbz.apple.com
@@ -52306,6 +52354,11 @@ ucp7-as-images.apple.com
 ucp7-epp.apple.com
 ucp7-store.apple.com
 ucp7-storeint.apple.com
+ucp8-as-assets.apple.com
+ucp8-as-images.apple.com
+ucp8-epp.apple.com
+ucp8-store.apple.com
+ucp8-storeint.apple.com
 ue11sa-x01.apple.com
 ue11sa-x02.apple.com
 ue11sa-x03.apple.com
@@ -56407,6 +56460,7 @@ www2.apple.com
 www2.seminars.apple.com
 www.ads-apple.com.cn
 www.afl.info.apple.com
+www.airport.us
 www.anat.apple.com
 www-apple-cn-stage.alcnb.sbz.apple.com
 www-apple-cn-stage.alcns.sbz.apple.com
@@ -56464,6 +56518,7 @@ www.germany.euro.apple.com
 www.greenpanglobalstaging.l005.usqas5.mediaedge.v.aaplimg.com
 www.guide.apple.com
 www.holland.euro.apple.com
+www.ibook.info
 www.icloud.com
 www.icloud.com.cn
 www.icloud.com.edgesuite.net
@@ -56479,6 +56534,7 @@ www.info.apple.com
 www.inspectieresultaten.icloud.com
 www.iphone.apple.com
 www.it.nfapeuro.apple.com
+www.itools.info
 www.itunes.com
 www.iworktrialbuy.apple.com
 www.kreasifb.blobstore.apple.com
@@ -56527,6 +56583,7 @@ www.store.apple.com
 wwwsupp2.apple.com
 wwwsupp.apple.com
 www.support.apple.com
+www.thinkdifferent.us
 www.tips.apple.com
 www.trafficexchange.info.apple.com
 www.tsu.blobstore.apple.com
