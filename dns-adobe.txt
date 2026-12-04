@@ -505,6 +505,8 @@ agentic-builder-dev.corp.adobe.com
 agentic-builder-sandbox.corp.adobe.com
 agentic-builder-stg.corp.adobe.com
 agenticops.corp.adobe.com
+agenticops-mct.corp.adobe.com
+agenticops-mct-stg.corp.adobe.com
 agenticops-stg.corp.adobe.com
 agentiops-dev.corp.adobe.com
 agent-mcp.touchstone.corp.adobe.com
@@ -736,6 +738,7 @@ api-gateway-cc-prd.infra.adobe.io
 api-gateway-cc-prd-irl1.infra.adobe.io
 api-gateway-cc-prd-jpn3.infra.adobe.io
 api-gateway-cc-prd-or2.infra.adobe.io
+api-gateway-cc-prd-va6.infra.adobe.io
 api-internal-au-dev.schedule.adobe.com
 api-internal-ca-dev.schedule.adobe.com
 api.klam.adobe.com
@@ -2942,8 +2945,10 @@ dmz-ccp.adobe.com
 d.ns.campaign.adobe.com
 dns.corp.adobe.com
 dntq.adobeaemcloud.net
+doc-dacoe.adobe.com
 docgen.adobe.com
 docker.3di.corp.adobe.com
+docker.demdex.net
 docs.adobe.com
 docs.dcai-noida.corp.adobe.com
 docs.styx.adobe.com
@@ -5643,6 +5648,7 @@ nonprod-edge-graph.adobe.io
 nonprod.exchange.adobe.com
 nonprod.interactionlayer.adobe.com
 nontreaties.adobeaemcloud.com
+northstar.corp.adobe.com
 notify.adobe.io
 nova.adobe.io
 nova.corp.adobe.com
@@ -6161,6 +6167,7 @@ or1010050188018.corp.adobe.com
 or1010050188060.corp.adobe.com
 or1010050188063.corp.adobe.com
 or1010050192027.corp.adobe.com
+or1010050192156.corp.adobe.com
 or1010050194019.corp.adobe.com
 or1010050194034.corp.adobe.com
 or1010050194035.corp.adobe.com
@@ -8830,6 +8837,7 @@ technica11y.corp.adobe.com
 technologypartners.stage2.adobe.com
 techstack.corp.adobe.com
 telegraf.3di.corp.adobe.com
+telegraph.co.uk.ssl.sc.omtrdc.net
 teleport-role.corp.adobe.com
 teleport-role-dev.corp.adobe.com
 teleport-secondary.sharedservices.frame.io
@@ -9686,6 +9694,7 @@ yongchui.adobeaemcloud.net
 yp1node01.corp.adobe.com
 yp1node02.corp.adobe.com
 yp4m.adobeaemcloud.com
+ys7cockpit.corp.adobe.com
 yt-ols.adobe.com
 yuegai.adobeaemcloud.net
 yukon.adobe.com
