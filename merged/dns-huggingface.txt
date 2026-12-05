@@ -26,11 +26,13 @@ bigscience.huggingface.co
 billing.api-inference.huggingface.co
 cas-bridge.xethub-eu.hf.co
 cas-bridge.xethub.hf.co
+cas-server.xethub-eu.hf.co
 cas-server.xethub.hf.co
 cdn-avatars.huggingface.co
 cdn-datasets.huggingface.co
 cdn.huggingface.co
 cdn-lfs-dev.huggingface.co
+cdn-lfs-eu-1.hf.co
 cdn-lfs.huggingface.co
 cdn-lfs-us-1.hf.co
 cdn-lfs-us-1.huggingface.co
@@ -62,6 +64,7 @@ eu-west-3.aws.cdn.hf.co
 eu-west-3.us.aws.cdn.hf.co
 fast.hf.co
 games.huggingface.co
+gcp.cdn.hf.co
 google-sdxl.hf.space
 grafana.huggingface.co
 hello.default.api.infinity.huggingface.co

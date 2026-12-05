@@ -140307,3 +140307,14 @@ s
 ===xai
 
 == Save names archive
+[master bcf8cab9] auto-update names
+ 6 files changed, 346 insertions(+), 13 deletions(-)
+
+== Resolving names to ipv6
+Sat Dec  5 09:46:31 AM MSK 2026                dns-adobe.txt  >ipv6-resolve-adobe.txt
+Sat Dec  5 09:54:23 AM MSK 2026                dns-anthropic.txt  >ipv6-resolve-anthropic.txt
+Sat Dec  5 09:54:36 AM MSK 2026                dns-apple.txt  >ipv6-resolve-apple.txt
+Sat Dec  5 10:16:07 AM MSK 2026                dns-backblaze.txt  >ipv6-resolve-backblaze.txt
+Sat Dec  5 10:16:58 AM MSK 2026                dns-bing.txt  >ipv6-resolve-bing.txt
+Sat Dec  5 10:17:05 AM MSK 2026                dns-expressvpn.txt  >ipv6-resolve-expressvpn.txt
+Sat Dec  5 10:17:14 AM MSK 2026                dns-facebook.txt  >ipv6-resolve-facebook.txt
