@@ -27882,6 +27882,7 @@ content-alloydb.australia-southeast2.p.rep.googleapis.com
 content-alloydb.australia-southeast2.rep.googleapis.com
 content-alloydb.europe-central2.p.rep.googleapis.com
 content-alloydb.europe-central2.rep.googleapis.com
+content-alloydb.europe-central2.rep.mtls.googleapis.com
 content-alloydb.europe-north1.p.rep.googleapis.com
 content-alloydb.europe-north1.rep.googleapis.com
 content-alloydb.europe-north2.p.rep.googleapis.com
@@ -28936,6 +28937,7 @@ content-bigquerydatatransfer.europe-west6.rep.googleapis.com
 content-bigquerydatatransfer.europe-west8.rep.googleapis.com
 content-bigquerydatatransfer.europe-west9.rep.googleapis.com
 content-bigquerydatatransfer.europe-west9.rep.mtls.googleapis.com
+content-bigquerydatatransfer.me-central2.p.rep.googleapis.com
 content-bigquerydatatransfer.me-central2.rep.googleapis.com
 content-bigquerydatatransfer.me-central2.rep.mtls.googleapis.com
 content-bigquerydatatransfer.northamerica-northeast1.p.rep.googleapis.com
@@ -29116,6 +29118,7 @@ content-bigquerystorage.europe-west6.rep.mtls.googleapis.com
 content-bigquerystorage.europe-west8.p.rep.googleapis.com
 content-bigquerystorage.europe-west8.rep.googleapis.com
 content-bigquerystorage.europe-west8.rep.mtls.googleapis.com
+content-bigquerystorage.europe-west9.p.rep.googleapis.com
 content-bigquerystorage.europe-west9.rep.googleapis.com
 content-bigquerystorage.europe-west9.rep.mtls.googleapis.com
 content-bigquerystorage.me-central2.rep.mtls.googleapis.com
@@ -29306,6 +29309,7 @@ content-boqcodelabjaimin-pa.us-central1.rep.mtls.googleapis.com
 content-boqcodelabjaimin-pa.us-central2.rep.googleapis.com
 content-boqcodelabjaimin-pa.us-central2.rep.mtls.googleapis.com
 content-boqcodelabjaimin-pa.us-east1.rep.mtls.googleapis.com
+content-boqcodelabjaimin-pa.us-east4.p.rep.googleapis.com
 content-boqcodelabjaimin-pa.us-east4.rep.mtls.googleapis.com
 content-boqcodelabjaimin-pa.us-east5.rep.mtls.googleapis.com
 content-boqcodelabjaimin-pa.us-east7.p.rep.googleapis.com
@@ -29664,6 +29668,7 @@ content-clouderrorreporting.us-west3.rep.googleapis.com
 content-clouderrorreporting.us-west3.rep.mtls.googleapis.com
 content-clouderrorreporting.us-west4.rep.googleapis.com
 content-clouderrorreporting.us-west4.rep.mtls.googleapis.com
+content-clouderrorreporting.us-west8.p.rep.googleapis.com
 content-clouderrorreporting.us-west8.rep.googleapis.com
 content-clouderrorreporting.us-west8.rep.mtls.googleapis.com
 content-clouderrorreporting.us.rep.googleapis.com
@@ -33599,6 +33604,7 @@ content-observability.asia-south1.rep.mtls.googleapis.com
 content-observability.asia-south2.p.rep.googleapis.com
 content-observability.asia-south2.rep.googleapis.com
 content-observability.asia-south2.rep.mtls.googleapis.com
+content-observability.asia-southeast1.rep.googleapis.com
 content-observability.asia-southeast1.rep.mtls.googleapis.com
 content-observability.asia-southeast2.p.rep.googleapis.com
 content-observability.asia-southeast2.rep.googleapis.com
@@ -40370,8 +40376,23 @@ discoverapi.swecprod2.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.
 discoverapi.swecprod3.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
 discoverapi.swecprod4.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
 discoverapi.swecprod5.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
+discoverapi.swecprod6.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
+discoverapi.swecprod7.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
+discoverapi.swecprod8.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
+discoverapi.swecprod9.m365-copilot-discoverapi.swedencentral-prod.cosmic.office.net
 discoverapi.ukwprod1.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod10.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod2.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod3.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod4.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod5.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod6.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod7.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod8.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
+discoverapi.ukwprod9.m365-copilot-discoverapi.ukwest-prod.cosmic.office.net
 discoverapi.wcusprod1.m365-copilot-discoverapi.westcentralus-prod.cosmic.office.net
+discoverapi.wcusprod10.m365-copilot-discoverapi.westcentralus-prod.cosmic.office.net
+discoverapi.wcusprod2.m365-copilot-discoverapi.westcentralus-prod.cosmic.office.net
 discoverapi.wcussdf1.m365-copilot-discoverapi.westcentralus-sdf.cosmic-ppe.office.net
 discoverapi.wcustest1.m365-copilot-discoverapi.westcentralus-test.cosmic-int.office.net
 discoverapi.wus2prod1.m365-copilot-discoverapi.westus2-prod.cosmic.office.net
@@ -73272,6 +73293,7 @@ managedkafka.europe-west10.p.rep.googleapis.com
 managedkafka.europe-west10.rep.googleapis.com
 managedkafka.europe-west12.p.rep.googleapis.com
 managedkafka.europe-west12.rep.googleapis.com
+managedkafka.europe-west12.rep.mtls.googleapis.com
 managedkafka.europe-west2.rep.googleapis.com
 managedkafka.europe-west3.p.rep.googleapis.com
 managedkafka.europe-west3.rep.googleapis.com
@@ -99326,6 +99348,7 @@ recommender.us-east4.rep.mtls.googleapis.com
 recommender.us-east5.p.rep.googleapis.com
 recommender.us-east7.p.rep.googleapis.com
 recommender.us-east7.rep.googleapis.com
+recommender.us-south1.rep.googleapis.com
 recommender.us-south1.rep.mtls.googleapis.com
 recommender.us-west1.p.rep.googleapis.com
 recommender.us-west1.rep.googleapis.com
