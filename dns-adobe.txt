@@ -191,12 +191,14 @@ acrobat-web.growth-preprod.adobe.com
 acrodash.corp.adobe.com
 acrodash-qa.corp.adobe.com
 acrodash-stg.corp.adobe.com
+acroinsights.corp.adobe.com
 acroipm2.adobe.com
 acroipm2.adobe.com.edgesuite.net
 acromessageportal.corp.adobe.com
 acromon.adobe.com
 acromon.stage.adobe.com
 acropolis.corp.adobe.com
+acropulse.corp.adobe.com
 acrosymstore.corp.adobe.com
 acrs.adobe.com
 acrtestfiles.corp.adobe.com
@@ -923,6 +925,7 @@ asset-videos2.corp.adobe.com
 asset-videos.corp.adobe.com
 assistant.adobe.com
 assistant.adobe.io
+assistant.marketplace.adobe.com
 assure.stg.corp.adobe.com
 astaamasna.cm-verify.adobe.com
 asta.corp.adobe.com
@@ -979,6 +982,7 @@ aupappstore.adobe.com
 aup-architecture.corp.adobe.com
 aupdeppage.azr4896.adobeitc.com
 aupdeppage.corp.adobe.com
+aup-hub.adobe.com
 aura.corp.adobe.com
 aura-prenv.hz.adobe.com
 aurora.adobe.com
@@ -1056,8 +1060,10 @@ authz-va6c2.identity.adobe.com
 authz-va6.identity.adobe.com
 autobot.ai.corp.adobe.com
 autobot.ai.lb-aws.corp.adobe.com
+autobot.ai.prod.lb-aws.corp.adobe.com
 autobot.ai.stage.corp.adobe.com
 autobot.ai.stage.lb-aws.corp.adobe.com
+autobot.ai.stage.lb.corp.adobe.com
 autobot.corp.adobe.com
 autobot-new.ai.corp.adobe.com
 autobot-p-api.corp.adobe.com
@@ -1160,6 +1166,11 @@ basel-1.vpn.adobe.com
 basel-inet-cp.corp.adobe.com
 basel-inetfw01.corp.adobe.com
 basel-inetfw02.corp.adobe.com
+bast-argocd.corp.adobe.com
+bast-dev-argocd.corp.adobe.com
+bast-dev-grafana.corp.adobe.com
+bast-dev-prometheus.corp.adobe.com
+bast-grafana.corp.adobe.com
 bast-linux-prd-hb-33.corp.adobe.com
 bast-linux-prd-hb-37.corp.adobe.com
 bast-linux-prd-hb-42.corp.adobe.com
@@ -1187,6 +1198,13 @@ bast-mac-prd-68.corp.adobe.com
 bast-mac-qa-14.corp.adobe.com
 bast-mac-qa-8.corp.adobe.com
 bast-mac-stg-15.corp.adobe.com
+bast-prometheus.corp.adobe.com
+bast-qa-argocd.corp.adobe.com
+bast-qa-grafana.corp.adobe.com
+bast-qa-prometheus.corp.adobe.com
+bast-stage-argocd.corp.adobe.com
+bast-stage-grafana.corp.adobe.com
+bast-stage-prometheus.corp.adobe.com
 bast-win-prd-hb-011.corp.adobe.com
 bast-win-prd-hb-012.corp.adobe.com
 bast-win-prd-hb-013.corp.adobe.com
@@ -1972,6 +1990,7 @@ cjm.adobe.com
 cjm.corp.adobe.com
 cjp.corp.adobe.com
 clarity.corp.adobe.com
+classroom.learningmanager.adobe.com
 claude-gateway.corp.adobe.com
 cleatcreator.adobe.com
 clickhouse.3di.corp.adobe.com
@@ -2429,6 +2448,7 @@ cxnx.adobeaemcloud.net
 cxo-agent-builder.adobe.com
 cxoap.corp.adobe.com
 cxo-cogs.corp.adobe.com
+cxo-coworker-stage.aep-mtls.adobe.com
 cxo-references.corp.adobe.com
 cxp.adobe.com
 cxuq.adobeaemcloud.com
@@ -2796,6 +2816,7 @@ dev.appsvc-stage.an.adobe.com
 dev.ardev.exchange.adobe.io
 dev.assistant.adobe.com
 dev.at.adobe.com
+dev.aup-hub.adobe.com
 dev.automation.substance3d.adobe.com
 dev-bastion.edex.adobe.com
 devbyof-dev.adobe.io
@@ -3059,6 +3080,9 @@ ds-basis-prod-or1-vip.corp.adobe.com
 ds-basis-stage4-or1-vip.corp.adobe.com
 ds-basis-stage-or1-vip.corp.adobe.com
 dsg.adobe.com
+dsg-hosting-public.adobe.com
+dsg-hosting-router.adobe.com
+dsg-hosting-sso.adobe.com
 dsglibrary.adobe.com
 dslite.adobe.com
 dsn.adobe.com
@@ -3140,6 +3164,7 @@ eaadev.adobe.com
 ea.adobe.com
 e.adobe.com
 eap104126.extern.adobeaemcloud.com
+easyai.corp.adobe.com
 easymcp.corp.adobe.com
 eb4o.adobeaemcloud.net
 ebook.adobe.com
@@ -3679,7 +3704,9 @@ frl-offline.adobe.com
 frontdoor.dev.azure.cxp.adobe.com
 frontdoor.dev.azure.illustrator.adobe.com
 frontdoor.prod.azure.cxp.adobe.com
+frontdoor.prod.azure.illustrator.adobe.com
 frontdoor.stage.azure.cxp.adobe.com
+frontdoor.stage.azure.illustrator.adobe.com
 frontier.corp.adobe.com
 fsfz.adobeaemcloud.net
 fulcrum.adobe.com
@@ -4169,6 +4196,7 @@ ia-next.stage.corp.adobe.com
 iatv.adobe.com
 ibrq.adobeaemcloud.com
 ic.adobe.io
+icinternals.corp.adobe.com
 icmonitoring.corp.adobe.com
 icomm.corp.adobe.com
 icommstage.corp.adobe.com
@@ -5279,6 +5307,7 @@ metallica-dev.corp.adobe.com
 metallica-stage.corp.adobe.com
 metallica-stg-api.corp.adobe.com
 metallica-stg.corp.adobe.com
+metamap.corp.adobe.com
 metricinsights.corp.adobe.com
 metricinsights-ds.corp.adobe.com
 metricinsights-ds-stg.corp.adobe.com
@@ -5291,6 +5320,7 @@ mft.adobe.com
 mft.corp.adobe.com
 mftd.adobe.com
 mftd.corp.adobe.com
+mftdev.adobe.com
 mftdev.corp.adobe.com
 mftp.adobe.com
 mftp.corp.adobe.com
@@ -6868,6 +6898,8 @@ peat.ethos506-prod-or2.prod.ethos.corp.adobe.com
 peat.ethos506-stage-or2.stage.ethos.corp.adobe.com
 peat-stg.corp.adobe.com
 pe.corp.adobe.com
+persist-check.sites.corp.adobe.com
+persist-smoke.sites.corp.adobe.com
 pes.corp.adobe.com
 peso.ci.corp.adobe.com
 peso.corp.adobe.com
@@ -8454,6 +8486,7 @@ solutionpartners.adobe.com
 solutionpartners.adobeevents.com
 solutionpartners.stage2.adobe.com
 solutionpartners.stage.adobe.com
+solution-studio.adobe.com
 solution-studio.corp.adobe.com
 son-dev.corp.adobe.com
 songcaijindewangzhan.adobeaemcloud.net
@@ -8580,6 +8613,7 @@ stage-assets.adobe.com
 stage.assistant.adobe.com
 stage.assistant.marketplace.adobe.com
 stage.at.adobe.com
+stage.aup-hub.adobe.com
 stage.automation.substance3d.adobe.com
 stage.bridge.marketplace.adobe.com
 stagebyof-stage.adobe.io
@@ -8768,6 +8802,7 @@ strata.sites.corp.adobe.com
 stream-download.frame.io
 streaming-ingest-prod-flex.ethos12-prod-nld2.ethos.adobe.net
 stride.corp.adobe.com
+string-analyzer.corp.adobe.com
 sttl-inetfw01.corp.adobe.com
 sttl-inetfw02.corp.adobe.com
 styleguide.adobe.com
