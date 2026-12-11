@@ -2873,6 +2873,7 @@ clouderrorreporting.asia-northeast1.p.rep.googleapis.com
 clouderrorreporting.asia-northeast2.p.rep.googleapis.com
 clouderrorreporting.asia-northeast2.rep.googleapis.com
 clouderrorreporting.asia-northeast3.p.rep.googleapis.com
+clouderrorreporting.asia-northeast3.rep.googleapis.com
 clouderrorreporting.asia-south1.p.rep.googleapis.com
 clouderrorreporting.asia-south1.rep.googleapis.com
 clouderrorreporting.asia-south1.rep.mtls.googleapis.com
@@ -5456,6 +5457,7 @@ content-bigtable.europe-southwest1.rep.googleapis.com
 content-bigtable.europe-southwest1.rep.mtls.googleapis.com
 content-bigtable.europe-west10.rep.googleapis.com
 content-bigtable.europe-west10.rep.mtls.googleapis.com
+content-bigtable.europe-west12.p.rep.googleapis.com
 content-bigtable.europe-west12.rep.googleapis.com
 content-bigtable.europe-west12.rep.mtls.googleapis.com
 content-bigtable.europe-west1.p.rep.googleapis.com
@@ -5909,6 +5911,7 @@ content-cloudconsole-pa.us-east1.rep.googleapis.com
 content-cloudconsole-pa.us.rep.googleapis.com
 content-clouddeploy.asia-south1.p.rep.googleapis.com
 content-clouddeploy.asia-south1.rep.googleapis.com
+content-clouddeploy.asia-south1.rep.mtls.googleapis.com
 content-clouddeploy.asia-south2.rep.mtls.googleapis.com
 content-clouddeploy.us-central1.p.rep.googleapis.com
 content-clouddeploy.us-central1.rep.mtls.googleapis.com
@@ -18753,6 +18756,7 @@ pubsub.googleapis.com
 pubsublite.googleapis.com
 pubsub.me-central1.p.rep.googleapis.com
 pubsub.me-central1.rep.googleapis.com
+pubsub.me-central1.rep.mtls.googleapis.com
 pubsub.me-central2.rep.googleapis.com
 pubsub.me-central2.rep.mtls.googleapis.com
 pubsub.me-west1.p.rep.googleapis.com
@@ -20974,6 +20978,7 @@ test-redis.asia-east1.rep.sandbox.googleapis.com
 test-redis.europe-west1.p.rep.sandbox.googleapis.com
 test-redis.europe-west1.rep.mtls.sandbox.googleapis.com
 test-redis.us-central1.p.rep.sandbox.googleapis.com
+test-redis.us-central1.rep.sandbox.googleapis.com
 test-telemetry.us-central2.p.rep.sandbox.googleapis.com
 test-telemetry.us-central2.rep.mtls.sandbox.googleapis.com
 test-telemetry.us-central2.rep.sandbox.googleapis.com
