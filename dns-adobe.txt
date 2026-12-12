@@ -3338,7 +3338,9 @@ ets-flow-dev1.services.adobe.com
 ets-flow.services.adobe.com
 ets-flow-stg1.services.adobe.com
 ets.identity.adobe.com
+ets.identity-stage.adobe.com
 ets-or2.identity.adobe.com
+ets-or2.identity-stage.adobe.com
 ets-prd1-bastion.services.adobe.com
 ets-prod-bastion.services.adobe.com
 ets-prod-ue-bastion.services.adobe.com
@@ -3357,7 +3359,9 @@ ets-ui-qa1.services.adobe.com
 ets-ui.services.adobe.com
 ets-ui-stg1.services.adobe.com
 ets-uw-bastion.services.adobe.com
+ets-va6-hardfail.identity-stage.adobe.com
 ets-va6.identity.adobe.com
+ets-va6.identity-stage.adobe.com
 eu1.cyclone.documentsawspreview.adobe.com
 eu1.documents.adobe.com
 eu1.documentsawspreview.adobe.com
@@ -5846,6 +5850,7 @@ operationalexcellencestage.corp.adobe.com
 operationexcellencestage.corp.adobe.com
 opexcellencestage.corp.adobe.com
 opex.corp.adobe.com
+opsexcellence.corp.adobe.com
 opsgenie.corp.adobe.com
 opsgenie-stg.corp.adobe.com
 ops-hierarchy-api.cloudgovernance.corp.adobe.com
@@ -7058,6 +7063,7 @@ policies.corp.adobe.com
 policy-ui.adobe.com
 policy-ui-stage.adobe.com
 politico.com.ssl.d2.sc.omtrdc.net
+politico.eu.ssl.d2.sc.omtrdc.net
 polka.typekit.com
 polonium-dc.corp.adobe.com
 polonium-fc.corp.adobe.com
