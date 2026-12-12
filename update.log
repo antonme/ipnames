@@ -143648,3 +143648,10 @@ s
 ===xai
 
 == Save names archive
+[master c3f534ae] auto-update names
+ 5 files changed, 233 insertions(+), 1 deletion(-)
+
+== Resolving names to ipv6
+Sat Dec 12 10:04:24 AM MSK 2026                dns-adobe.txt  >ipv6-resolve-adobe.txt
+Sat Dec 12 10:11:54 AM MSK 2026                dns-anthropic.txt  >ipv6-resolve-anthropic.txt
+Sat Dec 12 10:12:06 AM MSK 2026                dns-apple.txt  >ipv6-resolve-apple.txt
