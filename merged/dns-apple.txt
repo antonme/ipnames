@@ -4415,8 +4415,10 @@ api-acc-sh-temp-ept2.apple.com
 api-admin-channels-internal-ms.push.apple.com
 api-admin-channels-internal-st.push.apple.com
 api-admin-channels-st.sandbox.push.apple.com
+api.ads.apple.com
 api-adservices.apple.com
 api-adservices.v.aaplimg.com
+api-ads-p1.awusw2.sbz.apple.com
 api-aeun1a.smoot.apple.com
 api-aeun1b.smoot.apple.com
 api-aeus2a.smoot.apple.com
@@ -4833,8 +4835,10 @@ api-stg-ausw2b.smoot.apple.com
 api-stg.smoot.apple.com
 api.storefront.apple.com
 api.storekit.apple.com
+api-storekit.apps.apple.com
 api.storekit.itunes.apple.com
 api.storekit-sandbox.apple.com
+api-storekit-sandbox.apps.apple.com
 api.storekit-sandbox.itunes.apple.com
 api-test-mes.smoot.apple.com
 api.trade-in-platform.apple.com
@@ -6145,6 +6149,7 @@ bbd-redirect.bswe.apple.com
 b-bizchat-ptr1.awapne1.mmap.apple.com
 b-bizchat-ptr1.awuse1.mmap.apple.com
 b-bizchat-ptr1.awusw2.mmap.apple.com
+b-bizchat-ptr1-pvt.awapne1.mmap.apple.com
 b-bizchat-ptr1-pvt.awuse1.mmap.apple.com
 b-bizchat-ptr1-pvt.awusw2.mmap.apple.com
 b-bizchat-ptr2.awuse1.mmap.apple.com
@@ -6220,11 +6225,13 @@ bins-external.awusw2.sbz.apple.com
 bins.msi.ops.apple.com
 bitbucket-latest.v.aaplimg.com
 bitbucket-test-latest.v.aaplimg.com
+bizchat-ptr1.awapne1.mmap.apple.com
 bizchat-ptr1.awuse2.mmap.apple.com
 bizchat-ptr1.awusw2.mmap.apple.com
 bizchat-ptr1-it.awusw2.mmap.apple.com
 bizchat-ptr1-it.mmap.apple.com
 bizchat-ptr1.mmap.apple.com
+bizchat-ptr1-pvt.awapne1.mmap.apple.com
 bizchat-ptr1-pvt.awuse2.mmap.apple.com
 bizchat-ptr1-pvt.awusw2.mmap.apple.com
 bizchat-ptr1-pvt.mmap.apple.com
@@ -8793,6 +8800,7 @@ dlp-sm.apple.com
 dmacormac.usqas5.mediaedge.v.aaplimg.com
 dmc101.apple.com
 dmc102.apple.com
+dmchat-avengers.pilot.dmplatform.cs.ist.apple.com
 dmicrosite-smbfra3-dns-002.aaplimg.com
 dmo-vip01-storeinfo.retailtech.apple.com
 dmx1.usqas5.mediaedge.v.aaplimg.com
@@ -10090,6 +10098,7 @@ edge-027.sesto4.icloud-content.com
 edge-027.sgsin8.ce.apple-dns.net
 edge-027.twntc1.ce.apple-dns.net
 edge-027.usatl5.ce.apple-dns.net
+edge-027.usatl5.icloud-content.com
 edge-027.usbos2.ce.apple-dns.net
 edge-027.usbos2.icloud-content.com
 edge-027.uschi7.ce.apple-dns.net
@@ -10500,6 +10509,7 @@ edge-037.usmia1.icloud-content.com
 edge-037.usmia.ce.apple-dns.net
 edge-037.usmsc2.ce.apple-dns.net
 edge-037.usmsc2.media.apple-dns.net
+edge-037.usqas5.ce.apple-dns.net
 edge-037.usqas5.icloud-content.com
 edge-037.usqas5.media.apple-dns.net
 edge-037.usrmr3.ce.apple-dns.net
@@ -10831,6 +10841,7 @@ edge-046.usmia1.ce.apple-dns.net
 edge-046.usmia.ce.apple-dns.net
 edge-046.usmsc2.ce.apple-dns.net
 edge-046.usmsc2.media.apple-dns.net
+edge-046.usqas5.ce.apple-dns.net
 edge-046.usqas5.icloud-content.com
 edge-046.usqas5.media.apple-dns.net
 edge-046.ussea3.ce.apple-dns.net
@@ -13780,6 +13791,7 @@ edge-170.jposa3.icloud-content.com
 edge-170.sesto4.ce.apple-dns.net
 edge-170.sesto4.icloud-content.com
 edge-170.usatl5.ce.apple-dns.net
+edge-170.usatl5.icloud-content.com
 edge-170.uschi7.icloud-content.com
 edge-170.usdal2.icloud-content.com
 edge-170.usqas5.ce.apple-dns.net
@@ -19052,6 +19064,8 @@ gsgsp85-ssl-sg032-vb11.ls.apple.com
 gsi39-cn-ssl.ls.apple.com
 gsi4-cn2-ssl.ls.apple.com
 gsi4-ls-nk11.apple.com
+gs-kr.nonpci.qa.apay.apple.com
+gs-kr.nonpci.test.apay.apple.com
 gslb.aaplimg.com
 gslb-b2b-ext.v.aaplimg.com
 gslb-edge-lx-001.b.aaplimg.com
@@ -19173,6 +19187,10 @@ gsp126-apse1.ls.apple.com
 gsp126-demo.ls.apple.com
 gsp126-eun1.ls.apple.com
 gsp126.ls.apple.com
+gsp126-r-apse1.ls.apple.com
+gsp126-r-eun1.ls.apple.com
+gsp126-r.ls.apple.com
+gsp126-r-usw2.ls.apple.com
 gsp126-stg.ls.apple.com
 gsp126-use1.ls.apple.com
 gsp126-usw2.ls.apple.com
@@ -26061,6 +26079,7 @@ mr00-cls-iosclient.itunes.apple.com
 mr00-cls-webdata.education.icloud.com
 mr00-cls-webdata.fe.apple-dns.net
 mr00p00it-vmsigniant01.rock.apple.com
+mr00p00it-vmsigniant02.rock.apple.com
 mr11p00im-monitorm001.monitorm.icloud.com
 mr11p01ad-adbwebvip.iad.apple.com
 mr11p01ad-api.searchads.apple.com
@@ -26728,6 +26747,9 @@ mypage.msc.apple.com
 mypage-nwk.apple.com
 mypaybenefitsawards.apple.com
 mypba.apple.com
+myportal.ainet.apple.com
+myportal-ainet.mdn.sbz.apple.com
+myportal-ainet.rno.sbz.apple.com
 myportal.apple.com
 myportal-aws.apple.com
 myportal-sh.v.aaplimg.com
@@ -28021,6 +28043,8 @@ origin-sp-sh-msc.apple.com
 origin-sp-sh-pod1.apple.com
 origin-sp-sh-pod2.apple.com
 origin-ssws.apple.com
+origin-support-aws.awuse1.sbz.apple.com
+origin-support-aws.awusw2.sbz.apple.com
 origin-support-mdn.apple.com
 origin-support-mdn-pod1.apple.com
 origin-support-mdn-pod2.apple.com
@@ -46514,6 +46538,8 @@ p7-buy.itunes.apple.com
 p80-imap.mail.icloud.com
 p84-iwnr.icloud.com
 p8-buy.itunes.apple.com
+p95-exportws.iwork.apple.com
+p96-exportws.iwork.apple.com
 p97-archivews.icloud.com
 p97-availability-china.icloud.com
 p97-availability.icloud.com
@@ -46916,6 +46942,7 @@ p-buy.itunes.apple.com
 pc-ardisana-01.asia.apple.com
 pcdn-ckdashboardws.icloud.apple.com
 pcr.apple.com
+pcvs-ingress-dev.wpc.apple.com
 pd01a1-storeint.apple.com
 pd11-activate.apple.com
 pd11-amp-account.tv.apple.com
@@ -47216,6 +47243,8 @@ platform-dmchat-ace-pilot.awuse1.spbz.apple.com
 platform-dmchat-ace-pilot.awusw2.spbz.apple.com
 platform-dmchat-avengers.apple.com
 platform-dmchat-avengers.corp.apple.com
+platform-dmchat-avengers-pilot.awuse1.spbz.apple.com
+platform-dmchat-avengers-pilot.awusw2.spbz.apple.com
 platform-dmchat-bnp.apple.com
 platform-dmchat-bnp-prod.awuse1.sbz.apple.com
 platform-dmchat-bnp-prod.awusw2.sbz.apple.com
@@ -50170,6 +50199,7 @@ sgs-vc3905.apac.vvs.apple.com
 sgs-vc3906.apac.vvs.apple.com
 sha-bz-asavpn1.asia.apple.com
 shake.apple.com
+shakespeare.apple.com
 share-applenewsroom.apple.com
 share-applenewsroom-dr.apple.com
 share-applenewsroom-prd.apple.com
@@ -51781,6 +51811,7 @@ supportforms.apple.com
 supportforms-mdn.apple.com
 supportforms-prn.apple.com
 support-gs.apple.com
+support-gs-external.apple.com
 support-icloud-apple.com
 support.info.apple.com
 support-lb.apple-support.akadns.net
@@ -52444,12 +52475,20 @@ ucp7-store.apple.com
 ucp7-storeint.apple.com
 ucp8-as-assets.apple.com
 ucp8-as-images.apple.com
+ucp8-chat.mmap.apple.com
 ucp8-epp.apple.com
+ucp8-home.commerce.apple.com
+ucp8-mobileapp.mmap.apple.com
+ucp8-mobilecmd.mmap.apple.com
 ucp8-store.apple.com
 ucp8-storeint.apple.com
+ucp8-storepass.mmap.apple.com
+ucp8-web.mmap.apple.com
 ue11sa-x01.apple.com
 ue11sa-x02.apple.com
 ue11sa-x03.apple.com
+ui.ads.apple.com
+ui-ads-p1.awusw2.sbz.apple.com
 uic.itunes.apple.com
 uic.itunes.com
 uk.apple.com
@@ -56563,6 +56602,7 @@ www.apple.com.edgesuite.net
 www.apple.com-livemaps.info
 www.apple.com--os.space
 www-apple-com.v.aaplimg.com
+www.appleiphonecell.com
 www.applejava.apple.com
 www.applemusic.apple.com
 www.apple-order1.apple.com
