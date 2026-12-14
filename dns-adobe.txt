@@ -885,6 +885,7 @@ arpa.corp.adobe.com
 arprod.exchange.adobe.io
 arqe.exchange.adobe.io
 arr.corp.adobe.com
+ar.reporting.india.corp.adobe.com
 ars.adobe.io
 arsh-02961.adobeaemcloud.com
 ars.oobesaas.adobe.com
@@ -1064,6 +1065,7 @@ authz-va6c2.identity.adobe.com
 authz-va6.identity.adobe.com
 autobot.ai.corp.adobe.com
 autobot.ai.lb-aws.corp.adobe.com
+autobot.ai.lb.corp.adobe.com
 autobot.ai.prod.lb-aws.corp.adobe.com
 autobot.ai.stage.corp.adobe.com
 autobot.ai.stage.lb-aws.corp.adobe.com
@@ -3161,6 +3163,7 @@ dyson.tt.omtrdc.net
 dzu7.adobeaemcloud.com
 e0yj.adobeaemcloud.com
 e2e-apr25.dr.cm-verify.adobe.com
+e2e.corp.adobe.com
 e2e-jul26.dr.cm-verify.adobe.com
 e2ez.corp.adobe.com
 e312-12.adobeaemcloud.com
@@ -3346,6 +3349,7 @@ ets.identity.adobe.com
 ets.identity-stage.adobe.com
 ets-or2.identity.adobe.com
 ets-or2.identity-stage.adobe.com
+ets-or2-status.identity-stage.adobe.com
 ets-prd1-bastion.services.adobe.com
 ets-prod-bastion.services.adobe.com
 ets-prod-ue-bastion.services.adobe.com
@@ -3367,6 +3371,7 @@ ets-uw-bastion.services.adobe.com
 ets-va6-hardfail.identity-stage.adobe.com
 ets-va6.identity.adobe.com
 ets-va6.identity-stage.adobe.com
+ets-va6-status.identity-stage.adobe.com
 eu1.cyclone.documentsawspreview.adobe.com
 eu1.documents.adobe.com
 eu1.documentsawspreview.adobe.com
@@ -3936,6 +3941,7 @@ gtmaiap1.corp.adobe.com
 gtmaiap2.corp.adobe.com
 gtmaiap3.corp.adobe.com
 gtmaiap.corp.adobe.com
+gtm-automation-dev.corp.adobe.com
 gtp-activemq.corp.adobe.com
 gtp-activemq-stage.corp.adobe.com
 guestnet.adobe.com
@@ -5402,10 +5408,13 @@ mosaic-prod.corp.adobe.com
 mosaic-stage.corp.adobe.com
 mpaas.corp.adobe.com
 mpaas-dev.corp.adobe.com
+mpaas-dev-testhub.corp.adobe.com
 mpaas-preprod.corp.adobe.com
 mpaas-qa.corp.adobe.com
 mpaas-stage1.corp.adobe.com
 mpaas-stage.corp.adobe.com
+mpaas-stage-testhub.corp.adobe.com
+mpaas-testhub.corp.adobe.com
 mpki.corp.adobe.com
 mpsupport.corp.adobe.com
 mqecc.corp.adobe.com
@@ -5678,6 +5687,7 @@ no1010042236039.corp.adobe.com
 no1010042236070.corp.adobe.com
 no1010042236071.corp.adobe.com
 no1010042236078.corp.adobe.com
+no1010042238046.corp.adobe.com
 no10100427srpug.corp.adobe.com
 no1010042hqwn7o.corp.adobe.com
 no1dra102.corp.adobe.com
@@ -7085,7 +7095,11 @@ pores.adobe.io
 pores-stage.adobe.io
 portal.adobe.com
 portal-campus.corp.adobe.com
+portal.hz.adobe.com
 portal.ise.corp.adobe.com
+portal-prenv.hz.adobe.com
+portal-pr.hz.adobe.com
+portal-stage.hz.adobe.com
 portfolio.adobe.com
 postgres.3di.corp.adobe.com
 postgress.3di.corp.adobe.com
@@ -7470,6 +7484,7 @@ re-jenkins.corp.adobe.com
 relayauth.corp.adobe.com
 relay.corp.adobe.com
 relay-dev.corp.adobe.com
+relay.e2e.corp.adobe.com
 relay-qa.corp.adobe.com
 relay-stage.corp.adobe.com
 relay-uat.corp.adobe.com
