@@ -144636,3 +144636,25 @@ s
 ===xai
 
 == Save names archive
+[master 69764e2a] auto-update names
+ 4 files changed, 139 insertions(+)
+
+== Resolving external names to ipv4
+Mon Dec 14 08:10:01 AM MSK 2026                ext-dns-adobe.txt  >ext-resolve-adobe.txt
+Mon Dec 14 08:12:37 AM MSK 2026                ext-dns-anthropic.txt  >ext-resolve-anthropic.txt
+Mon Dec 14 08:12:40 AM MSK 2026                ext-dns-apple.txt  >ext-resolve-apple.txt
+Mon Dec 14 08:22:31 AM MSK 2026                ext-dns-backblaze.txt  >ext-resolve-backblaze.txt
+Mon Dec 14 08:26:17 AM MSK 2026                ext-dns-bing.txt  >ext-resolve-bing.txt
+Mon Dec 14 08:26:27 AM MSK 2026                ext-dns-facebook.txt  >ext-resolve-facebook.txt
+Mon Dec 14 08:38:51 AM MSK 2026                ext-dns-github.txt  >ext-resolve-github.txt
+Mon Dec 14 08:48:54 AM MSK 2026                ext-dns-google.txt  >ext-resolve-google.txt
+Mon Dec 14 08:57:54 AM MSK 2026                ext-dns-huggingface.txt  >ext-resolve-huggingface.txt
+Mon Dec 14 08:57:54 AM MSK 2026                ext-dns-microsoft.txt  >ext-resolve-microsoft.txt
+Mon Dec 14 09:03:45 AM MSK 2026                ext-dns-openai.txt  >ext-resolve-openai.txt
+Mon Dec 14 09:04:15 AM MSK 2026                ext-dns-ozon.txt  >ext-resolve-ozon.txt
+Mon Dec 14 09:04:19 AM MSK 2026                ext-dns-pornhub.txt  >ext-resolve-pornhub.txt
+Mon Dec 14 09:07:29 AM MSK 2026                ext-dns-tiktok.txt  >ext-resolve-tiktok.txt
+Mon Dec 14 09:11:04 AM MSK 2026                ext-dns-twitter.txt  >ext-resolve-twitter.txt
+Mon Dec 14 09:12:12 AM MSK 2026                ext-dns-vpnhosts.txt  >ext-resolve-vpnhosts.txt
+Mon Dec 14 09:13:28 AM MSK 2026                ext-dns-xai.txt  >ext-resolve-xai.txt
+Mon Dec 14 09:13:28 AM MSK 2026                ext-dns-youtube.txt  >ext-resolve-youtube.txt
