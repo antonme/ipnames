@@ -48,6 +48,7 @@ ac-augs.adobe.com
 acc.appsvc.an.adobe.com
 acc.appsvc-stage.an.adobe.com
 acc.axle.an.adobe.com
+acc.axle-stage.an.adobe.com
 accelerator-aus3-flex.identity.adobe.com
 accelerator-aus3.identity.adobe.com
 accelerator-fra8-flex.identity.adobe.com
@@ -450,6 +451,7 @@ aec-arch-random3.sites.corp.adobe.com
 aec-arch-random4.sites.corp.adobe.com
 aec-arch-random.sites.corp.adobe.com
 aec.axle.an.adobe.com
+aec.axle-stage.an.adobe.com
 aec-cert-test.sites.corp.adobe.com
 aec.intsvcs.an.adobe.com
 aec.intsvcs-stage.an.adobe.com
@@ -916,6 +918,7 @@ askjira.corp.adobe.com
 askjira.stage.corp.adobe.com
 asksia.corp.adobe.com
 askwa.corp.adobe.com
+asset-provenance.corp.adobe.com
 assets.adobe.com
 assets.adobedtm.com
 assets.adoberesources.net
@@ -2826,6 +2829,7 @@ dev.assistant.adobe.com
 dev.at.adobe.com
 dev.aup-hub.adobe.com
 dev.automation.substance3d.adobe.com
+dev.axle-stage.an.adobe.com
 dev-bastion.edex.adobe.com
 devbyof-dev.adobe.io
 dev.caas.cloud.adobe.io
@@ -3347,6 +3351,9 @@ ets-flow.services.adobe.com
 ets-flow-stg1.services.adobe.com
 ets.identity.adobe.com
 ets.identity-stage.adobe.com
+ets-internal-or2.identity-stage.adobe.com
+ets-internal-va6.identity-stage.adobe.com
+ets-or2-hardfail.identity.adobe.com
 ets-or2.identity.adobe.com
 ets-or2.identity-stage.adobe.com
 ets-or2-status.identity-stage.adobe.com
@@ -3368,6 +3375,7 @@ ets-ui-qa1.services.adobe.com
 ets-ui.services.adobe.com
 ets-ui-stg1.services.adobe.com
 ets-uw-bastion.services.adobe.com
+ets-va6-hardfail.identity.adobe.com
 ets-va6-hardfail.identity-stage.adobe.com
 ets-va6.identity.adobe.com
 ets-va6.identity-stage.adobe.com
@@ -4038,6 +4046,7 @@ heartbeats.omtrdc.net
 hedwig.corp.adobe.com
 hedwig-stg.corp.adobe.com
 heimdall-prod.corp.adobe.com
+heimdall-stage.corp.adobe.com
 heizidelanqiump4.adobeaemcloud.com
 helios.corp.adobe.com
 helm.corp.adobe.com
@@ -5411,6 +5420,9 @@ mpaas-dev.corp.adobe.com
 mpaas-dev-testhub.corp.adobe.com
 mpaas-preprod.corp.adobe.com
 mpaas-qa.corp.adobe.com
+mpaas-releasegate.corp.adobe.com
+mpaas-releasegate-dev.corp.adobe.com
+mpaas-releasegate-stage.corp.adobe.com
 mpaas-stage1.corp.adobe.com
 mpaas-stage.corp.adobe.com
 mpaas-stage-testhub.corp.adobe.com
@@ -7386,6 +7398,7 @@ qa.weaver.adobe.com
 qe41.adobeaemcloud.com
 qe5.an.adobe.com
 qe5.appsvc-stage.an.adobe.com
+qe5.axle-stage.an.adobe.com
 qe5.ut1.an.adobe.com
 qe.campaign.adobe.com
 qe-ci1.target.adobe.net
@@ -8917,6 +8930,7 @@ tableau.aam.adobe.com
 tabo.dev.adobe.com
 tacos.adobe.io
 tacticaldashy.corp.adobe.com
+ta-dashboard.corp.adobe.com
 tai.corp.adobe.com
 tailwind.corp.adobe.com
 takingshape.adobe.com
