@@ -145190,3 +145190,68 @@ s
 ===xai
 
 == Save names archive
+[master 40c7826d] auto-update names
+ 10 files changed, 986 insertions(+), 34 deletions(-)
+  omtrdc.net: ok
+  pornhub.com: fetch failed, retry 1/4 in 10s
+  pornhub.com: fetch failed, retry 2/4 in 20s
+  pornhub.com: fetch failed, retry 3/4 in 30s
+  pornhub.com: ok
+  phncdn.com: ok
+  backblaze.com: fetch failed, retry 1/4 in 10s
+  backblaze.com: fetch failed, retry 2/4 in 20s
+  backblaze.com: fetch failed, retry 3/4 in 30s
+  backblaze.com: ok
+  backblazeb2.com: fetch failed, retry 1/4 in 10s
+  backblazeb2.com: fetch failed, retry 2/4 in 20s
+  backblazeb2.com: ok
+  huggingface.co: fetch failed, retry 1/4 in 10s
+  huggingface.co: fetch failed, retry 2/4 in 20s
+  huggingface.co: fetch failed, retry 3/4 in 30s
+  huggingface.co: fetch failed, retry 4/4 in 40s
+  huggingface.co: fetch failed
+  hf.co: ok
+  hf.space: fetch failed, retry 1/4 in 10s
+  hf.space: fetch failed, retry 2/4 in 20s
+  hf.space: ok
+  anthropic.com: ok
+  claude.ai: fetch failed, retry 1/4 in 10s
+  claude.ai: ok
+  claude.com: fetch failed, retry 1/4 in 10s
+  claude.com: ok
+  claudeusercontent.com: fetch failed, retry 1/4 in 10s
+  claudeusercontent.com: fetch failed, retry 2/4 in 20s
+  claudeusercontent.com: fetch failed, retry 3/4 in 30s
+  claudeusercontent.com: fetch failed, retry 4/4 in 40s
+  claudeusercontent.com: fetch failed
+  clau.de: fetch failed, retry 1/4 in 10s
+  clau.de: fetch failed, retry 2/4 in 20s
+  clau.de: ok
+  x.ai: ok
+  grok.com: fetch failed, retry 1/4 in 10s
+  grok.com: fetch failed, retry 2/4 in 20s
+  grok.com: ok
+  total CT names: 23153
+
+==Probing YouTube cache servers: skipped, list is less than a week old
+
+==Extracting names
+===google
+===youtube
+===facebook
+===tiktok
+===openai
+===bing
+===microsoft
+===twitter
+===ozon
+===github
+===apple
+===adobe
+===pornhub
+===backblaze
+===huggingface
+===anthropic
+===xai
+
+== Save names archive
