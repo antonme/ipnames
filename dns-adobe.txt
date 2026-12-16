@@ -93,6 +93,8 @@ ace-jenkins-corp-prod.corp.adobe.com
 ace-web-apps.adobe.com
 ace-web-apps.stage.adobe.com
 acierate.adobeaemcloud.com
+acl.corp.adobe.com
+acl-prd.corp.adobe.com
 acn.addons.adobe.com
 acn.addons-dev.adobe.com
 acn.addons-stage.adobe.com
@@ -587,6 +589,7 @@ akhoond.adobeaemcloud.com
 akno.adobeaemcloud.net
 akr.corp.adobe.com
 akr-dev.corp.adobe.com
+akr-prd.corp.adobe.com
 akr-stg.corp.adobe.com
 akt4vzu68l.data.adobedc.net
 alberich05.pharm.adobeaemcloud.net
@@ -598,6 +601,7 @@ alf2-file.qa.corp.adobe.com
 alf2-file.stage.corp.adobe.com
 alf2.qa.corp.adobe.com
 alf2.stage.corp.adobe.com
+alfred.corp.adobe.com
 alitedash.corp.adobe.com
 alm-apacprod-datahub.adobe.com
 alm-apacprod-datarecon.adobe.com
@@ -1776,6 +1780,7 @@ cdn.aia.test.ajo.adobe.com
 cdn.ajo-campaigns-e2e-ind2-ultimate.test.ajo.adobe.com
 cdn.alpha.test.ajo.adobe.com
 cdn.americanexpress.test.ajo.adobe.com
+cdn.andrewaws.dc.test.ajo.adobe.com
 cdn.ankit.test.ajo.adobe.com
 cdn-au-dev.schedule.adobe.com
 cdn.b2bdeep.test.ajo.adobe.com
@@ -1891,6 +1896,7 @@ cdn.rtcdpe2estg.test.ajo.adobe.com
 cdn.rtcdpsummitlab.test.ajo.adobe.com
 cdn.santandertestingamerica.test.ajo.adobe.com
 cdn.santandertesting.test.ajo.adobe.com
+cdn.shivangi.test.ajo.adobe.com
 cdn.shrm.test.ajo.adobe.com
 cdn.skybet.test.ajo.adobe.com
 cdn.spiritairlines.test.ajo.adobe.com
@@ -2099,6 +2105,7 @@ code.adobe.com
 codeinsight.corp.adobe.com
 codeinsight.dev.corp.adobe.com
 codeinsight.stg.corp.adobe.com
+coder.cxo-eng-platform.adobe.com
 code-review-dev.corp.adobe.com
 coder.hz.adobe.com
 code-semantic.corp.adobe.com
@@ -2459,6 +2466,7 @@ cxo-agent-builder.adobe.com
 cxoap.corp.adobe.com
 cxo-cogs.corp.adobe.com
 cxo-coworker-stage.aep-mtls.adobe.com
+cxo-eng-platform.adobe.com
 cxo-references.corp.adobe.com
 cxp.adobe.com
 cxuq.adobeaemcloud.com
@@ -2520,6 +2528,7 @@ data.adobedemoamericas305.test.ajo.adobe.com
 data.aem-showcase-internal.adobe.com
 data.aem-sites-internal.adobe.com
 data.aepcomms.cjm.adobe.com
+data.a.fanatics.com.data.adobedc.net
 data.aia.test.ajo.adobe.com
 data.ajo-campaigns-e2e-ind2-ultimate.test.ajo.adobe.com
 data.americanexpress.test.ajo.adobe.com
@@ -3300,6 +3309,7 @@ equa11y.corp.adobe.com
 ereg.adobe.com
 erhl.adobeaemcloud.net
 esbuild.corp.adobe.com
+escape.adobe.com
 esgaroth.adobeaemcloud.com
 esign.adobe.com
 esm-dc-prequal.auth.adobe.com
@@ -3658,6 +3668,7 @@ flex-global-admin-console-stage.adobe.com
 flickr-ols.adobe.com
 florescu.cm-verify.adobe.com
 floscular.adobeaemcloud.net
+flowexecutor.corp.adobe.com
 flow-forensic.identity.adobe.com
 flow-forensic.identity-stage.adobe.com
 flow-forensic-va6.identity-stage.adobe.com
@@ -3883,6 +3894,7 @@ go.smb.adobe.com
 governance-api.cloudgovernance.corp.adobe.com
 governance.corp.adobe.com
 governmentdemo.adobe.com
+gpatidar-dev-xtg.corp.adobe.com
 gp.corp.adobe.com
 gpza.adobeaemcloud.net
 g-ra.adobeaemcloud.net
@@ -4526,8 +4538,10 @@ integrations.adobe.com
 integrations.dev.frame.io
 integrations.frame.io
 integrations.staging.frame.io
+intellectai.adobe.com
 intellectai.corp.adobe.com
 intellectai-dev.corp.adobe.com
+intellectai-stage.adobe.com
 intellectai-stage.corp.adobe.com
 interactionlayer.adobe.com
 internal.adobedc.net
@@ -7151,6 +7165,7 @@ preferences.frame.io
 preferences.premierleague.test.ajo.adobe.com
 preferences.ubs.test.ajo.adobe.com
 premiere.adobe.com
+premiere-device-farm.corp.adobe.com
 premiere-prenv.hz.adobe.com
 premiere-pre-prod.hz.adobe.com
 premiere-stage.hz.adobe.com
@@ -8074,7 +8089,9 @@ selenium-monitor.corp.adobe.com
 selenium-router.corp.adobe.com
 self-ignite.adobeaemcloud.com
 s.email-mobiledx.cjm.adobe.com
+semaphore.corp.adobe.com
 semaphore-dev.corp.adobe.com
+semaphore-prd.corp.adobe.com
 semaphore-stg.corp.adobe.com
 send-asr.acrobat.com
 sendnow.adobe.com
@@ -9536,6 +9553,8 @@ voice.adobe.com
 voip-taps.corp.adobe.com
 voxu.adobeaemcloud.com
 vp9o.adobeaemcloud.com
+vpcompliance.corp.adobe.com
+vpcompliance-stage.corp.adobe.com
 vpn.adobe.com
 vptweb-no1.corp.adobe.com
 vptweb-or1.corp.adobe.com
