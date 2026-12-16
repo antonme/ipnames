@@ -145826,3 +145826,51 @@ s
 ===xai
 
 == Save names archive
+[master 551293a3] auto-update names
+ 10 files changed, 900 insertions(+), 26 deletions(-)
+  backblazeb2.com: fetch failed, retry 3/4 in 30s
+  backblazeb2.com: ok
+  huggingface.co: ok
+  hf.co: ok
+  hf.space: ok
+  anthropic.com: ok
+  claude.ai: fetch failed, retry 1/4 in 10s
+  claude.ai: fetch failed, retry 2/4 in 20s
+  claude.ai: fetch failed, retry 3/4 in 30s
+  claude.ai: fetch failed, retry 4/4 in 40s
+  claude.ai: fetch failed
+  claude.com: fetch failed, retry 1/4 in 10s
+  claude.com: fetch failed, retry 2/4 in 20s
+  claude.com: fetch failed, retry 3/4 in 30s
+  claude.com: ok
+  claudeusercontent.com: ok
+  clau.de: fetch failed, retry 1/4 in 10s
+  clau.de: fetch failed, retry 2/4 in 20s
+  clau.de: fetch failed, retry 3/4 in 30s
+  clau.de: ok
+  x.ai: ok
+  grok.com: ok
+  total CT names: 26570
+
+==Probing YouTube cache servers: skipped, list is less than a week old
+
+==Extracting names
+===google
+===youtube
+===facebook
+===tiktok
+===openai
+===bing
+===microsoft
+===twitter
+===ozon
+===github
+===apple
+===adobe
+===pornhub
+===backblaze
+===huggingface
+===anthropic
+===xai
+
+== Save names archive
