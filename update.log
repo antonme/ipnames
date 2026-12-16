@@ -145874,3 +145874,18 @@ s
 ===xai
 
 == Save names archive
+[master e1c67c79] auto-update names
+ 4 files changed, 72 insertions(+), 1 deletion(-)
+
+== Resolving names to ipv4
+Wed Dec 16 09:04:07 AM MSK 2026                dns-adobe.txt  >resolve-adobe.txt
+Wed Dec 16 09:12:06 AM MSK 2026                dns-anthropic.txt  >resolve-anthropic.txt
+Wed Dec 16 09:12:18 AM MSK 2026                dns-apple.txt  >resolve-apple.txt
+Wed Dec 16 09:33:56 AM MSK 2026                dns-backblaze.txt  >resolve-backblaze.txt
+Wed Dec 16 09:34:47 AM MSK 2026                dns-bing.txt  >resolve-bing.txt
+Wed Dec 16 09:34:54 AM MSK 2026                dns-expressvpn.txt  >resolve-expressvpn.txt
+Wed Dec 16 09:35:03 AM MSK 2026                dns-facebook.txt  >resolve-facebook.txt
+Wed Dec 16 10:04:17 AM MSK 2026                dns-github.txt  >resolve-github.txt
+Wed Dec 16 10:04:51 AM MSK 2026                dns-google.txt  >resolve-google.txt
+Wed Dec 16 10:23:09 AM MSK 2026                dns-huggingface.txt  >resolve-huggingface.txt
+Wed Dec 16 10:23:58 AM MSK 2026                dns-microsoft.txt  >resolve-microsoft.txt
