@@ -146274,3 +146274,185 @@ s
 ===xai
 
 == Save names archive
+[master a628c4a5] auto-update names
+ 12 files changed, 549 insertions(+), 88 deletions(-)
+
+== Resolving external names to ipv6
+Thu Dec 17 07:59:34 AM MSK 2026                ext-dns-adobe.txt  >ipv6-ext-resolve-adobe.txt
+  office.net: fetch failed, retry 4/4 in 40s
+  office.net: fetch failed
+  windows.com: fetch failed, retry 1/4 in 10s
+  windows.com: fetch failed, retry 2/4 in 20s
+  windows.com: fetch failed, retry 3/4 in 30s
+Thu Dec 17 08:02:03 AM MSK 2026                ext-dns-anthropic.txt  >ipv6-ext-resolve-anthropic.txt
+Thu Dec 17 08:02:06 AM MSK 2026                ext-dns-apple.txt  >ipv6-ext-resolve-apple.txt
+  windows.com: fetch failed, retry 4/4 in 40s
+  windows.com: fetch failed
+  msn.com: fetch failed, retry 1/4 in 10s
+  msn.com: fetch failed, retry 2/4 in 20s
+  msn.com: fetch failed, retry 3/4 in 30s
+  msn.com: fetch failed, retry 4/4 in 40s
+  msn.com: fetch failed
+  skype.com: fetch failed, retry 1/4 in 10s
+  skype.com: fetch failed, retry 2/4 in 20s
+  skype.com: fetch failed, retry 3/4 in 30s
+  skype.com: fetch failed, retry 4/4 in 40s
+  skype.com: ok
+  xbox.com: fetch failed, retry 1/4 in 10s
+  xbox.com: fetch failed, retry 2/4 in 20s
+  xbox.com: ok
+Thu Dec 17 08:11:58 AM MSK 2026                ext-dns-backblaze.txt  >ipv6-ext-resolve-backblaze.txt
+  sharepoint.com: fetch failed, retry 1/4 in 10s
+  sharepoint.com: fetch failed, retry 2/4 in 20s
+  sharepoint.com: fetch failed, retry 3/4 in 30s
+  sharepoint.com: ok
+Thu Dec 17 08:15:43 AM MSK 2026                ext-dns-bing.txt  >ipv6-ext-resolve-bing.txt
+Thu Dec 17 08:15:53 AM MSK 2026                ext-dns-facebook.txt  >ipv6-ext-resolve-facebook.txt
+  azure.com: fetch failed, retry 1/4 in 10s
+  azure.com: fetch failed, retry 2/4 in 20s
+  azure.com: fetch failed, retry 3/4 in 30s
+  azure.com: fetch failed, retry 4/4 in 40s
+  azure.com: fetch failed
+  visualstudio.com: fetch failed, retry 1/4 in 10s
+  visualstudio.com: fetch failed, retry 2/4 in 20s
+  visualstudio.com: ok
+  twitter.com: fetch failed, retry 1/4 in 10s
+  twitter.com: fetch failed, retry 2/4 in 20s
+  twitter.com: fetch failed, retry 3/4 in 30s
+  twitter.com: ok
+  x.com: fetch failed, retry 1/4 in 10s
+  x.com: fetch failed, retry 2/4 in 20s
+  x.com: fetch failed, retry 3/4 in 30s
+  x.com: fetch failed, retry 4/4 in 40s
+  x.com: fetch failed
+  twimg.com: fetch failed, retry 1/4 in 10s
+  twimg.com: fetch failed, retry 2/4 in 20s
+  twimg.com: ok
+  pscp.tv: ok
+  ozon.ru: fetch failed, retry 1/4 in 10s
+  ozon.ru: ok
+Thu Dec 17 08:29:20 AM MSK 2026                ext-dns-github.txt  >ipv6-ext-resolve-github.txt
+  ozonusercontent.com: ok
+  github.com: fetch failed, retry 1/4 in 10s
+  github.com: fetch failed, retry 2/4 in 20s
+  github.com: fetch failed, retry 3/4 in 30s
+  github.com: ok
+  githubusercontent.com: ok
+  githubassets.com: ok
+  githubcopilot.com: fetch failed, retry 1/4 in 10s
+  githubcopilot.com: fetch failed, retry 2/4 in 20s
+  githubcopilot.com: fetch failed, retry 3/4 in 30s
+  githubcopilot.com: fetch failed, retry 4/4 in 40s
+  githubcopilot.com: fetch failed
+  github.io: fetch failed, retry 1/4 in 10s
+  github.io: fetch failed, retry 2/4 in 20s
+  github.io: fetch failed, retry 3/4 in 30s
+  github.io: fetch failed, retry 4/4 in 40s
+  github.io: ok
+  ghcr.io: ok
+  apple.com: fetch failed, retry 1/4 in 10s
+  apple.com: fetch failed, retry 2/4 in 20s
+  apple.com: fetch failed, retry 3/4 in 30s
+  apple.com: ok
+  icloud.com: fetch failed, retry 1/4 in 10s
+  icloud.com: ok
+  icloud-content.com: ok
+Thu Dec 17 08:38:24 AM MSK 2026                ext-dns-google.txt  >ipv6-ext-resolve-google.txt
+  mzstatic.com: fetch failed, retry 1/4 in 10s
+  mzstatic.com: fetch failed, retry 2/4 in 20s
+  mzstatic.com: ok
+  cdn-apple.com: ok
+  aaplimg.com: ok
+  apple-dns.net: ok
+  apple.news: fetch failed, retry 1/4 in 10s
+  apple.news: ok
+  adobe.com: fetch failed, retry 1/4 in 10s
+  adobe.com: ok
+  adobe.io: ok
+  adobelogin.com: fetch failed, retry 1/4 in 10s
+  adobelogin.com: fetch failed, retry 2/4 in 20s
+  adobelogin.com: ok
+  adobedc.net: fetch failed, retry 1/4 in 10s
+  adobedc.net: fetch failed, retry 2/4 in 20s
+  adobedc.net: fetch failed, retry 3/4 in 30s
+  adobedc.net: fetch failed, retry 4/4 in 40s
+  adobedc.net: ok
+  behance.net: fetch failed, retry 1/4 in 10s
+  behance.net: fetch failed, retry 2/4 in 20s
+  behance.net: fetch failed, retry 3/4 in 30s
+  behance.net: fetch failed, retry 4/4 in 40s
+Thu Dec 17 08:47:18 AM MSK 2026                ext-dns-huggingface.txt  >ipv6-ext-resolve-huggingface.txt
+Thu Dec 17 08:47:19 AM MSK 2026                ext-dns-microsoft.txt  >ipv6-ext-resolve-microsoft.txt
+  behance.net: fetch failed
+  photoshop.com: fetch failed, retry 1/4 in 10s
+  photoshop.com: fetch failed, retry 2/4 in 20s
+  photoshop.com: ok
+  typekit.net: ok
+  frame.io: fetch failed, retry 1/4 in 10s
+  frame.io: ok
+  demdex.net: fetch failed, retry 1/4 in 10s
+  demdex.net: fetch failed, retry 2/4 in 20s
+  demdex.net: fetch failed, retry 3/4 in 30s
+  demdex.net: ok
+  omtrdc.net: fetch failed, retry 1/4 in 10s
+  omtrdc.net: fetch failed, retry 2/4 in 20s
+Thu Dec 17 08:53:07 AM MSK 2026                ext-dns-openai.txt  >ipv6-ext-resolve-openai.txt
+Thu Dec 17 08:53:16 AM MSK 2026                ext-dns-ozon.txt  >ipv6-ext-resolve-ozon.txt
+  omtrdc.net: ok
+Thu Dec 17 08:53:33 AM MSK 2026                ext-dns-pornhub.txt  >ipv6-ext-resolve-pornhub.txt
+  pornhub.com: ok
+  phncdn.com: ok
+  backblaze.com: fetch failed, retry 1/4 in 10s
+  backblaze.com: fetch failed, retry 2/4 in 20s
+  backblaze.com: fetch failed, retry 3/4 in 30s
+  backblaze.com: ok
+  backblazeb2.com: fetch failed, retry 1/4 in 10s
+Thu Dec 17 08:56:44 AM MSK 2026                ext-dns-tiktok.txt  >ipv6-ext-resolve-tiktok.txt
+  backblazeb2.com: ok
+  huggingface.co: fetch failed, retry 1/4 in 10s
+  huggingface.co: fetch failed, retry 2/4 in 20s
+  huggingface.co: ok
+  hf.co: ok
+  hf.space: ok
+  anthropic.com: ok
+  claude.ai: ok
+  claude.com: fetch failed, retry 1/4 in 10s
+  claude.com: fetch failed, retry 2/4 in 20s
+  claude.com: fetch failed, retry 3/4 in 30s
+Thu Dec 17 08:59:50 AM MSK 2026                ext-dns-twitter.txt  >ipv6-ext-resolve-twitter.txt
+  claude.com: ok
+  claudeusercontent.com: ok
+  clau.de: fetch failed, retry 1/4 in 10s
+Thu Dec 17 09:00:58 AM MSK 2026                ext-dns-vpnhosts.txt  >ipv6-ext-resolve-vpnhosts.txt
+  clau.de: fetch failed, retry 2/4 in 20s
+  clau.de: fetch failed, retry 3/4 in 30s
+Thu Dec 17 09:02:14 AM MSK 2026                ext-dns-xai.txt  >ipv6-ext-resolve-xai.txt
+Thu Dec 17 09:02:14 AM MSK 2026                ext-dns-youtube.txt  >ipv6-ext-resolve-youtube.txt
+  clau.de: ok
+  x.ai: fetch failed, retry 1/4 in 10s
+  x.ai: ok
+  grok.com: ok
+  total CT names: 24503
+
+==Probing YouTube cache servers: skipped, list is less than a week old
+
+==Extracting names
+===google
+===youtube
+===facebook
+===tiktok
+===openai
+===bing
+===microsoft
+===twitter
+===ozon
+===github
+===apple
+===adobe
+===pornhub
+===backblaze
+===huggingface
+===anthropic
+===xai
+
+== Save names archive
