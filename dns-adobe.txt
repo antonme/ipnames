@@ -22,6 +22,7 @@ abcnews.hb-api.omtrdc.net
 abd.addons.adobe.com
 abd.addons-dev.adobe.com
 abd.addons-stage.adobe.com
+abi-demo.corp.adobe.com
 ab.identity.adobe.com
 ab.identity-stage.adobe.com
 abo.identity.adobe.com
@@ -39,6 +40,7 @@ abpsre-sandbox.corp.adobe.io
 abp-stage.corp.adobe.com
 ab-stg.adobe-identity.com
 abusemailbox.campaign.adobe.com
+ab-va6c2.identity-stage.adobe.com
 ab-va6.identity.adobe.com
 ab-va6.identity-stage.adobe.com
 abZZZkUYlUhU.adobe.com
@@ -205,6 +207,7 @@ acropulse.corp.adobe.com
 acrosymstore.corp.adobe.com
 acrs.adobe.com
 acrtestfiles.corp.adobe.com
+acs-ai-dashboard.corp.adobe.com
 acs-ai-portal.adobe.com
 acs-ai-portal-stage.adobe.com
 acs-amplify.corp.adobe.com
@@ -213,6 +216,7 @@ acscc.adobe.com
 acs-copilot.corp.adobe.com
 acscsm.adobe.com
 acs-gdc-rnr.adobe.com
+acsinsightsai.corp.adobe.com
 acssb.adobe.com
 acstam.adobe.com
 activate.adobe.com
@@ -311,6 +315,7 @@ adobedtm.com
 adobedvcdw-servicenow.corp.adobe.com
 adobedv-servicenow.corp.adobe.com
 adobehive.corp.adobe.com
+adobehive-dev.corp.adobe.com
 adobeicons.corp.adobe.com
 adobe-identity-glb-service-prod.identity.ethos501-prod-fra8.ethos.adobe.net
 adobeid-na1-dr.services.adobe.com
@@ -952,8 +957,10 @@ atom.corp.adobe.com
 ats.adobe.com
 ats-bmaas.corp.adobe.com
 atscloudapi.corp.adobe.com
+atscloudapi-dev.corp.adobe.com
 atscloudapi-stg.corp.adobe.com
 atscloud.corp.adobe.com
+atscloud-dev.corp.adobe.com
 atscloud-prd.corp.adobe.com
 atscloud-stage.corp.adobe.com
 atscloud-stg.corp.adobe.com
@@ -995,6 +1002,7 @@ aup-architecture.corp.adobe.com
 aupdeppage.azr4896.adobeitc.com
 aupdeppage.corp.adobe.com
 aup-hub.adobe.com
+aup-zenith.adobe.com
 aura.corp.adobe.com
 aura-prenv.hz.adobe.com
 aurora.adobe.com
@@ -1211,6 +1219,7 @@ bast-mac-prd-68.corp.adobe.com
 bast-mac-qa-14.corp.adobe.com
 bast-mac-qa-8.corp.adobe.com
 bast-mac-stg-15.corp.adobe.com
+bast-malware-stage-argocd.corp.adobe.com
 bast-prometheus.corp.adobe.com
 bast-qa-argocd.corp.adobe.com
 bast-qa-grafana.corp.adobe.com
@@ -1254,6 +1263,7 @@ bd6node01.corp.adobe.com
 bd6node02.corp.adobe.com
 bdi5hiux9q.data.adobedc.net
 beacon.corp.adobe.com
+beacondigest.corp.adobe.com
 beacon-stg.corp.adobe.com
 beatthebuzzer.adobe.com
 beh-22-114.adobeaemcloud.com
@@ -2071,6 +2081,7 @@ clouso.adobeaemcloud.net
 clr1-seefw01.corp.adobe.com
 clr1-seefw02.corp.adobe.com
 cmathena67.cm-verify.adobe.com
+cma-tools.corp.adobe.com
 cmc.adobe.com
 cm-dashboard.gf.corp.adobe.com
 cm-doru.cm-verify.adobe.com
@@ -2591,6 +2602,7 @@ data.email-tsb.cjm.adobe.com
 data.employeecommunications.adobe.com
 data.es.test.ajo.adobe.com
 data.etihadpoc.test.ajo.adobe.com
+data.falcochannelsva6.test.ajo.adobe.com
 data.falcoprodaussub1prime.test.ajo.adobe.com
 data.fedex.dev.ajo.adobe.com
 data.gmca.dev.ajo.adobe.com
@@ -2732,6 +2744,7 @@ dcs-stg.adobedc.net
 dd.corp.adobe.com
 dd-dev.corp.adobe.com
 ddlc.adobeaemcloud.com
+ddome-ai-assistant.corp.adobe.com
 dd-stg.corp.adobe.com
 deal-desk-intake.corp.adobe.com
 dealintegrity.corp.adobe.com
@@ -3146,6 +3159,7 @@ dva-grafana.corp.adobe.com
 dva-kibana.corp.adobe.com
 dva-pear.corp.adobe.com
 dva-sonarqube.corp.adobe.com
+dvasprintdashboard.corp.adobe.com
 dva-teamcity.corp.adobe.com
 dva-teamcity-stage.corp.adobe.com
 dva-va-license.corp.adobe.com
@@ -3173,6 +3187,7 @@ dxrama-dev.corp.adobe.com
 dxue.corp.adobe.com
 dxusp.corp.adobe.com
 dxusp-preprocessing.corp.adobe.com
+dxusp-processing.corp.adobe.com
 dyson.com.ssl.sc.omtrdc.net
 dyson.demdex.net
 dyson.tt.omtrdc.net
@@ -3771,6 +3786,7 @@ g20j.adobeaemcloud.com
 g2bm.adobeaemcloud.com
 g38h.adobeaemcloud.com
 g3i-demos.corp.adobe.com
+g3i-proxy.corp.adobe.com
 g3sv.adobeaemcloud.com
 g-5k.adobeaemcloud.com
 g721k5m150pk10c22767a1.adobeaemcloud.net
@@ -3903,6 +3919,7 @@ gpza.adobeaemcloud.net
 g-ra.adobeaemcloud.net
 graduation.adobe.com
 graduation.stage.adobe.com
+grafana.atsmehub.corp.adobe.com
 grafana.cloud-automation.corp.adobe.com
 grafana-dashboard.corp.adobe.com
 grafana.dev.cloud-automation.corp.adobe.com
@@ -4744,6 +4761,7 @@ kaspersky.com.data.adobedc.net
 kaspersky.d2.sc.omtrdc.net
 kb2.adobe.com
 kb2.stage.adobe.com
+kb-internal.corp.adobe.com
 kbsc-backend.corp.adobe.com
 kbsc.corp.adobe.com
 kcs.corp.adobe.com
@@ -5041,6 +5059,7 @@ licenseiq-stage.corp.adobe.com
 licenses.adobe.com
 licensing2.adobe.com
 licensing.adobe.com
+lid-registration.adobe.com
 lightroom.adobe.com
 lightroom-asset-ussv3.adobe.io
 lightroom-guidance.adobe.io
@@ -6560,6 +6579,7 @@ or1010051087018.corp.adobe.com
 or1010051087020.corp.adobe.com
 or1010051087026.corp.adobe.com
 or1010051087080.corp.adobe.com
+or1010051087107.corp.adobe.com
 or1010051144134.corp.adobe.com
 or1010051144143.corp.adobe.com
 or1010051144144.corp.adobe.com
@@ -7758,6 +7778,7 @@ sams-job-uat.corp.adobe.com
 sam-smarttrack.corp.adobe.com
 sam-smarttrack-stage.corp.adobe.com
 sams-prod.corp.adobe.com
+sams.spiegel.de
 sams-uat.adobe.com
 sams-uat.corp.adobe.com
 samsungus.tt.omtrdc.net
@@ -8383,6 +8404,7 @@ sj1010010252006.corp.adobe.com
 sj1010010252228.corp.adobe.com
 sj1010010253070.corp.adobe.com
 sj1010010253108.corp.adobe.com
+sj1010010a5mz7v.corp.adobe.com
 sj1010120182162.corp.adobe.com
 sj1010120182163.corp.adobe.com
 sj1010120188030.corp.adobe.com
@@ -9166,6 +9188,7 @@ tikgenie.corp.adobe.com
 t-info.mail.adobe.com
 t.info.netatmo.com.cname.campaign.adobe.com
 tinkoff.demdex.net
+tiny.corp.adobe.com
 tip.corp.adobe.com
 tip-dev.corp.adobe.com
 tipin.adobeaemcloud.com
