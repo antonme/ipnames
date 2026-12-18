@@ -448,7 +448,9 @@ amft-external-dr-use1.apple.com
 amft-external-prod-usw2.apple.com
 amp-account.apps.apple.com
 amp-account.books.apple.com
+amp-account.commerce-business.apple.com
 amp-account.commerce-embed.apple.com
+amp-account.commerce-school.apple.com
 amp-account.itunes.apple.com
 amp-account.itunes-apple.com.akadns.net
 amp-account.itunes.trbo.apple.com
@@ -561,6 +563,9 @@ aoschat.apple.com.cn
 aoschat-sh-mdn.apple.com
 aoschat-sh-prn.apple.com
 apadmin.corp.apple.com
+apay-card-wdp-device-prod-pci.apay.apple.com
+apay-card-wdp-device-qa-pci.apay.apple.com
+apay-card-wdp-device-sbox-pci.apay.apple.com
 apay-cash-wdp-device-prod-pci.apay.apple.com
 apay-cdp-saf-services.apple.com
 apay-cdp-saf-services-cert.apple.com
@@ -3154,6 +3159,7 @@ drupalmetrics.ppg.apple.com
 ds-cyc-external.apple.com
 ds-cyc-external-uat.apple.com
 dsiva-wdcs.us-central-1q.app.apple.com
+ds.videoapps.creatorstudio.apple.com
 du-fuse.itunes.apple.com
 dwh-github.adplatform.apple.com
 dwh-github.rvw.adplatform.apple.com
@@ -6537,6 +6543,7 @@ games.apple.com
 g.apple.com
 garageband-events.apple.com
 gateway1.wsce.hwt.apple.com
+gateway-api.ehs.apple.com
 gateway-asset.ce.apple-dns.net
 gateway-asset.icloud-content.com
 gateway-australia.icloud.com
@@ -7239,6 +7246,7 @@ gs-dvpt.mdn.spbz.apple.com
 gsec-eapproval-gateway.apple.com
 gsi39-cn-ssl.ls.apple.com
 gsi4-cn2-ssl.ls.apple.com
+gs-kr.nonpci.perf.apay.apple.com
 gs-kr.nonpci.qa.apay.apple.com
 gs-kr.nonpci.test.apay.apple.com
 gslb.aaplimg.com
@@ -9608,6 +9616,9 @@ mosaic-external-ingestion-gateway-telemetry.v.aaplimg.com
 motion.apple.com
 motionartwork.apple.com
 motionvfx-apple.awuse2.sbz.apple.com
+motionvfx-apple.awusw2.sbz.apple.com
+motionvfx-apple-s3.awuse2.sbz.apple.com
+motionvfx-apple-s3.awusw2.sbz.apple.com
 movietrailers.apple.com
 movietrailers.apple.com.edgesuite.net
 mpn.apple.com
@@ -22833,6 +22844,7 @@ partner-gateway-stage.apple.com
 partnerhub3.apple.com
 partnerhub.apple.com
 partnerhub-nextgen.apple.com
+partnerhub-nextgen.awusw2.sbz.apple.com
 partnerhub-nextgen-e2e.cs.ist.apple.com
 partnerhub-nextgen-qa.cs.ist.apple.com
 partnerhubnextgen-test.cs.ist.apple.com
