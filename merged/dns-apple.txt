@@ -4131,7 +4131,9 @@ amft-stage.apple.com
 ammi.usqas5.mediaedge.v.aaplimg.com
 amp-account.apps.apple.com
 amp-account.books.apple.com
+amp-account.commerce-business.apple.com
 amp-account.commerce-embed.apple.com
+amp-account.commerce-school.apple.com
 amp-account.itunes.apple.com
 amp-account.itunes-apple.com.akadns.net
 amp-account.itunes.trbo.apple.com
@@ -4276,6 +4278,9 @@ aoss.cdn-apple.com
 aosx10.v.phobos.apple.com
 apac-in-ma-qr.push.apple.com
 apadmin.corp.apple.com
+apay-card-wdp-device-prod-pci.apay.apple.com
+apay-card-wdp-device-qa-pci.apay.apple.com
+apay-card-wdp-device-sbox-pci.apay.apple.com
 apay-cash-wdp-device-prod-pci.apay.apple.com
 apay-cdp-saf-services.apple.com
 apay-cdp-saf-services-cert.apple.com
@@ -8969,6 +8974,7 @@ ds-cyc-external.apple.com
 ds-cyc-external-uat.apple.com
 dsfilestorageprod.blob.core.cp.sap.apple.com
 dsiva-wdcs.us-central-1q.app.apple.com
+ds.videoapps.creatorstudio.apple.com
 du-fuse.itunes.apple.com
 du-fuse.v.aaplimg.com
 du-itc.itunes.apple.com
@@ -9546,6 +9552,7 @@ edge-013.usmsc2.ce.apple-dns.net
 edge-013.usmsc2.media.apple-dns.net
 edge-013.usnyc.ce.apple-dns.net
 edge-013.usprz3.ce.apple-dns.net
+edge-013.usqas5.ce.apple-dns.net
 edge-013.usqas5.icloud-content.com
 edge-013.usqas5.media.apple-dns.net
 edge-013.usrmr3.ce.apple-dns.net
@@ -9954,6 +9961,7 @@ edge-023.usmia.ce.apple-dns.net
 edge-023.usmsc2.ce.apple-dns.net
 edge-023.usmsc2.media.apple-dns.net
 edge-023.usprz3.ce.apple-dns.net
+edge-023.usqas5.ce.apple-dns.net
 edge-023.usqas5.icloud-content.com
 edge-023.usqas5.media.apple-dns.net
 edge-023.usrmr3.ce.apple-dns.net
@@ -10367,6 +10375,7 @@ edge-033.usqas5.media.apple-dns.net
 edge-033.usrmr3.ce.apple-dns.net
 edge-033.usuqo4.ce.apple-dns.net
 edge-033.usuqo4.icloud-content.com
+edge-033.usuyk1.ce.apple-dns.net
 edge-033.usuyk1.icloud-content.com
 edge-034.ausyd2.ce.apple-dns.net
 edge-034.deber3.ce.apple-dns.net
@@ -11019,6 +11028,7 @@ edge-051.usmia.ce.apple-dns.net
 edge-051.usmsc2.ce.apple-dns.net
 edge-051.usmsc2.media.apple-dns.net
 edge-051.usnyc.ce.apple-dns.net
+edge-051.usqas5.ce.apple-dns.net
 edge-051.usqas5.icloud-content.com
 edge-051.usqas5.media.apple-dns.net
 edge-051.ussea3.ce.apple-dns.net
@@ -13744,6 +13754,7 @@ edge-165.uschi7.icloud-content.com
 edge-165.usdal2.ce.apple-dns.net
 edge-165.usdal2.icloud-content.com
 edge-165.usmia.ce.apple-dns.net
+edge-165.usqas5.ce.apple-dns.net
 edge-165.usqas5.icloud-content.com
 edge-166.defra2.ce.apple-dns.net
 edge-166.defra2.icloud-content.com
@@ -14242,6 +14253,7 @@ edge-196.uschi7.icloud-content.com
 edge-196.usdal2.icloud-content.com
 edge-196.usmes1-mediaedge-404.icloud-content.com
 edge-196.usnyc.ce.apple-dns.net
+edge-196.usqas5.ce.apple-dns.net
 edge-196.usqas5.icloud-content.com
 edge-196.usuyk1.icloud-content.com
 edge-196.zamrd1.icloud-content.com
@@ -14313,6 +14325,7 @@ edge-202.dedus.ce.apple-dns.net
 edge-202ediaedge-064.usden6.edge-202e.icloud-content.com
 edge-202.jposa3.icloud-content.com
 edge-202.nlhfd1.icloud-content.com
+edge-202.sesto4.ce.apple-dns.net
 edge-202.sesto4.icloud-content.com
 edge-202.uschi7.icloud-content.com
 edge-202.usdal2.icloud-content.com
@@ -14379,6 +14392,7 @@ edge-207.sesto4.ce.apple-dns.net
 edge-207.sesto4.icloud-content.com
 edge-207.sgsin8.icloud-content.com
 edge-207.uschi7.icloud-content.com
+edge-207.usqas5.ce.apple-dns.net
 edge-207.usqas5.icloud-content.com
 edge-207.usuyk1.ce.apple-dns.net
 edge-207.usuyk1.icloud-content.com
@@ -14738,6 +14752,7 @@ edge-239.deber3.icloud-content.com
 edge-239.sesto4.ce.apple-dns.net
 edge-239.sesto4.icloud-content.com
 edge-239.uschi7.icloud-content.com
+edge-239.usqas5.ce.apple-dns.net
 edge-239.usqas5.icloud-content.com
 edge-239.usuyk1.ce.apple-dns.net
 edge-239.usuyk1.icloud-content.com
@@ -14854,6 +14869,7 @@ edge-247.sesto4.icloud-content.com
 edge-247.strainingto4.icloud-content.com
 edge-247.usatl5.ce.apple-dns.net
 edge-247.usdal2.icloud-content.com
+edge-247.usqas5.ce.apple-dns.net
 edge-247.usqas5.icloud-content.com
 edge-247.usuqo4.ce.apple-dns.net
 edge-247.usuyk1.icloud-content.com
@@ -14937,6 +14953,7 @@ edge-253.iedub2.ce.apple-dns.net
 edge-253.sesto4.ce.apple-dns.net
 edge-253.sesto4.icloud-content.com
 edge-253.usatl5.ce.apple-dns.net
+edge-253.usqas5.ce.apple-dns.net
 edge-253.usqas5.icloud-content.com
 edge-253.usuyk1.icloud-content.com
 edge-253.zamrd1.icloud-content.com
@@ -15072,6 +15089,7 @@ edge-265.sesto4.ce.apple-dns.net
 edge-265.sesto4.icloud-content.com
 edge-265.sgsin8.icloud-content.com
 edge-265.usmia1.icloud-content.com
+edge-265.usqas5.ce.apple-dns.net
 edge-265.usqas5.icloud-content.com
 edge-265.usuyk1.icloud-content.com
 edge-266.deber3.icloud-content.com
@@ -15279,6 +15297,7 @@ edge-282.sesto4.icloud-content.com
 edge-282.sgsin8.icloud-content.com
 edge-282.usdal2.icloud-content.com
 edge-282.usmia1.icloud-content.com
+edge-282.usqas5.ce.apple-dns.net
 edge-282.usqas5.icloud-content.com
 edge-283.398-dedus.icloud-content.com
 edge-283.dedus.ce.apple-dns.net
@@ -18108,6 +18127,7 @@ gamespace.explr.poc.cp.sap.apple.com
 g.apple.com
 garageband-events.apple.com
 gateway1.wsce.hwt.apple.com
+gateway-api.ehs.apple.com
 gateway-asset.ce.apple-dns.net
 gateway-asset.icloud-content.com
 gateway-australia.icloud.com
@@ -19093,6 +19113,7 @@ gsgsp85-ssl-sg032-vb11.ls.apple.com
 gsi39-cn-ssl.ls.apple.com
 gsi4-cn2-ssl.ls.apple.com
 gsi4-ls-nk11.apple.com
+gs-kr.nonpci.perf.apay.apple.com
 gs-kr.nonpci.qa.apay.apple.com
 gs-kr.nonpci.test.apay.apple.com
 gslb.aaplimg.com
@@ -24169,6 +24190,7 @@ mediaedge-130.usmsc2.meedge-062.icloud-content.com
 mediaedge-131-058.ussea3.me.icloud-content.com
 mediaedge-131edge-397.dkvib11.me.icloud-content.com
 mediaedge-131.jposa3.me.icloud-content.com
+mediaedge-131.usqas5.me.icloud-content.com
 mediaedge-131.zamrd1.me.icloud-content.com
 mediaedge-132.jposa3.me.icloud-content.com
 mediaedge-132.zamrd1.me.icloud-content.com
@@ -26090,6 +26112,9 @@ mosaic-external-ingestion-gateway-telemetry.v.aaplimg.com
 motion.apple.com
 motionartwork.apple.com
 motionvfx-apple.awuse2.sbz.apple.com
+motionvfx-apple.awusw2.sbz.apple.com
+motionvfx-apple-s3.awuse2.sbz.apple.com
+motionvfx-apple-s3.awusw2.sbz.apple.com
 movies03.info.apple.com
 movies04.info.apple.com
 movies.apple.com
@@ -46882,6 +46907,7 @@ partner-gateway-stage.apple.com
 partnerhub3.apple.com
 partnerhub.apple.com
 partnerhub-nextgen.apple.com
+partnerhub-nextgen.awusw2.sbz.apple.com
 partnerhub-nextgen-e2e.cs.ist.apple.com
 partnerhub-nextgen-qa.cs.ist.apple.com
 partnerhubnextgen-test.cs.ist.apple.com
@@ -56631,6 +56657,7 @@ www.apple.com.edgesuite.net
 www.apple.com-livemaps.info
 www.apple.com--os.space
 www-apple-com.v.aaplimg.com
+www.appleiphonecell.com
 www.applejava.apple.com
 www.applemusic.apple.com
 www.apple-order1.apple.com
