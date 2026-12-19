@@ -3228,12 +3228,14 @@ cloudscheduler.us-central2.rep.mtls.googleapis.com
 cloudscheduler.us-east1.p.rep.googleapis.com
 cloudscheduler.us-east1.rep.googleapis.com
 cloudscheduler.us-east1.rep.mtls.googleapis.com
+cloudscheduler.us-east4.rep.googleapis.com
 cloudscheduler.us-east7.p.rep.googleapis.com
 cloudscheduler.us-east7.rep.googleapis.com
 cloudscheduler.us-east7.rep.mtls.googleapis.com
 cloudscheduler.us-south1.p.rep.googleapis.com
 cloudscheduler.us-west1.rep.googleapis.com
 cloudscheduler.us-west1.rep.mtls.googleapis.com
+cloudscheduler.us-west2.rep.googleapis.com
 cloudscheduler.us-west3.rep.googleapis.com
 cloudscheduler.us-west3.rep.mtls.googleapis.com
 cloudscheduler.us-west4.p.rep.googleapis.com
@@ -4169,6 +4171,7 @@ content-agentidentitycredentials.us-central1.rep.googleapis.com
 content-agentidentitycredentials.us-central1.rep.mtls.googleapis.com
 content-agentidentitycredentials.us-east4.p.rep.googleapis.com
 content-agentidentitycredentials.us-east7.rep.googleapis.com
+content-agentidentity.us-central1.p.rep.googleapis.com
 content-agentidentity.us-central1.rep.mtls.googleapis.com
 content-agentidentity.us-east4.p.rep.googleapis.com
 content-agentidentity.us-east4.rep.googleapis.com
@@ -6468,10 +6471,12 @@ content-cloudscheduler.us-central2.rep.googleapis.com
 content-cloudscheduler.us-east1.p.rep.googleapis.com
 content-cloudscheduler.us-east1.rep.googleapis.com
 content-cloudscheduler.us-east4.p.rep.googleapis.com
+content-cloudscheduler.us-east4.rep.mtls.googleapis.com
 content-cloudscheduler.us-east7.rep.googleapis.com
 content-cloudscheduler.us-east7.rep.mtls.googleapis.com
 content-cloudscheduler.us-south1.rep.mtls.googleapis.com
 content-cloudscheduler.us-west1.p.rep.googleapis.com
+content-cloudscheduler.us-west1.rep.googleapis.com
 content-cloudscheduler.us-west2.rep.googleapis.com
 content-cloudscheduler.us-west3.rep.googleapis.com
 content-cloudscheduler.us-west4.rep.googleapis.com
@@ -13573,6 +13578,7 @@ content-workloadmanager.europe-west6.rep.mtls.googleapis.com
 content-workloadmanager.europe-west8.rep.mtls.googleapis.com
 content-workloadmanager.europe-west9.rep.googleapis.com
 content-workloadmanager.gb.rep.googleapis.com
+content-workloadmanager.in.p.rep.googleapis.com
 content-workloadmanager.jp.rep.googleapis.com
 content-workloadmanager.me-central1.rep.mtls.googleapis.com
 content-workloadmanager.me-central2.p.rep.googleapis.com
@@ -20200,6 +20206,7 @@ secretmanager.northamerica-northeast2.rep.mtls.googleapis.com
 secretmanager.northamerica-south1.p.rep.googleapis.com
 secretmanager.northamerica-south1.rep.googleapis.com
 secretmanager.northamerica-south1.rep.mtls.googleapis.com
+secretmanager.sa.p.rep.googleapis.com
 secretmanager.sa.rep.googleapis.com
 secretmanager.southamerica-east1.rep.googleapis.com
 secretmanager.southamerica-east1.rep.mtls.googleapis.com
@@ -22381,6 +22388,7 @@ workloadmanager.asia-southeast1.rep.googleapis.com
 workloadmanager.asia-southeast1.rep.mtls.googleapis.com
 workloadmanager.asia-southeast3.rep.googleapis.com
 workloadmanager.au.p.rep.googleapis.com
+workloadmanager.au.rep.googleapis.com
 workloadmanager.australia-southeast1.p.rep.googleapis.com
 workloadmanager.australia-southeast2.rep.mtls.googleapis.com
 workloadmanager.ch.rep.googleapis.com
@@ -22408,7 +22416,9 @@ workloadmanager.europe-west8.p.rep.googleapis.com
 workloadmanager.europe-west9.p.rep.googleapis.com
 workloadmanager.europe-west9.rep.googleapis.com
 workloadmanager.gb.p.rep.googleapis.com
+workloadmanager.gb.rep.googleapis.com
 workloadmanager.in.rep.googleapis.com
+workloadmanager.jp.p.rep.googleapis.com
 workloadmanager.me-central1.p.rep.googleapis.com
 workloadmanager.me-central1.rep.googleapis.com
 workloadmanager.me-central2.rep.googleapis.com
