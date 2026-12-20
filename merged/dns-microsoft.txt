@@ -2361,6 +2361,7 @@ asdgdprdataagent.premier.microsoft.com
 aseanenergy.sharepoint.com
 asea.sdh.sdg.teams.microsoft.com
 as.enrollment.dm.microsoft.com
+as.eu.cosmic.alchemy.microsoft.com
 asfappsdev.blob.core.windows.net
 as.gateway.configmgr.manage.microsoft.com
 ashleymadisonespana.z28.web.core.windows.net
@@ -2569,6 +2570,7 @@ astore-prd-ukw.disrupt.defender.svc.securitycenter.windows.com
 astore-prd-weu3.disrupt.defender.svc.securitycenter.windows.com
 astore-prd-weu.disrupt.defender.svc.securitycenter.windows.com
 astrocenter.astrology.msn.com
+as.ww.cosmic.alchemy.microsoft.com
 asyncgw-teams-microsoft-com.s-0005.dual-s-msedge.net
 asyncgw-teams-microsoft-com.s-0005.s-msedge.net
 async.substrate-llmapi.microsoft.net
@@ -2591,6 +2593,8 @@ atp.avere.corp.microsoft.com
 atracom.blob.core.windows.net
 a-tr-skysc-frcn-03.francecentral.cloudapp.azure.com
 a-tr-skysc-swcn-01.swedencentral.cloudapp.azure.com
+a-tr-teampb-euno-01.northeurope.cloudapp.azure.com
+a-tr-teampb-frcn-01.francecentral.cloudapp.azure.com
 a-tr-teamsc-euno-01.northeurope.cloudapp.azure.com
 a-tr-teamsc-euno-02.northeurope.cloudapp.azure.com
 a-tr-teamsc-euno-03.northeurope.cloudapp.azure.com
@@ -2806,7 +2810,9 @@ auth.part.xbox.com
 auth.prep.xbox.com
 auth.qfe.vint.xbox.com
 auth.saw.microsoft.com
+authservice-service.ne-01.ic3-brb-authservice.northeurope-msit.cosmic.office.net
 authservice-service.ne-01.ic3-brb-authservice.northeurope-prod.cosmic.office.net
+authservice-service.ne-01.ic3-brb-authservice.northeurope-test.cosmic-int.office.net
 authsvc.dev.teams.live.com
 authsvc-int.teams.microsoft.com
 authsvc.nonprod.teams.live.com
@@ -7409,10 +7415,10 @@ cortexonemsedu.blob.core.windows.net
 cosinefuzztest.microsoft.com
 cosmic.1drv.com
 cosmic-app-deployment-certificate.cosmic.office.net
-cosmic-eastus-ns-89cbfbe47bd9.trafficmanager.net
-cosmic-eastus-ns-a8edf07bb411.trafficmanager.net
+cosmic-eastus2-ns-00a935b62941.trafficmanager.net
 cosmicfeedback.microsoft.com
 cosmic-francecentral-ns-51b146d42ca4.trafficmanager.net
+cosmic-francecentral-ns-c14a83676549.trafficmanager.net
 cosmic.geneva.msit.api.personalization.ideas.microsoft.com
 cosmic.geneva.prod.api.personalization.ideas.microsoft.com
 cosmic.geneva.sdf.api.personalization.ideas.microsoft.com
@@ -7420,21 +7426,19 @@ cosmic-germanywestcentral-ns-6c9f81580733.trafficmanager.net
 cosmicicmreports.cosmic-dev.office.net
 cosmic-infra.office.net
 cosmiclog.msnbc.msn.com
-cosmic-northeurope-ns-848fe18f0765.trafficmanager.net
+cosmic-northeurope-ns-405d3c75fb2f.trafficmanager.net
 cosmic-northeurope-ns-a0ad1e4e6dd7.trafficmanager.net
-cosmic-northeurope-ns-b53ab001a44a.trafficmanager.net
-cosmic-northeurope-ns-d0028eed4e72.trafficmanager.net
-cosmic-northeurope-ns-e7275717b053.trafficmanager.net
 cosmic.office.net
 cosmicplatformtest-sdf.cosmic-ppe.office.net
+cosmic-polandcentral-ns-09ce0faf5a07.trafficmanager.net
 cosmic-prod.office.net
-cosmic-swedencentral-ns-15dcb0123f67.trafficmanager.net
-cosmic-swedencentral-ns-32d917a7a7bd.trafficmanager.net
-cosmic-swedencentral-ns-376d4df9f25f.trafficmanager.net
-cosmic-swedencentral-ns-4c298992a803.trafficmanager.net
-cosmic-swedencentral-ns-d8a133eaa1b9.trafficmanager.net
+cosmic-swedencentral-ns-51a8ccbc0a13.trafficmanager.net
+cosmic-swedencentral-ns-8f5104c12f6a.trafficmanager.net
 cosmic.tnm.teams.microsoft.com
-cosmic-westeurope-ns-212b28365a83.trafficmanager.net
+cosmic-westeurope-ns-018d0b8c6998.trafficmanager.net
+cosmic-westeurope-ns-46b45e31dddb.trafficmanager.net
+cosmic-westeurope-ns-6a411b0874aa.trafficmanager.net
+cosmic-westeurope-ns-88144bbe956e.trafficmanager.net
 cosmos.azure.com
 cosmos-compassv2int-1.corp.microsoft.com
 cosmos-compassv2int-2.corp.microsoft.com
@@ -11075,6 +11079,7 @@ epx-enterpriseproxy-1.d03-058.ic3-calling-enterpriseproxy.01-eastus-prod.cosmic.
 epx-enterpriseproxy-1.d03-059.ic3-calling-enterpriseproxy.01-eastus-prod.cosmic.office.net
 epx-enterpriseproxy-1.d03-060.ic3-calling-enterpriseproxy.01-eastus-prod.cosmic.office.net
 epx-enterpriseproxy-1.d03-070.ic3-calling-enterpriseproxy.01-eastus2-prod.cosmic.office.net
+epx-enterpriseproxy-1.d03-071.ic3-calling-enterpriseproxy.01-eastus2-prod.cosmic.office.net
 epx-enterpriseproxy-1.d03-081.ic3-calling-enterpriseproxy.01-westus-prod.cosmic.office.net
 epx-enterpriseproxy-1.d03-082.ic3-calling-enterpriseproxy.01-westus-prod.cosmic.office.net
 epx-enterpriseproxy-1.d03-089.ic3-calling-enterpriseproxy.01-centralus-prod.cosmic.office.net
@@ -12265,6 +12270,7 @@ failover-res-2-dod.cdn.office.net
 failover-res-2-gcc.cdn.office.net
 failover-res-2-gcch.cdn.office.net
 fairfaxdevops.api.speech.microsoft.com
+fairfaxportal-service.ic3-brb-fairfax-portal.northeurope-prod.cosmic.office.net
 fairfaxportal-service.ne-01.ic3-brb-fairfax-portal.northeurope-prod.cosmic.office.net
 fairfax.rp1.vsdth.visualstudio.com
 falconcomp-prod-aue-general1-a.glbdns2.microsoft.com
@@ -13098,6 +13104,7 @@ genuinebeta.partners.extranet.microsoft.com
 genuine.partners.extranet.microsoft.com
 geo.logincert.microsoftonline.com
 geo.prod.do.dsp.mp.microsoft.com
+geo.prod.do.dsp.trafficmanager.net
 geover.prod.do.dsp.mp.microsoft.com
 geover.prod.do.dsp.mp.microsoft.com.edgekey.net
 geo.webshell.suite.office.com.trafficmanager.net
@@ -13150,6 +13157,7 @@ gig-ai-g-prod-westeurope-4-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-5-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-6-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-7-app-v4-tag.westeurope.cloudapp.azure.com
+gig-ai-prod-northeurope-global.trafficmanager.net
 gig-ai-prod-westeurope-global.trafficmanager.net
 giseralt-my.sharepoint.com
 gisgp.corp.microsoft.com
@@ -13670,8 +13678,11 @@ ic3-audioconference-dialinpage-bootstrap-service.prod-polc.ic3-audioconference-d
 ic3-audioconference-dialinpage-bootstrap-service.prod-spac.ic3-audioconference-dialinpage.spaincentral-prod.cosmic.office.net
 ic3-audioconference-dialinpage-bootstrap-service.prod-weu.ic3-audioconference-dialinpage.francesouth-prod.cosmic.office.net
 ic3-audioconference-dialinpage-bootstrap-service.prod-wus.ic3-audioconference-dialinpage.westus-prod.cosmic.office.net
+ic3-brb-authservice.northeurope-msit.cosmic.office.net
 ic3-brb-authservice.northeurope-prod.cosmic.office.net
+ic3-brb-authservice.northeurope-test.cosmic-int.office.net
 ic3-brb-fairfax-portal.northeurope-prod.cosmic.office.net
+ic3-brb-portalapi.northeurope-msit.cosmic.office.net
 ic3-brb-portalapi.northeurope-test.cosmic-int.office.net
 ic3-edf-trouter-service-trouter.prod-euwe-11.ic3-edf-trouter.westeurope-prod.cosmic.office.net
 ic3-edf-trouter-service-trouter.prod-euwe-12.ic3-edf-trouter.westeurope-prod.cosmic.office.net
@@ -14151,6 +14162,7 @@ institutophi.sharepoint.com
 instrumentstore-paymentfileproxyclientauth-int.cp.microsoft.com
 int.aad.clientauth.edu.microsoft.com
 int.agent.services.microsoft.com
+int.agents.planner.svc.cloud.dev.microsoft
 intakeapi-prod.trafficshaping.microsoft.com
 int.authsvc.teams.internal.office.com
 int.ccts.skype.com
@@ -15277,6 +15289,8 @@ m365-1.cdn.office.net
 m365abac.microsoft.com
 m365adminportal.afdcafe.tm.svc.cloud.microsoft
 m365adminportal.anc.tm.svc.cloud.microsoft
+m365.as.eu.cosmic.alchemy.microsoft.com
+m365.as.ww.cosmic.alchemy.microsoft.com
 m365cdn.nel.measure.office.net
 m365.cloud.microsoft
 m365competeideasconsumption.cosmos.microsoft.com
@@ -20225,6 +20239,7 @@ office-excel-xlnemo-lb.apcjapanea217162.office-excel-xlnemo.japaneast-msit.cosmi
 office-excel-xlnemo-lb.apckoreace378070.office-excel-xlnemo.koreacentral-msit.cosmic.office.net
 office-excel-xlnemo-lb.cancanadac973197.office-excel-xlnemo.canadacentral-msit.cosmic.office.net
 office-excel-xlnemo-lb.eurnortheu019236.office-excel-xlnemo.northeurope-msit.cosmic.office.net
+office-excel-xlnemo-lb.eurspaince426777.office-excel-xlnemo.spaincentral-msit.cosmic.office.net
 office-excel-xlnemo-lb.eurwesteur891613.office-excel-xlnemo.westeurope-msit.cosmic.office.net
 office-excel-xlnemo-lb.namcentral347747.office-excel-xlnemo.centralus-test.cosmic-int.office.net
 office-excel-xlnemo-lb.namcentral737161.office-excel-xlnemo.centralus-msit.cosmic.office.net
@@ -20232,6 +20247,7 @@ office-excel-xlnemo-lb.nameastus2959123.office-excel-xlnemo.eastus2-msit.cosmic.
 office-excel-xlnemo-lb.namwestus6401659.office-excel-xlnemo.westus-msit.cosmic.office.net
 office-excel-xlnemo-lb.sweswedens214261.office-excel-xlnemo.swedensouth-msit.cosmic.office.net
 office-excel-xlnemo.northeurope-msit.cosmic.office.net
+office-excel-xlnemo.spaincentral-msit.cosmic.office.net
 office-excel-xlnemo.swedensouth-msit.cosmic.office.net
 office-excel-xlnemo.westeurope-msit.cosmic.office.net
 office-excel-xlnemo.westus-msit.cosmic.office.net
@@ -21011,6 +21027,7 @@ partition-cname-ic3-messaging-mfe-2.d02-097.ic3-messaging-mfe.01-westeurope-prod
 partition-cname-ic3-messaging-mfe-2.d02-106.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-109.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-112.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
+partition-cname-ic3-messaging-mfe-2.d02-201.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-202.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-203.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-2.d02-206.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
@@ -21099,6 +21116,7 @@ partition-cname.prod-neu-03.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
 partition-cname.prod-neu-04.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
 partition-cname.prod-neu-05.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
 partition-cname.prod-neu-06.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
+partition-cname.prod-neu-07.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
 partition-cname.prod-neu-08.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
 partition-cname.prod-neu-09.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
 partition-cname.prod-neu-10.ic3-messaging-mfe.northeurope-prod.cosmic.office.net
@@ -21824,6 +21842,8 @@ porsurfacemarketing.corp.microsoft.com
 porsurfacemarketingtest.corp.microsoft.com
 portal2pie.preprod.esrp.microsoft.com
 portal.anmaji.1676199891.myworkspace.microsoft.com
+portalapi-service.ne-01.ic3-brb-portalapi.northeurope-msit.cosmic.office.net
+portalapi-service.ne-01.ic3-brb-portalapi.northeurope-test.cosmic-int.office.net
 portal.atp.azure.com
 portal.australiae.manage.microsoft.com
 portal.azure.com
@@ -22243,6 +22263,7 @@ presence-presence-3.d03-031.ic3-unified-presence.01-swedencentral-prod.cosmic.of
 presence-presence-3.d03-035.ic3-unified-presence.01-swedencentral-prod.cosmic.office.net
 presence-presence-3.d03-036.ic3-unified-presence.01-swedencentral-prod.cosmic.office.net
 presence-presence-3.d03-052.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
+presence-presence-3.d03-063.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-3.d03-065.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-3.d03-066.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-3.d03-067.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
@@ -25553,6 +25574,10 @@ substrate-abac-m365abac.test-000.substrate-abac-m365abac.northeurope-test.cosmic
 substrate-abac-m365abac.test-000.substrate-abac-m365abac.westus-test.cosmic-int.office.net
 substrate-abac-m365abac.test-001.substrate-abac-m365abac.northeurope-test.cosmic-int.office.net
 substrate-abac-m365abac.test-001.substrate-abac-m365abac.westus-test.cosmic-int.office.net
+substrate-alchemy-api-m365-eu.msit-neu.substrate-alchemy-api-m365-eu.northeurope-msit.cosmic.office.net
+substrate-alchemy-api-m365-ww.msit-cac.substrate-alchemy-api-m365-ww.canadacentral-msit.cosmic.office.net
+substrate-alchemy-api-support-eu.msit-weu.substrate-alchemy-api-support-eu.westeurope-msit.cosmic.office.net
+substrate-alchemy-api-support-ww.msit-wus.substrate-alchemy-api-support-ww.westus-msit.cosmic.office.net
 substrateaskmode.office.net
 substratecontentenrichmentservice.outlook.com
 substrate-copilot-dashboard.centralus-test.cosmic-int.office.net
@@ -27946,6 +27971,7 @@ waws-prod-am2-159.westeurope.cloudapp.azure.com
 waws-prod-am2-6e5d4031.ftp.p.azurewebsites.windows.net
 waws-prod-am2-737-0429.westeurope.cloudapp.azure.com
 waws-prod-am2-737.sip.azurewebsites.windows.net
+waws-prod-am2-93acf30f.sip.p.azurewebsites.windows.net
 waws-prod-am2-c0c4b126.ftp.p.azurewebsites.windows.net
 waws-prod-am2-c31397c9.ftp.p.azurewebsites.windows.net
 waws-prod-am2-c36b9074.state.p.azurewebsites.windows.net
@@ -28336,6 +28362,7 @@ windowslivewriter.spaces.live.com
 windowsmedia.msn.com
 windows.microsoft.com
 windows.msn.com
+windows.msn.com-ion.edgesuite.net
 windows.net
 windowsonecare.spaces.live.com
 windowsphoneexperiences.fanfest.xbox.com
@@ -28352,7 +28379,6 @@ windowsupdate.microsoft.com
 winfb-es.microsoft.com
 winfb.geneva.keyvault.ppe.microsoft.com
 winfx.msdn.microsoft.com
-win-global-asimov-leafs-events-data.trafficmanager.net
 winkomun-my.sharepoint.com
 winliveid.spaces.live.com
 winperemoteexecutionservice.office.net
@@ -28466,7 +28492,7 @@ wsx.b.dl.delivery.mp.microsoft.com
 wtafiles.blob.core.windows.net
 wtwonline.sharepoint.com
 wu1.philly.selfhost.corp.microsoft.com
-wu-b-net.trafficmanager.net
+wu-f-net.trafficmanager.net
 wuk.consumer.suite.office.com
 wuk.learningapp.microsoft.com
 wuk.offlineconsumer.suite.office.com
@@ -28678,6 +28704,7 @@ www.office-excel-xlnemo.eastus2-msit.cosmic.office.net
 www.office-excel-xlnemo.japaneast-msit.cosmic.office.net
 www.office-excel-xlnemo.koreacentral-msit.cosmic.office.net
 www.office-excel-xlnemo.northeurope-msit.cosmic.office.net
+www.office-excel-xlnemo.spaincentral-msit.cosmic.office.net
 www.office-excel-xlnemo.swedensouth-msit.cosmic.office.net
 www.office-excel-xlnemo.westeurope-msit.cosmic.office.net
 www.office-excel-xlnemo.westus-msit.cosmic.office.net
