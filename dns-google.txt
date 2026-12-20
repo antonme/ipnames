@@ -198,6 +198,7 @@ agentidentitycredentials.us-east4.rep.googleapis.com
 agentidentitycredentials.us-east4.rep.mtls.googleapis.com
 agentidentitycredentials.us-east7.rep.googleapis.com
 agentidentity.us-central1.p.rep.googleapis.com
+agentidentity.us-central1.rep.mtls.googleapis.com
 agentidentity.us-east4.rep.googleapis.com
 agentidentity.us-east4.rep.mtls.googleapis.com
 agentidentity.us-east7.rep.googleapis.com
@@ -520,7 +521,6 @@ angelweb.googleapis.com
 anglified.withgoogle.com
 anguslab.corp.google.com
 an.r.prom-qa.sandbox.google.com
-antigravity.google
 antigravity.google.com
 ap1.googleusercontent.com
 ap2.googleusercontent.com
@@ -612,6 +612,7 @@ apphub.australia-southeast1.rep.mtls.googleapis.com
 apphub.australia-southeast2.p.rep.googleapis.com
 apphub.australia-southeast2.rep.googleapis.com
 apphub.australia-southeast2.rep.mtls.googleapis.com
+apphubendpoint.eu.p.rep.googleapis.com
 apphubendpoint.eu.rep.googleapis.com
 apphubendpoint.us.p.rep.googleapis.com
 apphubendpoint.us.rep.googleapis.com
@@ -3168,6 +3169,7 @@ cloudkms.europe-west8.p.rep.googleapis.com
 cloudkms.europe-west8.rep.mtls.googleapis.com
 cloudkms.europe-west9.p.rep.googleapis.com
 cloudkms.europe-west9.rep.mtls.googleapis.com
+cloudkms.in.p.rep.googleapis.com
 cloudkms.in.rep.googleapis.com
 cloudkmskacls-pa.us-central1.p.rep.googleapis.com
 cloudkmskacls-pa.us-central1.rep.googleapis.com
@@ -3233,6 +3235,7 @@ cloudscheduler.us-east7.p.rep.googleapis.com
 cloudscheduler.us-east7.rep.googleapis.com
 cloudscheduler.us-east7.rep.mtls.googleapis.com
 cloudscheduler.us-south1.p.rep.googleapis.com
+cloudscheduler.us-west1.p.rep.googleapis.com
 cloudscheduler.us-west1.rep.googleapis.com
 cloudscheduler.us-west1.rep.mtls.googleapis.com
 cloudscheduler.us-west2.rep.googleapis.com
@@ -6079,6 +6082,7 @@ content-chronicle.me-west1.rep.mtls.googleapis.com
 content-chronicle.northamerica-northeast2.p.rep.googleapis.com
 content-chronicle.northamerica-northeast2.rep.googleapis.com
 content-chronicle.northamerica-northeast2.rep.mtls.googleapis.com
+content-chronicle-preprod.us.p.rep.googleapis.com
 content-chronicle-preprod.us.rep.googleapis.com
 content-chronicleservicemanager.africa-south1.p.rep.googleapis.com
 content-chronicleservicemanager.africa-south1.rep.googleapis.com
@@ -6127,6 +6131,7 @@ content-chronicleservicemanager.me-west1.rep.googleapis.com
 content-chronicleservicemanager.me-west1.rep.mtls.googleapis.com
 content-chronicleservicemanager.northamerica-northeast2.p.rep.googleapis.com
 content-chronicleservicemanager.northamerica-northeast2.rep.googleapis.com
+content-chronicleservicemanager-preprod.us.p.rep.googleapis.com
 content-chronicleservicemanager-preprod.us.rep.googleapis.com
 content-chronicleservicemanager.southamerica-east1.p.rep.googleapis.com
 content-chronicleservicemanager.southamerica-east1.rep.googleapis.com
@@ -6465,6 +6470,7 @@ content-cloudkms.us-south1.rep.mtls.googleapis.com
 content-cloudkms.us-west1.rep.mtls.googleapis.com
 content-cloudkms.us-west2.rep.mtls.googleapis.com
 content-cloudkms.us-west4.rep.mtls.googleapis.com
+content-cloudscheduler.us-central1.p.rep.googleapis.com
 content-cloudscheduler.us-central1.rep.googleapis.com
 content-cloudscheduler.us-central1.rep.mtls.googleapis.com
 content-cloudscheduler.us-central2.rep.googleapis.com
@@ -12880,6 +12886,7 @@ content-sts.asia-east1.rep.mtls.googleapis.com
 content-sts.asia-east2.p.rep.googleapis.com
 content-sts.asia-east2.rep.googleapis.com
 content-sts.asia-east2.rep.mtls.googleapis.com
+content-sts.asia-northeast1.p.rep.googleapis.com
 content-sts.asia-northeast1.rep.googleapis.com
 content-sts.asia-northeast1.rep.mtls.googleapis.com
 content-sts.asia-northeast2.p.rep.googleapis.com
@@ -13579,6 +13586,7 @@ content-workloadmanager.europe-west8.rep.mtls.googleapis.com
 content-workloadmanager.europe-west9.rep.googleapis.com
 content-workloadmanager.gb.rep.googleapis.com
 content-workloadmanager.in.p.rep.googleapis.com
+content-workloadmanager.in.rep.googleapis.com
 content-workloadmanager.jp.rep.googleapis.com
 content-workloadmanager.me-central1.rep.mtls.googleapis.com
 content-workloadmanager.me-central2.p.rep.googleapis.com
@@ -16106,7 +16114,6 @@ f9a940235e216d606af83e3a1399b1ce.safeframe.googlesyndication.com
 f9c5f8709515fa279ad1c5aa20aa9432.safeframe.googlesyndication.com
 fa3866a92e2d3cfb7b9b674f47e4ce4b.safeframe.googlesyndication.com
 fadfa4e67c8d2e6af9d6c866a68b2827.safeframe.googlesyndication.com
-families.google
 families.google.com
 fas3.withgoogle.com
 fb045dacdbb25c4252a186743a50cedc.safeframe.googlesyndication.com
@@ -16688,7 +16695,6 @@ gdxz.googleapis.com
 geladinhosgourmet.marketingonlinegoogle.com.br
 geller-pa.googleapis.com
 gemini.cloud.google.com
-gemini.google
 gemini.google.com
 gemini.gstatic.com
 geminiweb-pa.clients6.google.com
@@ -18406,7 +18412,6 @@ minicluster-test.staging.google.com
 misc-anycast.l.google.com
 misc.google.com
 misc-sni.google.com
-mixpanel.com
 mizbanfa.net--google.com
 mk4ju2risvq2snu178vtnhafjqfhsjoa.opengoogle.com
 mk6z.googleapis.com
@@ -19346,6 +19351,7 @@ postoperative.withgoogle.com
 pouhyw-dnsotls-ds.metric.gstatic.com
 poujing.googleapis.com
 praise.withgoogle.com
+prd-roonlabs-1.prd.roonlabs.net
 pre-enforcement.googleapis.com
 prefmgr-dev.doubleclick.net
 prefmgr-staging.doubleclick.net
@@ -19916,6 +19922,7 @@ rewindai.storage.googleapis.com
 rewsgemini.corp.google.com
 rleb.withgoogle.com
 robinfrontend-pa.googleapis.com
+roonlabs.net
 rqfa.googleapis.com
 rqhmay-dnsotls-ds.metric.gstatic.com
 rr1---sn-ab5l6nr6.c.drive.google.com
@@ -20146,6 +20153,7 @@ secretmanager.australia-southeast2.p.rep.googleapis.com
 secretmanager.australia-southeast2.rep.googleapis.com
 secretmanager.australia-southeast2.rep.mtls.googleapis.com
 secretmanager.ca.rep.googleapis.com
+secretmanager.ch.p.rep.googleapis.com
 secretmanager.ch.rep.googleapis.com
 secretmanager.eu.rep.googleapis.com
 secretmanager.europe-central2.p.rep.googleapis.com
@@ -20476,7 +20484,6 @@ sezong.googleapis.com
 sh2xet-dnsotls-ds.metric.gstatic.com
 sh8l2jkef22jt65qk44blngckehh70km.opengoogle.com
 sha3gf2hhpjivd9t160nt07u1f8ml4g5.opengoogle.com
-share.google
 sheets.google.com
 sheyang.googleapis.com
 shihan.googleapis.com
@@ -22391,6 +22398,7 @@ workloadmanager.au.p.rep.googleapis.com
 workloadmanager.au.rep.googleapis.com
 workloadmanager.australia-southeast1.p.rep.googleapis.com
 workloadmanager.australia-southeast2.rep.mtls.googleapis.com
+workloadmanager.ca.rep.googleapis.com
 workloadmanager.ch.rep.googleapis.com
 workloadmanager.eu.p.rep.googleapis.com
 workloadmanager.eu.rep.googleapis.com
@@ -22419,6 +22427,7 @@ workloadmanager.gb.p.rep.googleapis.com
 workloadmanager.gb.rep.googleapis.com
 workloadmanager.in.rep.googleapis.com
 workloadmanager.jp.p.rep.googleapis.com
+workloadmanager.jp.rep.googleapis.com
 workloadmanager.me-central1.p.rep.googleapis.com
 workloadmanager.me-central1.rep.googleapis.com
 workloadmanager.me-central2.rep.googleapis.com
