@@ -5896,7 +5896,9 @@ ets-flow.services.adobe.com
 ets-flow-stg1.services.adobe.com
 ets.identity.adobe.com
 ets.identity-stage.adobe.com
+ets-internal-or2.identity.adobe.com
 ets-internal-or2.identity-stage.adobe.com
+ets-internal-va6.identity.adobe.com
 ets-internal-va6.identity-stage.adobe.com
 ets-or2-hardfail.identity.adobe.com
 ets-or2.identity.adobe.com
@@ -13855,6 +13857,7 @@ renew-aa-prod-aus.an.adobe.com
 renew-aa-prod-nld.an.adobe.com
 renew-aa-stage-acc.an.adobe.com
 renew-aa-stage.an.adobe.com
+renewals-intelligence.corp.adobe.com
 renewals-intelligence-dev.corp.adobe.com
 renewals-intelligence-qa.corp.adobe.com
 renewals-intelligence-stage.corp.adobe.com
@@ -17218,6 +17221,7 @@ thegoodyeartirerubbercompany-mid-stage1-1.campaign.adobe.com
 themathworksinc.tt.omtrdc.net
 theogodmann.myportfolio.com
 theplato.corp.adobe.com
+theplato-dev.corp.adobe.com
 theravada.na4.documents.adobe.com
 t.hersheys.com.cname.campaign.adobe.com
 theteachingcompany.d1.sc.omtrdc.net
@@ -17476,6 +17480,8 @@ tpalexeeva.myportfolio.com
 t.pet.boehringer-ingelheim.us.cname.campaign.adobe.com
 t.ps.onstar.com.cname.campaign.adobe.com
 tpt-accounts-dev.corp.adobe.com
+tpt-accounts-qa.corp.adobe.com
+tpt-accounts-stage.corp.adobe.com
 t-qa.mail.adobe.com
 tracer.corp.adobe.com
 traces.signals-gw.adobe.com
