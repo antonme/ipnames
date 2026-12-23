@@ -149131,3 +149131,422 @@ Tue Dec 22 09:17:54 AM MSK 2026                dns-xai.txt  >ipv6-resolve-xai.tx
 Tue Dec 22 09:17:58 AM MSK 2026                dns-youtube.txt  >ipv6-resolve-youtube.txt
 [master 2ac4db37] auto-update ipv6
  17 files changed, 67949 insertions(+), 59575 deletions(-)
+[master 9517c100] auto-update merged
+ 24 files changed, 67681 insertions(+), 59409 deletions(-)
+
+
+
+--------------------------------------------------------------------------------
+Wed Dec 23 06:00:01 AM MSK 2026
+
+==> Beginning ipnames update.
+
+--------------------------------------------------------------------------------
+==Saving current cache @dns
+==Saving current cache @home.setia
+==Preparing logs data
+k
+s
+
+==Preparing surfshark names
+==Antifilter.Download names
+
+==Certificate Transparency names (crt.sh)
+  google.com: ok
+  googleapis.com: fetch failed, retry 1/4 in 10s
+  googleapis.com: ok
+  gstatic.com: fetch failed, retry 1/4 in 10s
+  gstatic.com: fetch failed, retry 2/4 in 20s
+  gstatic.com: fetch failed, retry 3/4 in 30s
+  gstatic.com: ok
+
+
+
+--------------------------------------------------------------------------------
+Wed Dec 23 06:27:02 AM MSK 2026
+
+==> Beginning ipnames update.
+
+--------------------------------------------------------------------------------
+==Saving current cache @dns
+  googleusercontent.com: ok
+==Saving current cache @home.setia
+==Preparing logs data
+k
+  googlesyndication.com: ok
+  withgoogle.com: fetch failed, retry 1/4 in 10s
+  withgoogle.com: ok
+  doubleclick.net: ok
+  googletagmanager.com: ok
+  google-analytics.com: ok
+  googleadservices.com: ok
+  recaptcha.net: fetch failed, retry 1/4 in 10s
+  recaptcha.net: fetch failed, retry 2/4 in 20s
+  recaptcha.net: fetch failed, retry 3/4 in 30s
+  recaptcha.net: ok
+  googlevideo.com: ok
+  gvt1.com: fetch failed, retry 1/4 in 10s
+  gvt1.com: ok
+  youtube.com: ok
+  ytimg.com: ok
+  youtube-nocookie.com: ok
+  ggpht.com: fetch failed, retry 1/4 in 10s
+  ggpht.com: ok
+  facebook.com: fetch failed, retry 1/4 in 10s
+  facebook.com: fetch failed, retry 2/4 in 20s
+  facebook.com: ok
+  facebook.net: ok
+  instagram.com: ok
+  cdninstagram.com: ok
+  fbcdn.net: ok
+  fbsbx.com: fetch failed, retry 1/4 in 10s
+  fbsbx.com: ok
+  whatsapp.net: fetch failed, retry 1/4 in 10s
+  whatsapp.net: fetch failed, retry 2/4 in 20s
+  whatsapp.net: fetch failed, retry 3/4 in 30s
+  whatsapp.net: fetch failed, retry 4/4 in 40s
+  whatsapp.net: fetch failed
+  whatsapp.com: ok
+  messenger.com: fetch failed, retry 1/4 in 10s
+  messenger.com: fetch failed, retry 2/4 in 20s
+  messenger.com: ok
+  fb.com: fetch failed, retry 1/4 in 10s
+  fb.com: ok
+  threads.net: ok
+  threads.com: fetch failed, retry 1/4 in 10s
+  threads.com: fetch failed, retry 2/4 in 20s
+  threads.com: fetch failed, retry 3/4 in 30s
+  threads.com: fetch failed, retry 4/4 in 40s
+  threads.com: fetch failed
+  meta.com: fetch failed, retry 1/4 in 10s
+  meta.com: fetch failed, retry 2/4 in 20s
+  meta.com: ok
+  tiktok.com: ok
+  tiktokv.com: fetch failed, retry 1/4 in 10s
+  tiktokv.com: fetch failed, retry 2/4 in 20s
+  tiktokv.com: fetch failed, retry 3/4 in 30s
+  tiktokv.com: fetch failed, retry 4/4 in 40s
+  tiktokv.com: fetch failed
+  tiktokv.us: fetch failed, retry 1/4 in 10s
+  tiktokv.us: fetch failed, retry 2/4 in 20s
+  tiktokv.us: fetch failed, retry 3/4 in 30s
+  tiktokv.us: ok
+  tiktokcdn.com: ok
+  tiktokcdn-us.com: ok
+  bytedance.com: ok
+  ibyteimg.com: fetch failed, retry 1/4 in 10s
+  ibyteimg.com: fetch failed, retry 2/4 in 20s
+  ibyteimg.com: ok
+  byteoversea.com: ok
+  openai.com: ok
+  chatgpt.com: ok
+  oaiusercontent.com: fetch failed, retry 1/4 in 10s
+  oaiusercontent.com: fetch failed, retry 2/4 in 20s
+  oaiusercontent.com: fetch failed, retry 3/4 in 30s
+  oaiusercontent.com: fetch failed, retry 4/4 in 40s
+s
+
+==Preparing surfshark names
+==Antifilter.Download names
+
+==Certificate Transparency names (crt.sh)
+  google.com: fetch failed, retry 1/4 in 10s
+  google.com: fetch failed, retry 2/4 in 20s
+  oaiusercontent.com: ok
+  oaistatic.com: fetch failed, retry 1/4 in 10s
+  google.com: fetch failed, retry 3/4 in 30s
+  oaistatic.com: ok
+  oaistatsig.com: ok
+  google.com: ok
+  googleapis.com: fetch failed, retry 1/4 in 10s
+  sora.com: ok
+  chat.com: fetch failed, retry 1/4 in 10s
+  googleapis.com: fetch failed, retry 2/4 in 20s
+  chat.com: fetch failed, retry 2/4 in 20s
+  chat.com: fetch failed, retry 3/4 in 30s
+  googleapis.com: fetch failed, retry 3/4 in 30s
+  chat.com: ok
+  googleapis.com: ok
+  gstatic.com: fetch failed, retry 1/4 in 10s
+  gstatic.com: fetch failed, retry 2/4 in 20s
+  bing.com: ok
+  microsoft.com: fetch failed, retry 1/4 in 10s
+  gstatic.com: ok
+  googleusercontent.com: ok
+  googlesyndication.com: ok
+  withgoogle.com: fetch failed, retry 1/4 in 10s
+  withgoogle.com: fetch failed, retry 2/4 in 20s
+  microsoft.com: fetch failed, retry 2/4 in 20s
+  withgoogle.com: ok
+  doubleclick.net: fetch failed, retry 1/4 in 10s
+  doubleclick.net: fetch failed, retry 2/4 in 20s
+  microsoft.com: fetch failed, retry 3/4 in 30s
+  doubleclick.net: fetch failed, retry 3/4 in 30s
+  microsoft.com: fetch failed, retry 4/4 in 40s
+  doubleclick.net: ok
+  googletagmanager.com: fetch failed, retry 1/4 in 10s
+  microsoft.com: fetch failed
+  microsoftonline.com: fetch failed, retry 1/4 in 10s
+  googletagmanager.com: fetch failed, retry 2/4 in 20s
+  microsoftonline.com: fetch failed, retry 2/4 in 20s
+  googletagmanager.com: fetch failed, retry 3/4 in 30s
+  microsoftonline.com: fetch failed, retry 3/4 in 30s
+  googletagmanager.com: fetch failed, retry 4/4 in 40s
+  microsoftonline.com: ok
+  googletagmanager.com: fetch failed
+  google-analytics.com: fetch failed, retry 1/4 in 10s
+  live.com: ok
+  google-analytics.com: ok
+  outlook.com: ok
+  googleadservices.com: ok
+  office.com: fetch failed, retry 1/4 in 10s
+  office.com: fetch failed, retry 2/4 in 20s
+  office.com: fetch failed, retry 3/4 in 30s
+  recaptcha.net: ok
+  googlevideo.com: fetch failed, retry 1/4 in 10s
+  googlevideo.com: fetch failed, retry 2/4 in 20s
+  googlevideo.com: fetch failed, retry 3/4 in 30s
+  googlevideo.com: fetch failed, retry 4/4 in 40s
+  office.com: fetch failed, retry 4/4 in 40s
+  googlevideo.com: fetch failed
+  gvt1.com: ok
+  youtube.com: fetch failed, retry 1/4 in 10s
+  youtube.com: fetch failed, retry 2/4 in 20s
+  youtube.com: fetch failed, retry 3/4 in 30s
+  office.com: ok
+  office.net: fetch failed, retry 1/4 in 10s
+  office.net: fetch failed, retry 2/4 in 20s
+  youtube.com: ok
+  ytimg.com: fetch failed, retry 1/4 in 10s
+  office.net: fetch failed, retry 3/4 in 30s
+  office.net: fetch failed, retry 4/4 in 40s
+  ytimg.com: ok
+  office.net: fetch failed
+  youtube-nocookie.com: fetch failed, retry 1/4 in 10s
+  windows.com: fetch failed, retry 1/4 in 10s
+  windows.com: fetch failed, retry 2/4 in 20s
+  windows.com: fetch failed, retry 3/4 in 30s
+  windows.com: fetch failed, retry 4/4 in 40s
+  youtube-nocookie.com: ok
+  ggpht.com: fetch failed, retry 1/4 in 10s
+  ggpht.com: fetch failed, retry 2/4 in 20s
+  ggpht.com: fetch failed, retry 3/4 in 30s
+  windows.com: fetch failed
+  msn.com: fetch failed, retry 1/4 in 10s
+  ggpht.com: fetch failed, retry 4/4 in 40s
+  msn.com: ok
+  skype.com: fetch failed, retry 1/4 in 10s
+  ggpht.com: fetch failed
+  skype.com: fetch failed, retry 2/4 in 20s
+  facebook.com: fetch failed, retry 1/4 in 10s
+  facebook.com: ok
+  skype.com: ok
+  xbox.com: ok
+  sharepoint.com: fetch failed, retry 1/4 in 10s
+  facebook.net: fetch failed, retry 1/4 in 10s
+  facebook.net: fetch failed, retry 2/4 in 20s
+  sharepoint.com: ok
+  azure.com: fetch failed, retry 1/4 in 10s
+  azure.com: fetch failed, retry 2/4 in 20s
+  facebook.net: fetch failed, retry 3/4 in 30s
+  azure.com: fetch failed, retry 3/4 in 30s
+  azure.com: fetch failed, retry 4/4 in 40s
+  facebook.net: ok
+  instagram.com: ok
+  cdninstagram.com: fetch failed, retry 1/4 in 10s
+  cdninstagram.com: ok
+  fbcdn.net: ok
+  fbsbx.com: fetch failed, retry 1/4 in 10s
+  azure.com: fetch failed
+  fbsbx.com: fetch failed, retry 2/4 in 20s
+  fbsbx.com: fetch failed, retry 3/4 in 30s
+  visualstudio.com: fetch failed, retry 1/4 in 10s
+  fbsbx.com: fetch failed, retry 4/4 in 40s
+  fbsbx.com: fetch failed
+  whatsapp.net: fetch failed, retry 1/4 in 10s
+  whatsapp.net: fetch failed, retry 2/4 in 20s
+  visualstudio.com: ok
+  twitter.com: fetch failed, retry 1/4 in 10s
+  twitter.com: fetch failed, retry 2/4 in 20s
+  whatsapp.net: fetch failed, retry 3/4 in 30s
+  twitter.com: fetch failed, retry 3/4 in 30s
+  twitter.com: ok
+  x.com: ok
+  twimg.com: ok
+  whatsapp.net: ok
+  whatsapp.com: fetch failed, retry 1/4 in 10s
+  pscp.tv: ok
+  ozon.ru: fetch failed, retry 1/4 in 10s
+  whatsapp.com: fetch failed, retry 2/4 in 20s
+  ozon.ru: ok
+  ozonusercontent.com: fetch failed, retry 1/4 in 10s
+  whatsapp.com: ok
+  ozonusercontent.com: fetch failed, retry 2/4 in 20s
+  messenger.com: ok
+  fb.com: fetch failed, retry 1/4 in 10s
+  ozonusercontent.com: fetch failed, retry 3/4 in 30s
+  fb.com: fetch failed, retry 2/4 in 20s
+  ozonusercontent.com: fetch failed, retry 4/4 in 40s
+  fb.com: ok
+  threads.net: ok
+  ozonusercontent.com: fetch failed
+  github.com: fetch failed, retry 1/4 in 10s
+  threads.com: ok
+  github.com: ok
+  githubusercontent.com: fetch failed, retry 1/4 in 10s
+  githubusercontent.com: fetch failed, retry 2/4 in 20s
+  meta.com: ok
+  tiktok.com: fetch failed, retry 1/4 in 10s
+  githubusercontent.com: fetch failed, retry 3/4 in 30s
+  tiktok.com: fetch failed, retry 2/4 in 20s
+  tiktok.com: fetch failed, retry 3/4 in 30s
+  githubusercontent.com: fetch failed, retry 4/4 in 40s
+  githubusercontent.com: fetch failed
+  githubassets.com: ok
+  tiktok.com: ok
+  githubcopilot.com: ok
+  github.io: ok
+  ghcr.io: fetch failed, retry 1/4 in 10s
+  tiktokv.com: ok
+  ghcr.io: fetch failed, retry 2/4 in 20s
+  tiktokv.us: fetch failed, retry 1/4 in 10s
+  tiktokv.us: fetch failed, retry 2/4 in 20s
+  ghcr.io: fetch failed, retry 3/4 in 30s
+  tiktokv.us: fetch failed, retry 3/4 in 30s
+  ghcr.io: ok
+  tiktokv.us: ok
+  tiktokcdn.com: fetch failed, retry 1/4 in 10s
+  tiktokcdn.com: fetch failed, retry 2/4 in 20s
+  apple.com: ok
+  icloud.com: fetch failed, retry 1/4 in 10s
+  tiktokcdn.com: fetch failed, retry 3/4 in 30s
+  icloud.com: fetch failed, retry 2/4 in 20s
+  tiktokcdn.com: ok
+  icloud.com: ok
+  icloud-content.com: ok
+  tiktokcdn-us.com: ok
+  mzstatic.com: fetch failed, retry 1/4 in 10s
+  bytedance.com: fetch failed, retry 1/4 in 10s
+  mzstatic.com: fetch failed, retry 2/4 in 20s
+  bytedance.com: fetch failed, retry 2/4 in 20s
+  mzstatic.com: ok
+  bytedance.com: ok
+  cdn-apple.com: fetch failed, retry 1/4 in 10s
+  ibyteimg.com: ok
+  byteoversea.com: fetch failed, retry 1/4 in 10s
+  cdn-apple.com: ok
+  aaplimg.com: fetch failed, retry 1/4 in 10s
+  byteoversea.com: fetch failed, retry 2/4 in 20s
+  aaplimg.com: fetch failed, retry 2/4 in 20s
+  aaplimg.com: fetch failed, retry 3/4 in 30s
+  byteoversea.com: ok
+  openai.com: fetch failed, retry 1/4 in 10s
+  openai.com: fetch failed, retry 2/4 in 20s
+  aaplimg.com: fetch failed, retry 4/4 in 40s
+  openai.com: ok
+  chatgpt.com: fetch failed, retry 1/4 in 10s
+  aaplimg.com: fetch failed
+  apple-dns.net: fetch failed, retry 1/4 in 10s
+  chatgpt.com: ok
+  apple-dns.net: fetch failed, retry 2/4 in 20s
+  oaiusercontent.com: fetch failed, retry 1/4 in 10s
+  oaiusercontent.com: ok
+  oaistatic.com: ok
+  oaistatsig.com: ok
+  apple-dns.net: ok
+  sora.com: ok
+  apple.news: ok
+  chat.com: fetch failed, retry 1/4 in 10s
+  chat.com: fetch failed, retry 2/4 in 20s
+  adobe.com: ok
+  adobe.io: fetch failed, retry 1/4 in 10s
+  chat.com: ok
+  adobe.io: ok
+  adobelogin.com: fetch failed, retry 1/4 in 10s
+  adobelogin.com: fetch failed, retry 2/4 in 20s
+  bing.com: ok
+  adobelogin.com: ok
+  adobedc.net: ok
+  behance.net: ok
+  photoshop.com: fetch failed, retry 1/4 in 10s
+  photoshop.com: ok
+  typekit.net: ok
+  frame.io: ok
+  microsoft.com: fetch failed, retry 1/4 in 10s
+  microsoft.com: fetch failed, retry 2/4 in 20s
+  demdex.net: ok
+  microsoft.com: fetch failed, retry 3/4 in 30s
+  omtrdc.net: ok
+  pornhub.com: fetch failed, retry 1/4 in 10s
+  pornhub.com: fetch failed, retry 2/4 in 20s
+  pornhub.com: ok
+  phncdn.com: fetch failed, retry 1/4 in 10s
+  microsoft.com: fetch failed, retry 4/4 in 40s
+  phncdn.com: ok
+  backblaze.com: fetch failed, retry 1/4 in 10s
+  backblaze.com: fetch failed, retry 2/4 in 20s
+  microsoft.com: fetch failed
+  microsoftonline.com: ok
+  backblaze.com: ok
+  live.com: fetch failed, retry 1/4 in 10s
+  backblazeb2.com: fetch failed, retry 1/4 in 10s
+  backblazeb2.com: ok
+  huggingface.co: fetch failed, retry 1/4 in 10s
+  huggingface.co: fetch failed, retry 2/4 in 20s
+  live.com: ok
+  outlook.com: fetch failed, retry 1/4 in 10s
+  outlook.com: fetch failed, retry 2/4 in 20s
+  huggingface.co: ok
+  hf.co: fetch failed, retry 1/4 in 10s
+  hf.co: fetch failed, retry 2/4 in 20s
+  outlook.com: ok
+  office.com: fetch failed, retry 1/4 in 10s
+  hf.co: ok
+  hf.space: ok
+  anthropic.com: fetch failed, retry 1/4 in 10s
+  anthropic.com: fetch failed, retry 2/4 in 20s
+  office.com: fetch failed, retry 2/4 in 20s
+  anthropic.com: fetch failed, retry 3/4 in 30s
+  office.com: fetch failed, retry 3/4 in 30s
+  anthropic.com: fetch failed, retry 4/4 in 40s
+  office.com: fetch failed, retry 4/4 in 40s
+  anthropic.com: ok
+  claude.ai: ok
+  claude.com: ok
+  claudeusercontent.com: fetch failed, retry 1/4 in 10s
+  claudeusercontent.com: ok
+  office.com: ok
+  clau.de: ok
+  x.ai: fetch failed, retry 1/4 in 10s
+  x.ai: fetch failed, retry 2/4 in 20s
+  x.ai: fetch failed, retry 3/4 in 30s
+  office.net: fetch failed, retry 1/4 in 10s
+  x.ai: fetch failed, retry 4/4 in 40s
+  office.net: fetch failed, retry 2/4 in 20s
+  x.ai: fetch failed
+  office.net: fetch failed, retry 3/4 in 30s
+  grok.com: ok
+  total CT names: 21043
+
+==Probing YouTube cache servers: skipped, list is less than a week old
+
+==Extracting names
+===google
+===youtube
+===facebook
+===tiktok
+===openai
+===bing
+===microsoft
+===twitter
+===ozon
+===github
+===apple
+===adobe
+===pornhub
+===backblaze
+===huggingface
+===anthropic
+===xai
+
+== Save names archive
