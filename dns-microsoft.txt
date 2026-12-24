@@ -248,6 +248,7 @@ ae030bef6c96.database.azure.com
 ae0c1fc01cd5469b892cc72e060e861d.int.uks.cc.arc.azure.net
 ae12071fc5e4d94a9f4828227f37b2.pamx1.hotmail.com
 ae4fe2fdbdcb.database.azure.com
+aea.diagnosticpackage.mde.securitycenter.windows.com
 aea.machineprofile.mde.securitycenter.windows.com
 aea.packages.mde.securitycenter.windows.com
 aea.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
@@ -256,6 +257,7 @@ aebef934-54e8-4954-9383-45ee6d7fe392.vpn.microsoftazure.de
 aec0a.aea.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 aec0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 aec0a.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+aec0a.prd.edrforensics.mde.securitycenter.windows.com
 aec0a.prd.inference.dtc.mde.securitycenter.windows.com
 aec0a.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 aec0a.prd.rawdataexport.mde.securitycenter.windows.com
@@ -263,6 +265,7 @@ aec0a.prd.streamingapi.dt.nxs.mde.securitycenter.windows.com
 aen0a.aea.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 aen0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 aen0a.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+aen0a.prd.edrforensics.mde.securitycenter.windows.com
 aen0a.prd.inference.dtc.mde.securitycenter.windows.com
 aen0a.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 aen0a.prd.rawdataexport.mde.securitycenter.windows.com
@@ -921,6 +924,7 @@ attachments.office.net
 attachments-sdf.office.net
 attributes.engagement.office.com
 auc1.rel.tunnels.api.visualstudio.com
+au.diagnosticpackage.mde.securitycenter.windows.com
 audite2etest.testing.auditing.office.net
 auditservice.visualstudio.com
 au.download.windowsupdate.com
@@ -930,6 +934,7 @@ auea.prod.templates.taco.teams.internal.office.com
 aue.au.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 aue.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 aue.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+aue.prd.edrforensics.mde.securitycenter.windows.com
 aue.prd.inference.dtc.mde.securitycenter.windows.com
 aue.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 aue.prd.rawdataexport.mde.securitycenter.windows.com
@@ -972,6 +977,7 @@ a-usnc.prod.templates.taco.teams.internal.office.com
 a-usnc.prod.templates.tac.teams.microsoft.com
 aus.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 aus.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+aus.prd.edrforensics.mde.securitycenter.windows.com
 aus.prd.inference.dtc.mde.securitycenter.windows.com
 aus.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 aus.prd.rawdataexport.mde.securitycenter.windows.com
@@ -2340,25 +2346,27 @@ core.vsengsaas.visualstudio.com
 cortana.office.com
 cosmic.1drv.com
 cosmic-app-deployment-certificate.cosmic.office.net
-cosmic-centralus-ns-39eeb10d19f7.trafficmanager.net
-cosmic-eastus-ns-a8edf07bb411.trafficmanager.net
-cosmic-francecentral-ns-9895ca0993ad.trafficmanager.net
-cosmic-francecentral-ns-c14a83676549.trafficmanager.net
-cosmic-germanywestcentral-ns-391d600d2251.trafficmanager.net
+cosmic-eastus2-ns-00a935b62941.trafficmanager.net
+cosmic-eastus2-ns-a3bfb69bf497.trafficmanager.net
+cosmic-francecentral-ns-b88943638510.trafficmanager.net
+cosmic-germanywestcentral-ns-28358d4265f7.trafficmanager.net
 cosmic-germanywestcentral-ns-6c9f81580733.trafficmanager.net
 cosmicicmreports.cosmic-dev.office.net
 cosmic-infra.office.net
+cosmic-northeurope-ns-8db9e20eb7c8.trafficmanager.net
 cosmic-northeurope-ns-a0ad1e4e6dd7.trafficmanager.net
-cosmic-northeurope-ns-d5178134d18c.trafficmanager.net
-cosmic-northeurope-ns-d700c111d1f2.trafficmanager.net
+cosmic-northeurope-ns-b53ab001a44a.trafficmanager.net
+cosmic-northeurope-ns-d0028eed4e72.trafficmanager.net
+cosmic-northeurope-ns-d17143153bae.trafficmanager.net
 cosmic.office.net
 cosmicplatformtest-sdf.cosmic-ppe.office.net
 cosmic-prod.office.net
-cosmic-swedencentral-ns-8dcadee81639.trafficmanager.net
+cosmic-swedencentral-ns-13df3b2d3e37.trafficmanager.net
+cosmic-swedencentral-ns-2434c6f051be.trafficmanager.net
+cosmic-swedencentral-ns-51a8ccbc0a13.trafficmanager.net
+cosmic-swedencentral-ns-cbccd6bcbb97.trafficmanager.net
+cosmic-westeurope-ns-46b45e31dddb.trafficmanager.net
 cosmic-westeurope-ns-88144bbe956e.trafficmanager.net
-cosmic-westeurope-ns-dc8673bd045e.trafficmanager.net
-cosmic-westeurope-ns-e00b378f37b7.trafficmanager.net
-cosmic-westus-ns-40c6ae495e93.trafficmanager.net
 cosmosdbraw.aadappauth.prdtrs01.outlook.com
 cp501.prod.do.dsp.mp.microsoft.com
 cp501.prod.do.dsp.mp.microsoft.com.edgekey.net
@@ -2454,6 +2462,7 @@ cupeyville-my.sharepoint.com
 cus3-es.prod.almsearch.visualstudio.com
 cus3.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 cus3.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+cus3.prd.edrforensics.mde.securitycenter.windows.com
 cus3.prd.inference.dtc.mde.securitycenter.windows.com
 cus3.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 cus3.prd.rawdataexport.mde.securitycenter.windows.com
@@ -2469,6 +2478,7 @@ cus.offline.suite.office.com
 cusportal.office.com
 cus.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 cus.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+cus.prd.edrforensics.mde.securitycenter.windows.com
 cus.prd.inference.dtc.mde.securitycenter.windows.com
 cus.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 cus.prd.rawdataexport.mde.securitycenter.windows.com
@@ -3499,6 +3509,7 @@ epx-enterpriseproxy.d03-018.ic3-calling-enterpriseproxy.01-francecentral-prod.co
 epx-enterpriseproxy.d03-019.ic3-calling-enterpriseproxy.01-francecentral-prod.cosmic.office.net
 epx-enterpriseproxy.d03-033.ic3-calling-enterpriseproxy.01-northeurope-prod.cosmic.office.net
 epx-enterpriseproxy.d03-034.ic3-calling-enterpriseproxy.01-northeurope-prod.cosmic.office.net
+epx-enterpriseproxy.d03-035.ic3-calling-enterpriseproxy.01-northeurope-prod.cosmic.office.net
 epx-enterpriseproxy.d03-036.ic3-calling-enterpriseproxy.01-northeurope-prod.cosmic.office.net
 epx-enterpriseproxy.d03-037.ic3-calling-enterpriseproxy.01-northeurope-prod.cosmic.office.net
 epx-enterpriseproxy.d03-045.ic3-calling-enterpriseproxy.01-westeurope-prod.cosmic.office.net
@@ -3618,6 +3629,7 @@ es-weu.prod.almsearch.visualstudio.com
 es-weusu.prod.almsearch.visualstudio.com
 eu1a-collab-word.officeapplf.live.com.akadns.net
 eu3-collab-excel.officeapplf.live.com.akadns.net
+eu3.diagnosticpackage.mde.securitycenter.windows.com
 eu3-excel-collab.officeapps.live.com
 eu3.machineprofile.mde.securitycenter.windows.com
 eu3.packages.mde.securitycenter.windows.com
@@ -3645,6 +3657,7 @@ eudb.offline.suite.office.com
 eudb.shell.suite.office.com
 eudb.suite.office.net
 eudb.webshell.suite.office.com
+eu.diagnosticpackage.mde.securitycenter.windows.com
 eu.events.data.trafficmanager.net
 eu.forms.office.com
 eu.machineprofile.mde.securitycenter.windows.com
@@ -3709,12 +3722,14 @@ eus2-canary-internal.messagingthread.skype.com
 eus2-canary.messagingthread.skype.com
 eus2euap.account.live.com
 eus2.offline.suite.office.com
+eus2.prd.edrforensics.mde.securitycenter.windows.com
 eus2.prd.rawdataexport.mde.securitycenter.windows.com
 eus2.shell.suite.office.com
 eus2.suite.office.net
 eus2.webshell.suite.office.com
 eus3.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 eus3.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+eus3.prd.edrforensics.mde.securitycenter.windows.com
 eus3.prd.inference.dtc.mde.securitycenter.windows.com
 eus3.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 eus3.prd.rawdataexport.mde.securitycenter.windows.com
@@ -4179,6 +4194,7 @@ gig-ai-g-prod-westeurope-4-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-5-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-6-app-v4-tag.westeurope.cloudapp.azure.com
 gig-ai-g-prod-westeurope-7-app-v4-tag.westeurope.cloudapp.azure.com
+gig-ai-prod-northeurope-global.trafficmanager.net
 gig-ai-prod-westeurope-global.trafficmanager.net
 glb.tas01.cwsapp-prod.dcat.dsp.mp.microsoft.com
 glb.tas02.cwsapp-prod.dcat.dsp.mp.microsoft.com
@@ -4589,6 +4605,7 @@ in2-gw2-02-ce7dd027.eastus2.cloudapp.azure.com
 in2-gw2-03-3d6c3051.eastus2.cloudapp.azure.com
 in2-gw2-04-3d6c3051.eastus2.cloudapp.azure.com
 in2-gw2-05-3d6c3051.eastus2.cloudapp.azure.com
+ina.diagnosticpackage.mde.securitycenter.windows.com
 in.ai.monitor.azure.com
 in.ai.privatelink.monitor.azure.com
 ina.machineprofile.mde.securitycenter.windows.com
@@ -4598,6 +4615,7 @@ ina.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 inc0a.ina.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 inc0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 inc0a.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+inc0a.prd.edrforensics.mde.securitycenter.windows.com
 inc0a.prd.inference.dtc.mde.securitycenter.windows.com
 inc0a.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 inc0a.prd.rawdataexport.mde.securitycenter.windows.com
@@ -4659,6 +4677,7 @@ inovalonglobal.sharepoint.com
 ins0a.ina.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 ins0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 ins0a.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+ins0a.prd.edrforensics.mde.securitycenter.windows.com
 ins0a.prd.inference.dtc.mde.securitycenter.windows.com
 ins0a.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 ins0a.prd.rawdataexport.mde.securitycenter.windows.com
@@ -7220,6 +7239,10 @@ mgmt-bicepextension-prd-swa.securitycenter.windows.com
 mgmt-bicepextension-prd-uk.securitycenter.windows.com
 mgmt-bicepextension-prd-us3.securitycenter.windows.com
 mgmt-bicepextension-prd-us.securitycenter.windows.com
+mgmt-contentascode-prd-eu.securitycenter.windows.com
+mgmt-contentascode-prd-us.securitycenter.windows.com
+mgmt-contenthub-prd-eu.securitycenter.windows.com
+mgmt-contenthub-prd-us.securitycenter.windows.com
 mgmt-defendermcp-can-can.securitycenter.windows.com
 mgmt-defendermcp-prd-aea.securitycenter.windows.com
 mgmt-defendermcp-prd-au.securitycenter.windows.com
@@ -8908,6 +8931,7 @@ partition-cname-ic3-messaging-mfe-3.d02-012.ic3-messaging-mfe.01-westeurope-prod
 partition-cname-ic3-messaging-mfe-3.d02-013.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-3.d02-022.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-3.d02-025.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
+partition-cname-ic3-messaging-mfe-3.d02-038.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-3.d02-062.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-3.d02-097.ic3-messaging-mfe.01-westeurope-prod.cosmic.office.net
 partition-cname-ic3-messaging-mfe-3.d02-100.ic3-messaging-mfe.01-northeurope-prod.cosmic.office.net
@@ -9061,6 +9085,7 @@ partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-008.ic3-edf-troute
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-010.ic3-edf-trouter.01-francecentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-010.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-011.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
+partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-013.ic3-edf-trouter.01-germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-016.ic3-edf-trouter.01-swedencentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-018.ic3-edf-trouter.01-swedencentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-019.ic3-edf-trouter.01-swedencentral-prod.cosmic.office.net
@@ -9078,6 +9103,7 @@ partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-052.ic3-edf-troute
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-053.ic3-edf-trouter.01-francecentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-055.ic3-edf-trouter.01-westeurope-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-056.ic3-edf-trouter.01-westeurope-prod.cosmic.office.net
+partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-057.ic3-edf-trouter.01-francecentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-059.ic3-edf-trouter.01-francecentral-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-071.ic3-edf-trouter.01-westeurope-prod.cosmic.office.net
 partition-cname-trouter-ic3-edf-trouter-service-trouter-2.d02-073.ic3-edf-trouter.01-westeurope-prod.cosmic.office.net
@@ -9091,6 +9117,7 @@ partition-cname-trouter.pub-ent-dewc-04.ic3-edf-trouter.germanywestcentral-prod.
 partition-cname-trouter.pub-ent-dewc-07.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-dewc-08.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-dewc-09.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
+partition-cname-trouter.pub-ent-dewc-10.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-dewc-11.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-dewc-12.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
 partition-cname-trouter.pub-ent-dewc-14.ic3-edf-trouter.germanywestcentral-prod.cosmic.office.net
@@ -9592,6 +9619,7 @@ presence-presence-1.d03-004.ic3-unified-presence.01-francecentral-prod.cosmic.of
 presence-presence-1.d03-006.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-008.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-011.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
+presence-presence-1.d03-013.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-014.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-015.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-1.d03-016.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
@@ -9640,11 +9668,13 @@ presence-presence-2.d03-070.ic3-unified-presence.01-francecentral-prod.cosmic.of
 presence-presence-2.d03-071.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-2.d03-072.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-2.d03-074.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
+presence-presence-2.d03-077.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-2.d03-093.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-2.d03-095.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-2.d03-097.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-2.d03-100.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-2.d03-102.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
+presence-presence-2.d03-103.ic3-unified-presence.01-northeurope-prod.cosmic.office.net
 presence-presence-3.d03-003.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-3.d03-003.ic3-unified-presence.01-swedencentral-prod.cosmic.office.net
 presence-presence-3.d03-004.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
@@ -9682,6 +9712,7 @@ presence-presence-4.d03-002.ic3-unified-presence.01-westeurope-prod.cosmic.offic
 presence-presence-4.d03-003.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-004.ic3-unified-presence.01-francecentral-prod.cosmic.office.net
 presence-presence-4.d03-005.ic3-unified-presence.01-swedencentral-prod.cosmic.office.net
+presence-presence-4.d03-006.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-4.d03-008.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-4.d03-015.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
 presence-presence-4.d03-017.ic3-unified-presence.01-westeurope-prod.cosmic.office.net
@@ -11656,6 +11687,7 @@ swm-df.outlook.com
 swm-tdf.outlook.com
 swn0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 swn0a.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+swn0a.prd.edrforensics.mde.securitycenter.windows.com
 swn0a.prd.inference.dtc.mde.securitycenter.windows.com
 swn0a.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 swn0a.prd.rawdataexport.mde.securitycenter.windows.com
@@ -11663,6 +11695,7 @@ swn0a.prd.streamingapi.dt.nxs.mde.securitycenter.windows.com
 swn0a.swa.prd.appcontrol.ani.mps.mde.securitycenter.windows.com
 sww0a.prd.authapi.cnc.nxs.mde.securitycenter.windows.com
 sww0a.prd.cyberdataapi.dtc.mde.securitycenter.windows.com
+sww0a.prd.edrforensics.mde.securitycenter.windows.com
 sww0a.prd.inference.dtc.mde.securitycenter.windows.com
 sww0a.prd.rawdataexport.dtc.mde.securitycenter.windows.com
 sww0a.prd.rawdataexport.mde.securitycenter.windows.com
