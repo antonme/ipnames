@@ -150276,3 +150276,186 @@ s
 ===xai
 
 == Save names archive
+  ozonusercontent.com: ok
+[master 5ff6f7b3] auto-update names
+ 10 files changed, 829 insertions(+), 84 deletions(-)
+  github.com: fetch failed, retry 1/4 in 10s
+
+== Resolving external names to ipv6
+Thu Dec 24 08:28:24 AM MSK 2026                ext-dns-adobe.txt  >ipv6-ext-resolve-adobe.txt
+  github.com: fetch failed, retry 2/4 in 20s
+  github.com: fetch failed, retry 3/4 in 30s
+  github.com: fetch failed, retry 4/4 in 40s
+  github.com: fetch failed
+  githubusercontent.com: fetch failed, retry 1/4 in 10s
+  githubusercontent.com: fetch failed, retry 2/4 in 20s
+  githubusercontent.com: fetch failed, retry 3/4 in 30s
+Thu Dec 24 08:30:53 AM MSK 2026                ext-dns-anthropic.txt  >ipv6-ext-resolve-anthropic.txt
+Thu Dec 24 08:30:57 AM MSK 2026                ext-dns-apple.txt  >ipv6-ext-resolve-apple.txt
+  githubusercontent.com: fetch failed, retry 4/4 in 40s
+  githubusercontent.com: fetch failed
+  githubassets.com: fetch failed, retry 1/4 in 10s
+  githubassets.com: fetch failed, retry 2/4 in 20s
+  githubassets.com: fetch failed, retry 3/4 in 30s
+  githubassets.com: fetch failed, retry 4/4 in 40s
+  githubassets.com: ok
+  githubcopilot.com: fetch failed, retry 1/4 in 10s
+  githubcopilot.com: fetch failed, retry 2/4 in 20s
+  githubcopilot.com: fetch failed, retry 3/4 in 30s
+  githubcopilot.com: ok
+  github.io: fetch failed, retry 1/4 in 10s
+  github.io: fetch failed, retry 2/4 in 20s
+  github.io: ok
+  ghcr.io: fetch failed, retry 1/4 in 10s
+  ghcr.io: fetch failed, retry 2/4 in 20s
+  ghcr.io: fetch failed, retry 3/4 in 30s
+  ghcr.io: fetch failed, retry 4/4 in 40s
+  ghcr.io: fetch failed
+  apple.com: fetch failed, retry 1/4 in 10s
+  apple.com: fetch failed, retry 2/4 in 20s
+  apple.com: ok
+  icloud.com: fetch failed, retry 1/4 in 10s
+  icloud.com: fetch failed, retry 2/4 in 20s
+  icloud.com: fetch failed, retry 3/4 in 30s
+  icloud.com: fetch failed, retry 4/4 in 40s
+Thu Dec 24 08:41:19 AM MSK 2026                ext-dns-backblaze.txt  >ipv6-ext-resolve-backblaze.txt
+  icloud.com: ok
+  icloud-content.com: fetch failed, retry 1/4 in 10s
+  icloud-content.com: fetch failed, retry 2/4 in 20s
+  icloud-content.com: fetch failed, retry 3/4 in 30s
+  icloud-content.com: fetch failed, retry 4/4 in 40s
+  icloud-content.com: ok
+  mzstatic.com: fetch failed, retry 1/4 in 10s
+  mzstatic.com: ok
+  cdn-apple.com: fetch failed, retry 1/4 in 10s
+  cdn-apple.com: fetch failed, retry 2/4 in 20s
+  cdn-apple.com: fetch failed, retry 3/4 in 30s
+Thu Dec 24 08:45:12 AM MSK 2026                ext-dns-bing.txt  >ipv6-ext-resolve-bing.txt
+Thu Dec 24 08:45:18 AM MSK 2026                ext-dns-facebook.txt  >ipv6-ext-resolve-facebook.txt
+  cdn-apple.com: fetch failed, retry 4/4 in 40s
+  cdn-apple.com: fetch failed
+  aaplimg.com: fetch failed, retry 1/4 in 10s
+  aaplimg.com: fetch failed, retry 2/4 in 20s
+  aaplimg.com: ok
+  apple-dns.net: fetch failed, retry 1/4 in 10s
+  apple-dns.net: fetch failed, retry 2/4 in 20s
+  apple-dns.net: fetch failed, retry 3/4 in 30s
+  apple-dns.net: ok
+  apple.news: fetch failed, retry 1/4 in 10s
+  apple.news: ok
+  adobe.com: fetch failed, retry 1/4 in 10s
+  adobe.com: fetch failed, retry 2/4 in 20s
+  adobe.com: fetch failed, retry 3/4 in 30s
+  adobe.com: fetch failed, retry 4/4 in 40s
+  adobe.com: fetch failed
+  adobe.io: fetch failed, retry 1/4 in 10s
+  adobe.io: ok
+  adobelogin.com: ok
+  adobedc.net: fetch failed, retry 1/4 in 10s
+  adobedc.net: fetch failed, retry 2/4 in 20s
+  adobedc.net: ok
+  behance.net: ok
+  photoshop.com: fetch failed, retry 1/4 in 10s
+  photoshop.com: fetch failed, retry 2/4 in 20s
+  photoshop.com: fetch failed, retry 3/4 in 30s
+  photoshop.com: fetch failed, retry 4/4 in 40s
+  photoshop.com: fetch failed
+  typekit.net: fetch failed, retry 1/4 in 10s
+  typekit.net: fetch failed, retry 2/4 in 20s
+  typekit.net: fetch failed, retry 3/4 in 30s
+  typekit.net: fetch failed, retry 4/4 in 40s
+  typekit.net: ok
+  frame.io: fetch failed, retry 1/4 in 10s
+  frame.io: fetch failed, retry 2/4 in 20s
+  frame.io: fetch failed, retry 3/4 in 30s
+  frame.io: fetch failed, retry 4/4 in 40s
+Thu Dec 24 08:58:47 AM MSK 2026                ext-dns-github.txt  >ipv6-ext-resolve-github.txt
+  frame.io: fetch failed
+  demdex.net: fetch failed, retry 1/4 in 10s
+  demdex.net: fetch failed, retry 2/4 in 20s
+  demdex.net: fetch failed, retry 3/4 in 30s
+  demdex.net: fetch failed, retry 4/4 in 40s
+  demdex.net: fetch failed
+  omtrdc.net: fetch failed, retry 1/4 in 10s
+  omtrdc.net: fetch failed, retry 2/4 in 20s
+  omtrdc.net: fetch failed, retry 3/4 in 30s
+  omtrdc.net: fetch failed, retry 4/4 in 40s
+  omtrdc.net: fetch failed
+  pornhub.com: fetch failed, retry 1/4 in 10s
+  pornhub.com: fetch failed, retry 2/4 in 20s
+  pornhub.com: ok
+  phncdn.com: fetch failed, retry 1/4 in 10s
+  phncdn.com: fetch failed, retry 2/4 in 20s
+  phncdn.com: ok
+  backblaze.com: fetch failed, retry 1/4 in 10s
+  backblaze.com: fetch failed, retry 2/4 in 20s
+  backblaze.com: ok
+  backblazeb2.com: fetch failed, retry 1/4 in 10s
+  backblazeb2.com: fetch failed, retry 2/4 in 20s
+  backblazeb2.com: fetch failed, retry 3/4 in 30s
+  backblazeb2.com: fetch failed, retry 4/4 in 40s
+  backblazeb2.com: ok
+  huggingface.co: fetch failed, retry 1/4 in 10s
+  huggingface.co: ok
+  hf.co: fetch failed, retry 1/4 in 10s
+  hf.co: fetch failed, retry 2/4 in 20s
+  hf.co: fetch failed, retry 3/4 in 30s
+Thu Dec 24 09:08:21 AM MSK 2026                ext-dns-google.txt  >ipv6-ext-resolve-google.txt
+  hf.co: fetch failed, retry 4/4 in 40s
+  hf.co: fetch failed
+  hf.space: fetch failed, retry 1/4 in 10s
+  hf.space: fetch failed, retry 2/4 in 20s
+  hf.space: fetch failed, retry 3/4 in 30s
+  hf.space: ok
+  anthropic.com: fetch failed, retry 1/4 in 10s
+  anthropic.com: fetch failed, retry 2/4 in 20s
+  anthropic.com: ok
+  claude.ai: fetch failed, retry 1/4 in 10s
+  claude.ai: fetch failed, retry 2/4 in 20s
+  claude.ai: ok
+  claude.com: fetch failed, retry 1/4 in 10s
+  claude.com: fetch failed, retry 2/4 in 20s
+  claude.com: fetch failed, retry 3/4 in 30s
+  claude.com: ok
+  claudeusercontent.com: ok
+  clau.de: fetch failed, retry 1/4 in 10s
+  clau.de: fetch failed, retry 2/4 in 20s
+  clau.de: fetch failed, retry 3/4 in 30s
+  clau.de: fetch failed, retry 4/4 in 40s
+  clau.de: fetch failed
+  x.ai: fetch failed, retry 1/4 in 10s
+  x.ai: fetch failed, retry 2/4 in 20s
+  x.ai: fetch failed, retry 3/4 in 30s
+Thu Dec 24 09:17:14 AM MSK 2026                ext-dns-huggingface.txt  >ipv6-ext-resolve-huggingface.txt
+Thu Dec 24 09:17:15 AM MSK 2026                ext-dns-microsoft.txt  >ipv6-ext-resolve-microsoft.txt
+  x.ai: fetch failed, retry 4/4 in 40s
+  x.ai: fetch failed
+  grok.com: fetch failed, retry 1/4 in 10s
+  grok.com: fetch failed, retry 2/4 in 20s
+  grok.com: fetch failed, retry 3/4 in 30s
+  grok.com: fetch failed, retry 4/4 in 40s
+  grok.com: fetch failed
+  total CT names: 13314
+
+==Probing YouTube cache servers: skipped, list is less than a week old
+
+==Extracting names
+===google
+===youtube
+===facebook
+===tiktok
+===openai
+===bing
+===microsoft
+===twitter
+===ozon
+===github
+===apple
+===adobe
+===pornhub
+===backblaze
+===huggingface
+===anthropic
+===xai
+
+== Save names archive
