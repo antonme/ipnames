@@ -151070,3 +151070,15 @@ s
 ===xai
 
 == Save names archive
+[master b7e1eec1] auto-update names
+ 3 files changed, 260 insertions(+)
+
+== Resolving external names to ipv4
+Fri Dec 25 09:45:51 AM MSK 2026                ext-dns-adobe.txt  >ext-resolve-adobe.txt
+Fri Dec 25 09:48:21 AM MSK 2026                ext-dns-anthropic.txt  >ext-resolve-anthropic.txt
+Fri Dec 25 09:48:25 AM MSK 2026                ext-dns-apple.txt  >ext-resolve-apple.txt
+Fri Dec 25 09:58:09 AM MSK 2026                ext-dns-backblaze.txt  >ext-resolve-backblaze.txt
+Fri Dec 25 10:01:27 AM MSK 2026                ext-dns-bing.txt  >ext-resolve-bing.txt
+Fri Dec 25 10:01:37 AM MSK 2026                ext-dns-facebook.txt  >ext-resolve-facebook.txt
+Fri Dec 25 10:14:39 AM MSK 2026                ext-dns-github.txt  >ext-resolve-github.txt
+Fri Dec 25 10:24:01 AM MSK 2026                ext-dns-google.txt  >ext-resolve-google.txt
