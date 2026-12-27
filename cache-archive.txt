@@ -18920,9 +18920,11 @@ apicdn-dev.typekit.net
 apicdn-staging.typekit.net
 apicdn.typekit.net
 apigee.ch.rep.googleapis.com
+apigee.eu.p.rep.googleapis.com
 apigee.eu.rep.googleapis.com
 apigee.google.com
 apigee.in.rep.googleapis.com
+apigee.sa.p.rep.googleapis.com
 apigee.sa.rep.googleapis.com
 apigee.us.rep.googleapis.com
 apigeeconnect.eu.p.rep.googleapis.com
@@ -34339,6 +34341,7 @@ content-dataprocrm.us-west3.rep.googleapis.com
 content-dataprocrm.us-west3.rep.mtls.googleapis.com
 content-dataprocrm.us-west4.p.rep.googleapis.com
 content-dataprocrm.us-west4.rep.googleapis.com
+content-dataprocrm.us-west4.rep.mtls.googleapis.com
 content-dataprocrm.us-west8.rep.googleapis.com
 content-dataprocrm.us-west8.rep.mtls.googleapis.com
 content-datastore.africa-south1.p.rep.googleapis.com
@@ -45063,6 +45066,7 @@ drs.sdf.officeapps.live.com
 drsapp.outlook.com
 drso.adobeaemcloud.net
 drthiagi.github.io
+dru.substrate-msit.cosmic.office.net
 dru.substrate-tdf.cosmic-tdf.office.net
 dru.substrate.cosmic-dev.office.net
 dru.substrate.cosmic-int.office.net
@@ -52606,6 +52610,7 @@ fairfaxportal-service.fr-01.ic3-brb-fairfax-portal.francecentral-msit.cosmic.off
 fairfaxportal-service.ic3-brb-fairfax-portal.northeurope-prod.cosmic.office.net
 fairfaxportal-service.ne-01.ic3-brb-fairfax-portal.northeurope-msit.cosmic.office.net
 fairfaxportal-service.ne-01.ic3-brb-fairfax-portal.northeurope-prod.cosmic.office.net
+fairfaxportal-service.ne-01.ic3-brb-fairfax-portal.northeurope-test.cosmic-int.office.net
 fairplay-assets.g.aaplimg.com
 fajl1-1.fna.fbcdn.net
 fajl1-1.fna.whatsapp.net
@@ -55424,7 +55429,9 @@ fceb6-3.fna.fbcdn.net
 fceb6-3.fna.whatsapp.net
 fceb6-4.fna.fbcdn.net
 fceb6-4.fna.whatsapp.net
+fceb6-5.fna.fbcdn.net
 fceb6-5.fna.whatsapp.net
+fceb6-6.fna.fbcdn.net
 fceb6-6.fna.whatsapp.net
 fceb6-7.fna.fbcdn.net
 fceb6-7.fna.whatsapp.net
@@ -73168,6 +73175,7 @@ ic3-brb-authservice.northeurope-prod.cosmic.office.net
 ic3-brb-authservice.northeurope-test.cosmic-int.office.net
 ic3-brb-fairfax-portal.northeurope-msit.cosmic.office.net
 ic3-brb-fairfax-portal.northeurope-prod.cosmic.office.net
+ic3-brb-fairfax-portal.northeurope-test.cosmic-int.office.net
 ic3-brb-portalapi.northeurope-msit.cosmic.office.net
 ic3-brb-portalapi.northeurope-test.cosmic-int.office.net
 ic3-edf-trouter-service-trouter.prod-euwe-11.ic3-edf-trouter.westeurope-prod.cosmic.office.net
@@ -83574,6 +83582,7 @@ officeenrichment.apcjapanea101677.office-rc3-enrichment.japaneast-prod.cosmic.of
 officeenrichment.apcsouthea062571.office-rc3-enrichment.southeastasia-prod.cosmic.office.net
 officeenrichment.ausaustral430825.office-rc3-enrichment.australiaeast-prod.cosmic.office.net
 officeenrichment.cancanadac203156.office-rc3-enrichment.canadacentral-prod.cosmic.office.net
+officeenrichment.eurspaince002889.office-rc3-enrichment.spaincentral-prod.cosmic.office.net
 officeenrichment.eurswedenc451692.office-rc3-enrichment.swedencentral-prod.cosmic.office.net
 officeenrichment.eurwesteur268649.office-rc3-enrichment.westeurope-prod.cosmic.office.net
 officeenrichment.lambrazils028732.office-rc3-enrichment.brazilsouth-prod.cosmic.office.net
@@ -113847,6 +113856,7 @@ serviceprovisioning.us-central2.rep.googleapis.com
 serviceprovisioning.us-central2.rep.mtls.googleapis.com
 serviceprovisioning.us-east1.p.rep.googleapis.com
 serviceprovisioning.us-east1.rep.googleapis.com
+serviceprovisioning.us-east1.rep.mtls.googleapis.com
 serviceprovisioning.us-east4.p.rep.googleapis.com
 serviceprovisioning.us-east4.rep.mtls.googleapis.com
 serviceprovisioning.us-east7.rep.googleapis.com
@@ -118142,6 +118152,7 @@ sts.rest.cp.microsoft.com
 sts.southamerica-east1.p.rep.googleapis.com
 sts.southamerica-east1.rep.googleapis.com
 sts.southamerica-east1.rep.mtls.googleapis.com
+sts.southamerica-west1.p.rep.googleapis.com
 sts.southamerica-west1.rep.googleapis.com
 sts.southamerica-west1.rep.mtls.googleapis.com
 sts.us-central1.rep.googleapis.com
@@ -118270,9 +118281,17 @@ substrate-abac-m365abac.test-000.substrate-abac-m365abac.westus-test.cosmic-int.
 substrate-abac-m365abac.test-001.substrate-abac-m365abac.northeurope-test.cosmic-int.office.net
 substrate-abac-m365abac.test-001.substrate-abac-m365abac.westus-test.cosmic-int.office.net
 substrate-alchemy-api-m365-eu.msit-neu.substrate-alchemy-api-m365-eu.northeurope-msit.cosmic.office.net
+substrate-alchemy-api-m365-eu.sdf-neu.substrate-alchemy-api-m365-eu.northeurope-sdf.cosmic-ppe.office.net
+substrate-alchemy-api-m365-eu.test-neu.substrate-alchemy-api-m365-eu.northeurope-test.cosmic-int.office.net
 substrate-alchemy-api-m365-ww.msit-cac.substrate-alchemy-api-m365-ww.canadacentral-msit.cosmic.office.net
+substrate-alchemy-api-m365-ww.sdf-cac.substrate-alchemy-api-m365-ww.canadacentral-sdf.cosmic-ppe.office.net
+substrate-alchemy-api-m365-ww.test-cac.substrate-alchemy-api-m365-ww.canadacentral-test.cosmic-int.office.net
 substrate-alchemy-api-support-eu.msit-weu.substrate-alchemy-api-support-eu.westeurope-msit.cosmic.office.net
+substrate-alchemy-api-support-eu.sdf-weu.substrate-alchemy-api-support-eu.westeurope-sdf.cosmic-ppe.office.net
+substrate-alchemy-api-support-eu.test-weu.substrate-alchemy-api-support-eu.westeurope-test.cosmic-int.office.net
 substrate-alchemy-api-support-ww.msit-wus.substrate-alchemy-api-support-ww.westus-msit.cosmic.office.net
+substrate-alchemy-api-support-ww.sdf-wus.substrate-alchemy-api-support-ww.westus-sdf.cosmic-ppe.office.net
+substrate-alchemy-api-support-ww.test-wus.substrate-alchemy-api-support-ww.westus-test.cosmic-int.office.net
 substrate-copilot-dashboard.centralus-test.cosmic-int.office.net
 substrate-copilot-dashboard.cosmic-int.office.net
 substrate-copilot-feedback.cosmic-int.office.net
