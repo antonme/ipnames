@@ -868,6 +868,7 @@ aigames-staging.corp.googleusercontent.com
 ai.google.com
 aihub.cloud.google.com
 aion-autodiscover.sandbox.google.com
+aiplatform.eu.p.rep.googleapis.com
 aiplatform.eu.rep.googleapis.com
 aiplatform.googleapis.com
 aiplatform-notebook.cloud.google.com
@@ -4403,6 +4404,7 @@ backupdr.europe-west3.rep.mtls.googleapis.com
 backupdr.europe-west4.p.rep.googleapis.com
 backupdr.europe-west4.rep.googleapis.com
 backupdr.europe-west4.rep.mtls.googleapis.com
+backupdr.europe-west6.p.rep.googleapis.com
 backupdr.europe-west6.rep.googleapis.com
 backupdr.europe-west6.rep.mtls.googleapis.com
 backupdr.europe-west8.p.rep.googleapis.com
@@ -10518,6 +10520,7 @@ content-bigtable.northamerica-northeast1.rep.mtls.googleapis.com
 content-bigtable.northamerica-northeast2.p.rep.googleapis.com
 content-bigtable.northamerica-northeast2.rep.mtls.googleapis.com
 content-bigtable.us-central1.rep.googleapis.com
+content-bigtable.us-central2.p.rep.googleapis.com
 content-bigtable.us-central2.rep.googleapis.com
 content-bigtable.us-central2.rep.mtls.googleapis.com
 content-bigtable.us-east1.p.rep.googleapis.com
@@ -10690,6 +10693,7 @@ content-boqcodelabwanyif-pa.me-central2.rep.googleapis.com
 content-boqcodelabwanyif-pa.me-central2.rep.mtls.googleapis.com
 content-boqcodelabwanyif-pa.me-west1.p.rep.googleapis.com
 content-boqcodelabwanyif-pa.me-west1.rep.mtls.googleapis.com
+content-boqcodelabwanyif-pa.us-central1.p.rep.googleapis.com
 content-boqcodelabwanyif-pa.us-central1.rep.googleapis.com
 content-boqcodelabwanyif-pa.us-central1.rep.mtls.googleapis.com
 content-boqcodelabwanyif-pa.us-east1.rep.googleapis.com
@@ -12503,6 +12507,7 @@ content-datalineage.us-south1.rep.mtls.googleapis.com
 content-datalineage.us-west1.p.rep.googleapis.com
 content-datalineage.us-west1.rep.googleapis.com
 content-datalineage.us-west1.rep.mtls.googleapis.com
+content-datalineage.us-west2.p.rep.googleapis.com
 content-datalineage.us-west2.rep.googleapis.com
 content-datalineage.us-west2.rep.mtls.googleapis.com
 content-datalineage.us-west3.p.rep.googleapis.com
@@ -15382,6 +15387,7 @@ content-memorystore.europe-southwest1.rep.mtls.googleapis.com
 content-memorystore.europe-west10.p.rep.googleapis.com
 content-memorystore.europe-west10.rep.googleapis.com
 content-memorystore.europe-west10.rep.mtls.googleapis.com
+content-memorystore.europe-west12.p.rep.googleapis.com
 content-memorystore.europe-west12.rep.googleapis.com
 content-memorystore.europe-west12.rep.mtls.googleapis.com
 content-memorystore.europe-west15.p.rep.googleapis.com
@@ -15503,6 +15509,8 @@ content-modelarmor.northamerica-northeast1.rep.mtls.googleapis.com
 content-modelarmor.northamerica-northeast2.p.rep.googleapis.com
 content-modelarmor.northamerica-northeast2.rep.googleapis.com
 content-modelarmor.northamerica-northeast2.rep.mtls.googleapis.com
+content-modelarmor.southamerica-east1.rep.googleapis.com
+content-modelarmor.southamerica-east1.rep.mtls.googleapis.com
 content-modelarmor.us-central1.p.rep.googleapis.com
 content-modelarmor.us-central1.rep.googleapis.com
 content-modelarmor.us-central1.rep.mtls.googleapis.com
@@ -16035,6 +16043,7 @@ content-parametermanager.europe-west12.rep.mtls.googleapis.com
 content-parametermanager.europe-west15.p.rep.googleapis.com
 content-parametermanager.europe-west15.rep.googleapis.com
 content-parametermanager.europe-west15.rep.mtls.googleapis.com
+content-parametermanager.europe-west1.p.rep.googleapis.com
 content-parametermanager.europe-west1.rep.googleapis.com
 content-parametermanager.europe-west1.rep.mtls.googleapis.com
 content-parametermanager.europe-west2.p.rep.googleapis.com
@@ -16542,6 +16551,7 @@ content-redis.northamerica-northeast2.rep.mtls.googleapis.com
 content-redis.northamerica-south1.p.rep.googleapis.com
 content-redis.northamerica-south1.rep.googleapis.com
 content-redis.northamerica-south1.rep.mtls.googleapis.com
+content-redis.southamerica-east1.p.rep.googleapis.com
 content-redis.southamerica-east1.rep.googleapis.com
 content-redis.southamerica-west1.p.rep.googleapis.com
 content-redis.southamerica-west1.rep.mtls.googleapis.com
@@ -18152,6 +18162,7 @@ content-trafficdirector.us-west2.p.rep.googleapis.com
 content-trafficdirector.us-west2.rep.googleapis.com
 content-trafficdirector.us-west2.rep.mtls.googleapis.com
 content-trafficdirector.us-west3.p.rep.googleapis.com
+content-trafficdirector.us-west3.rep.googleapis.com
 content-trafficdirector.us-west3.rep.mtls.googleapis.com
 content-trafficdirector.us-west4.rep.googleapis.com
 content-trafficdirector.us-west4.rep.mtls.googleapis.com
@@ -30016,6 +30027,7 @@ miss.sandbox.google.com.pe
 mistral-production-bucket.storage.googleapis.com
 mitsumo-production.storage.googleapis.com
 mixb-assets.storage.googleapis.com
+mixpanel.com
 mixtore.storage.googleapis.com
 mizbanfa.net--google.com
 mjiznnug1kz0irbp9o7vdvc80.storage.googleapis.com
@@ -30166,6 +30178,9 @@ modelarmor.northamerica-northeast1.rep.mtls.googleapis.com
 modelarmor.northamerica-northeast2.p.rep.googleapis.com
 modelarmor.northamerica-northeast2.rep.googleapis.com
 modelarmor.northamerica-northeast2.rep.mtls.googleapis.com
+modelarmor.southamerica-east1.p.rep.googleapis.com
+modelarmor.southamerica-east1.rep.googleapis.com
+modelarmor.southamerica-east1.rep.mtls.googleapis.com
 modelarmor.us-central1.p.rep.googleapis.com
 modelarmor.us-central1.rep.googleapis.com
 modelarmor.us-central1.rep.mtls.googleapis.com
@@ -41767,6 +41782,7 @@ speech.europe-west4.rep.googleapis.com
 speech.europe-west4.rep.mtls.googleapis.com
 speech.googleapis.com
 speech.google.com
+speech.me-west1.p.rep.googleapis.com
 speech.me-west1.rep.googleapis.com
 speech.me-west1.rep.mtls.googleapis.com
 speechs3proto2-pa.googleapis.com
@@ -46075,6 +46091,7 @@ workflows.us-central1.rep.mtls.googleapis.com
 workflows.us-east1.p.rep.googleapis.com
 workflows.us-east1.rep.googleapis.com
 workflows.us-east1.rep.mtls.googleapis.com
+workflows.us-east4.p.rep.googleapis.com
 workflows.us-east4.rep.googleapis.com
 workflows.us-east4.rep.mtls.googleapis.com
 workflows.us-east5.p.rep.googleapis.com
