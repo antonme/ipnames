@@ -1426,6 +1426,7 @@ backupdr.us-east7.rep.mtls.googleapis.com
 backupdr.us.rep.googleapis.com
 backupdr.us-south1.p.rep.googleapis.com
 backupdr.us-south1.rep.googleapis.com
+backupdr.us-south1.rep.mtls.googleapis.com
 backupdr.us-west1.p.rep.googleapis.com
 backupdr.us-west1.rep.googleapis.com
 backupdr.us-west1.rep.mtls.googleapis.com
@@ -3266,6 +3267,7 @@ cloudresourcemanager.clients6.google.com
 cloudresourcemanager.googleapis.com
 cloud.sandbox.google.com
 cloudscheduler.us-central1.rep.googleapis.com
+cloudscheduler.us-central1.rep.mtls.googleapis.com
 cloudscheduler.us-central2.p.rep.googleapis.com
 cloudscheduler.us-central2.rep.mtls.googleapis.com
 cloudscheduler.us-east1.p.rep.googleapis.com
@@ -6354,6 +6356,7 @@ content-cloudbuild.us-west4.rep.googleapis.com
 content-cloudbuild.us-west4.rep.mtls.googleapis.com
 content-cloudbuild.us-west8.p.rep.googleapis.com
 content-cloudbuild.us-west8.rep.mtls.googleapis.com
+content-cloudconsole-pa.ca.p.rep.googleapis.com
 content-cloudconsole-pa.ca.rep.googleapis.com
 content-cloudconsole-pa.ch.rep.googleapis.com
 content-cloudconsole-pa.eu.rep.googleapis.com
@@ -8060,6 +8063,7 @@ content-dataplex.australia-southeast1.rep.mtls.googleapis.com
 content-dataplex.australia-southeast2.p.rep.googleapis.com
 content-dataplex.australia-southeast2.rep.googleapis.com
 content-dataplex.australia-southeast2.rep.mtls.googleapis.com
+content-dataplex.eu.p.rep.googleapis.com
 content-dataplex.eu.rep.googleapis.com
 content-dataplex.europe-central2.p.rep.googleapis.com
 content-dataplex.europe-central2.rep.googleapis.com
@@ -13833,6 +13837,7 @@ content-workloadmanager.us-south1.rep.mtls.googleapis.com
 content-workloadmanager.us-west1.rep.googleapis.com
 content-workloadmanager.us-west1.rep.mtls.googleapis.com
 content-workloadmanager.us-west2.rep.googleapis.com
+content-workloadmanager.us-west2.rep.mtls.googleapis.com
 content-workloadmanager.us-west3.p.rep.googleapis.com
 content-workloadmanager.us-west3.rep.googleapis.com
 content-workloadmanager.us-west3.rep.mtls.googleapis.com
@@ -16027,6 +16032,8 @@ enterprise-autopush.gemini.google.com
 enterprise.corp.google.com
 enterprise.gemini.google.com
 enterprise-staging.gemini.google.com
+ep1.adtrafficquality.google
+ep2.adtrafficquality.google
 ephoric.googleapis.com
 erqn.withgoogle.com
 es50.googleapis.com
@@ -16973,6 +16980,7 @@ gdxz.googleapis.com
 geladinhosgourmet.marketingonlinegoogle.com.br
 geller-pa.googleapis.com
 gemini.cloud.google.com
+gemini.google
 gemini.google.com
 gemini.gstatic.com
 geminiweb-pa.clients6.google.com
@@ -22812,6 +22820,7 @@ workloadmanager.us-west1.p.rep.googleapis.com
 workloadmanager.us-west1.rep.googleapis.com
 workloadmanager.us-west1.rep.mtls.googleapis.com
 workloadmanager.us-west2.rep.googleapis.com
+workloadmanager.us-west2.rep.mtls.googleapis.com
 workloadmanager.us-west3.rep.googleapis.com
 workloadmanager.us-west3.rep.mtls.googleapis.com
 workloadmanager.us-west4.rep.googleapis.com
